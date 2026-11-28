@@ -1,0 +1,915 @@
+<title>A·Connect Teamwear</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: navy studio band (controls left, real product photo with the client's logo right), then the product range, then the quote request. */
+:root{
+  --navy:#0d1b2e; --navy-2:#132540; --navy-3:#1b3152;
+  --cream:#f0e9d6; --muted:rgba(240,233,214,.62); --line:rgba(240,233,214,.14);
+  --gold:#c9a84c; --gold-light:#e3cd8c; --gold-dark:#a07830;
+  --paper:#ffffff; --ink:#1a1d26;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --ui:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--navy);color:var(--cream);font-family:var(--ui);font-size:15px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--navy)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--gold-light)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold-light);outline-offset:2px}
+
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(13,27,46,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo svg{width:28px;height:28px;flex:none}
+.logo-name{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--cream);line-height:1}
+.logo-sub{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);margin-top:3px}
+.nav-links{display:flex;gap:22px;font-size:12.5px}
+.nav-links a{color:var(--muted);text-decoration:none}
+.nav-links a:hover{color:var(--cream)}
+.draft{font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--gold-dark);color:var(--gold-light);padding:4px 8px;border-radius:999px;white-space:nowrap}
+
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.02}
+h1 em{font-style:italic;color:var(--gold-light)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1}
+h3{font-size:24px}
+.lede{color:var(--muted);max-width:52ch;margin:0}
+
+/* Studio */
+.studio{padding-block:36px 56px;display:grid;grid-template-columns:minmax(0,410px) minmax(0,1fr);gap:40px;align-items:start}
+.panel{display:flex;flex-direction:column;gap:20px}
+.intro{display:flex;flex-direction:column;gap:12px}
+.ctl{display:flex;flex-direction:column;gap:9px}
+.ctl-label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.ctl-label span:last-child{text-transform:none;letter-spacing:0;color:var(--cream)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{background:transparent;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer}
+.seg button:hover{border-color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--cream);color:var(--navy);border-color:var(--cream);font-weight:600}
+.designs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.designs button{display:flex;flex-direction:column;gap:6px;background:transparent;border:1px solid var(--line);border-radius:12px;padding:6px 6px 8px;font-size:12px;cursor:pointer;text-align:center}
+.designs button:hover{border-color:var(--muted)}
+.designs button[aria-pressed="true"]{border-color:var(--gold-light);background:rgba(201,168,76,.1)}
+.dgroup{grid-column:1/-1;margin:6px 0 0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.designs{max-height:420px;overflow-y:auto;padding-right:4px}
+.designs img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 12%;border-radius:8px;background:var(--paper)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 5px;font-size:12.5px;cursor:pointer}
+.chip i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);display:block}
+.chip:hover{border-color:var(--muted)}
+.chip[aria-pressed="true"]{border-color:var(--gold-light);background:rgba(201,168,76,.1)}
+.upload{display:flex;align-items:center;gap:12px;border:1px dashed var(--muted);border-radius:12px;padding:12px;cursor:pointer;position:relative}
+.upload:hover{border-color:var(--gold-light)}
+.upload img{width:46px;height:46px;object-fit:contain;background:rgba(255,255,255,.06);border-radius:8px;flex:none}
+.upload b{display:block;font-size:13.5px}
+.upload small{color:var(--muted);font-size:12px}
+.upload input{position:absolute;width:1px;height:1px;opacity:0}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.field{background:var(--navy-2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.field::placeholder{color:rgba(240,233,214,.35)}
+.hint{font-size:12px;color:var(--muted);margin:0}
+.d3{display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:8px}
+.d3 button{display:flex;flex-direction:column;align-items:center;gap:5px;background:transparent;border:1px solid var(--line);border-radius:12px;padding:8px 4px 7px;font-size:11.5px;cursor:pointer}
+.d3 button:hover{border-color:var(--muted)}
+.d3 button[aria-pressed="true"]{border-color:var(--gold-light);background:rgba(201,168,76,.1)}
+.d3 canvas{width:40px;height:46px}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.preset{width:34px;height:34px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.preset i{display:block}
+.preset:hover{border-color:var(--muted)}
+.pickers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.pick{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:11.5px;color:var(--muted);cursor:pointer}
+.pick input{appearance:none;-webkit-appearance:none;width:100%;height:38px;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--navy-2);cursor:pointer}
+.pick input::-webkit-color-swatch-wrapper{padding:0}
+.pick input::-webkit-color-swatch{border:0;border-radius:7px}
+.pick input::-moz-color-swatch{border:0;border-radius:7px}
+.row2{display:grid;grid-template-columns:1fr 90px;gap:8px}
+.viewseg button{flex:1}
+.stage.dark{background:radial-gradient(110% 80% at 50% 35%,#24406a,var(--navy) 72%)}
+.stage canvas[hidden]{display:none}
+#gl{cursor:grab}
+#gl:active{cursor:grabbing}
+
+.stage-col{position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px);display:flex;flex-direction:column;gap:10px}
+.stage{position:relative;border-radius:22px;overflow:hidden;background:var(--paper);border:1px solid var(--line);aspect-ratio:4/4.5;max-width:100%}
+.stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.stage canvas.grab{cursor:grab}
+.stage canvas.dragging{cursor:grabbing}
+.stage-bar{position:absolute;left:12px;right:12px;bottom:12px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px;pointer-events:none}
+.stage-bar>*{pointer-events:auto}
+.tag{font-size:11.5px;color:var(--ink);background:rgba(255,255,255,.88);padding:6px 10px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.views{display:flex;gap:6px}
+.views button{background:rgba(255,255,255,.92);color:var(--ink);border:1px solid rgba(0,0,0,.12);border-radius:8px;padding:6px 10px;font-size:12px;cursor:pointer}
+.views button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.views button[hidden]{display:none}
+.stage-note{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.linkbtn{background:none;border:0;color:var(--gold-light);text-decoration:underline;cursor:pointer;padding:0;font-size:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 22px;font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-decoration:none;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#1a1204}
+
+/* Range */
+.band{border-top:1px solid var(--line);padding-block:56px}
+.band-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:var(--navy-2);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card-main{aspect-ratio:1/1;background:#fff;display:grid;place-items:center;overflow:hidden}
+.card-main img{width:100%;height:100%;object-fit:contain}
+.thumbs{display:flex;gap:6px;overflow-x:auto;padding:10px;scrollbar-width:thin}
+.thumbs button{flex:none;width:52px;height:52px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:#fff;cursor:pointer}
+.thumbs button[aria-current="true"]{border-color:var(--gold)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:6px 18px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.cat{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.specs{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;margin:0}
+.specs dt{color:var(--muted)}
+.specs dd{margin:0}
+.tbd{color:var(--gold-light);font-style:italic}
+.card .btn{margin-top:auto;align-self:flex-start}
+
+/* Quote */
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.steps{display:flex;flex-direction:column;gap:14px;margin:22px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:30px 1fr;gap:12px;color:var(--muted);counter-increment:s}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;border:1px solid var(--gold-dark);color:var(--gold-light);display:grid;place-items:center;font-size:12.5px;font-weight:600}
+.steps b{color:var(--cream);font-weight:600}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--navy-2);border:1px solid var(--line);border-radius:18px;padding:22px}
+form label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--muted)}
+form .full{grid-column:1/-1}
+.summary{grid-column:1/-1;display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start;border-top:1px solid var(--line);padding-top:16px}
+.summary img{width:120px;border-radius:10px;background:#fff}
+.summary pre{margin:0;white-space:pre-wrap;font-family:var(--ui);font-size:12.5px;color:var(--cream);background:var(--navy);border-radius:10px;padding:12px;min-width:0}
+.summary .acts{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ok{font-size:12.5px;color:var(--gold-light)}
+
+footer{border-top:1px solid var(--line);padding-block:26px;color:var(--muted);font-size:12.5px}
+
+@media (max-width:900px){
+  .studio{grid-template-columns:1fr}
+  .stage-col{order:-1;position:static}
+  .products{grid-template-columns:1fr}
+  .quote{grid-template-columns:1fr}
+  .nav-links{display:none}
+}
+@media (max-width:520px){
+  form{grid-template-columns:1fr}
+  .summary{grid-template-columns:1fr}
+  .designs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+
+<nav class="top">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#studio" aria-label="A·Connect Teamwear">
+      <svg viewBox="100 105 195 190" fill="none" aria-hidden="true">
+        <g stroke="#c9a84c" stroke-width="7" stroke-linecap="round">
+        <line x1="115" y1="117" x2="285" y2="117"/><line x1="115" y1="128" x2="285" y2="128"/>
+        <line x1="127" y1="122" x2="127" y2="283"/><line x1="138" y1="122" x2="138" y2="274"/>
+        <line x1="130" y1="274" x2="175" y2="274"/><line x1="130" y1="285" x2="175" y2="285"/>
+        <line x1="200" y1="122" x2="200" y2="285"/><line x1="211" y1="122" x2="211" y2="285"/>
+        <line x1="267" y1="122" x2="267" y2="257"/><line x1="278" y1="122" x2="278" y2="257"/>
+        <path d="M267 257 Q267 285 243 285 L222 285" fill="none"/><path d="M278 257 Q278 274 243 274 L222 274" fill="none"/>
+        </g>
+      </svg>
+      <span><span class="logo-name">A·Connect</span><span class="logo-sub">Teamwear</span></span>
+    </a>
+    <div class="nav-links"><a href="#studio">Design studio</a><a href="#range">The range</a><a href="#quote">Request a quote</a></div>
+    <span class="draft">Draft preview</span>
+  </div>
+</nav>
+
+<main>
+<section class="wrap studio" id="studio">
+  <div class="panel">
+    <div class="intro">
+      <span class="eyebrow">Custom teamwear</span>
+      <h1>Your logo on the real kit. <em>See it before you order.</em></h1>
+      <p class="lede">See the actual product photos, a player wearing the kit, or a 3D model you can turn and recolour. Upload your logo and drag it into place.</p>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl-label">Garment</span>
+      <div class="seg" id="garmentSeg"></div>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl-label">View</span>
+      <div class="seg viewseg" id="viewSeg"></div>
+    </div>
+
+    <div class="ctl" id="d3Ctl" hidden>
+      <span class="ctl-label"><span>3D design</span><span id="d3Name"></span></span>
+      <div class="d3" id="d3Designs"></div>
+    </div>
+
+    <div class="ctl" id="c3Ctl" hidden>
+      <span class="ctl-label">3D colours</span>
+      <div class="presets" id="presets" aria-label="Quick colourways"></div>
+      <div class="pickers">
+        <label class="pick" for="cMain"><input type="color" id="cMain">Main</label>
+        <label class="pick" for="cSecond"><input type="color" id="cSecond">Pattern</label>
+        <label class="pick" for="cTrim"><input type="color" id="cTrim">Trim</label>
+        <label class="pick" for="cShorts" id="shortsPick"><input type="color" id="cShorts">Shorts</label>
+      </div>
+    </div>
+
+    <div class="ctl" id="designCtl">
+      <span class="ctl-label"><span>Design</span><span id="designName"></span></span>
+      <div class="designs" id="designs"></div>
+    </div>
+
+    <div class="ctl" id="colourCtl">
+      <span class="ctl-label"><span>Colour</span><span id="colourName"></span></span>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl-label">Your logo</span>
+      <label class="upload" for="logoIn">
+        <img id="logoThumb" alt="Current logo">
+        <span><b id="logoName">Sample crest loaded</b><small>PNG with a transparent background works best</small></span>
+        <input type="file" id="logoIn" accept="image/*">
+      </label>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl-label">Logo position</span>
+      <div class="seg" id="placeSeg"></div>
+    </div>
+
+    <div class="ctl">
+      <span class="ctl-label"><span>Logo size</span><span id="sizeVal"></span></span>
+      <input type="range" id="sizeIn" min="50" max="170" value="100" aria-label="Logo size">
+    </div>
+
+    <div class="ctl" id="backCtl" hidden>
+      <span class="ctl-label">Name and number on the back (3D)</span>
+      <div class="row2">
+        <input class="field" id="nameIn" maxlength="12" placeholder="Name" value="SILVA">
+        <input class="field" id="numIn" maxlength="2" inputmode="numeric" placeholder="No." value="10">
+      </div>
+    </div>
+  </div>
+
+  <div class="stage-col">
+    <div class="stage" id="stage">
+      <canvas id="view" aria-label="Product photo with your logo. Drag the logo to move it."></canvas>
+      <canvas id="gl" hidden aria-label="3D model of the garment. Drag to rotate."></canvas>
+      <div class="stage-bar">
+        <span class="tag" id="stageTag"></span>
+        <div class="views">
+          <button type="button" id="vFront">Front</button>
+          <button type="button" id="vBack">Back</button>
+        </div>
+      </div>
+    </div>
+    <div class="stage-note"><span id="stageHint">Drag the logo to move it.</span><button type="button" class="linkbtn" id="resetPos">Reset position</button></div>
+  </div>
+</section>
+
+<section class="band" id="range">
+  <div class="wrap">
+    <div class="band-head">
+      <div>
+        <span class="eyebrow">The range</span>
+        <h2>Blank pieces, ready for your badge</h2>
+      </div>
+      <p class="lede">No third-party branding. Every piece carries your logo only.</p>
+    </div>
+    <div class="products" id="products"></div>
+  </div>
+</section>
+
+<section class="band" id="quote">
+  <div class="wrap quote">
+    <div>
+      <span class="eyebrow">Request a quote</span>
+      <h2>Tell us about your squad</h2>
+      <ol class="steps">
+        <li><span><b>Design it here.</b> Garment, design, colour and logo position go into the request.</span></li>
+        <li><span><b>Send us the request.</b> We reply with price, delivery date and a final mock-up.</span></li>
+        <li><span><b>Approve and we produce.</b> Sizes from kids 16 up to adult 3XL.</span></li>
+      </ol>
+    </div>
+    <form id="qForm" novalidate>
+      <label>Your name<input class="field" id="qName" placeholder="e.g. Ana Costa"></label>
+      <label>Club or company<input class="field" id="qClub" placeholder="e.g. Lisbon Juniors FC"></label>
+      <label>Email or WhatsApp<input class="field" id="qContact" placeholder="So we can reply"></label>
+      <label>Quantity<input class="field" id="qQty" type="number" min="1" value="20"></label>
+      <label class="full">Sizes and notes<textarea class="field" id="qNotes" rows="3" placeholder="e.g. 12 adult (S–XL), 8 kids (24–28), names and numbers on the back"></textarea></label>
+      <div class="full"><button class="btn" type="submit">Prepare my request</button></div>
+      <div class="summary" id="summary" hidden>
+        <img id="snap" alt="Snapshot of your design">
+        <pre id="sumText"></pre>
+        <div class="acts">
+          <button class="btn" type="button" id="copyBtn">Copy request</button>
+          <span class="ok" id="copyOk" aria-live="polite"></span>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">A·Connect by Alves Limited · Teamwear catalog, draft preview. Prices and minimum order quantities are confirmed per quote.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+// ---------- Catalog data (from catalog/products.json) ----------
+const PRODUCTS = [
+  { id:'kit', name:'Football kit', full:'Football training kit — shirt, shorts and socks', cat:'Kits', dir:'kit-blank',
+    imgs:['012','013','014','015','016','017','002','003','005','007','011','001'],
+    specs:[['Fabric','100% polyester'],['Feel','Medium weight, slight stretch'],['Kids','16–30 (90–160 cm)'],['Adult','S–2XL']] },
+  { id:'polo', name:'Polo', full:'Polo shirt with contrast-tipped collar', cat:'Polos', dir:'polo-blank',
+    imgs:['023','011','013','014','016','017','019','020','022','006','003'],
+    specs:[['Colours','White, royal, black, red, grey'],['Fabric',null],['Sizes',null]] },
+  { id:'jacket', name:'Jacket', full:'Full-zip training jacket', cat:'Jackets', dir:'jacket-blank',
+    imgs:['006','014','020','019','025','031','041','043','044','047','015','010'],
+    specs:[['Colours','Several colour blocks'],['Fabric',null],['Adult','S–3XL']] },
+  { id:'kit', start:'727', name:'Training collection', full:'Training kit collection — 15 designs', cat:'Kits', dir:'training',
+    imgs:['763','772','760','766','769','727','738','764','765','767','768','770','771','761','762'],
+    specs:[['Designs','15, in 4–6 colours each'],['Fabric',null],['Adult','S–2XL']] },
+];
+
+// ---------- Real supplier photos and where a logo sits on each ----------
+// Coordinates are fractions of the photo's width (x) and height (y). lx/ly = wearer's left chest, cx = shirt centre.
+// player = supplier photo of kids wearing that design: [photo, chest x, chest y]
+const KIT = [
+  { id:'012', code:'FB01', name:'Blaze', shirts:[['Pink','#f39bc0',.17,.195,.16],['Lime','#9ff03c',.33,.37,.15],['Navy','#16213f',.56,.62,.15],['Royal','#2346c8',.78,.83,.17]], pick:2, player:['004',0.183,.37] },
+  { id:'013', code:'FB07', name:'Pillars', shirts:[['Royal / red','#2a3fb8',.13,.165,.17],['Lime','#c8f55a',.30,.335,.15],['Pink','#f0428c',.49,.55,.15],['Black','#14171f',.68,.725,.15],['Mint','#5fd8a8',.855,.9,.16]], pick:2, player:['006',0.203,.41] },
+  { id:'014', code:'FB06', name:'Arrows', shirts:[['Navy / pink','#2b2f55',.17,.205,.16],['Orange','#f26a22',.35,.385,.15],['Sky / pink','#5ab4ea',.56,.62,.14],['Lime / black','#a6f04a',.76,.81,.16]], pick:2, player:['007',0.188,.39] },
+  { id:'015', code:'FB03', name:'Flames', shirts:[['White','#f4f4f2',.19,.215,.16],['Red','#e0262f',.36,.395,.15],['Sky','#45aee8',.565,.625,.14],['Lime','#b8f53a',.80,.85,.16]], pick:2, player:['005',0.198,.385] },
+  { id:'016', code:'FB05', name:'Halftone', shirts:[['Pink / blue','#f2a5c8',.175,.19,.17],['Lime','#9ff03c',.34,.365,.15],['Sky / pink','#8cc8f0',.53,.59,.14],['Navy','#1d2a4a',.75,.80,.16]], pick:2, player:['009',0.213,.385] },
+  { id:'017', code:'FB04', name:'Chevron', shirts:[['White','#f4f4f2',.14,.165,.17],['Navy','#16213f',.30,.35,.15],['Sky','#2fa6e8',.515,.575,.14],['Lime','#a6f04a',.72,.755,.14],['Coral','#ff6b55',.87,.91,.17]], pick:2, player:['008',0.183,.385] },
+  { id:'010', code:'FB702', name:'Stripes', shirts:[['Royal','#2346c8',.095,.125,.15],['Red','#e0262f',.235,.265,.15],['Lime','#a6f04a',.40,.43,.15],['White','#f4f4f2',.545,.575,.15],['Orange','#f26a22',.70,.73,.15],['Mint','#5fd8a8',.855,.885,.15]], pick:0, w:.034, player:['002',0.168,.36] },
+  { id:'727', dir:'training', name:'Training 727', shirts:[["Lime green","#a8e03a",0.180,0.200,0.210],["Royal blue","#2a5bd0",0.340,0.355,0.200],["Red","#d6192b",0.500,0.550,0.220],["Black / grey","#26272b",0.690,0.710,0.210],["White / ice grey","#d9dfe9",0.870,0.860,0.210]], pick:2, h:0.65, w:0.040 },
+  { id:'738', dir:'training', name:'Training 738', shirts:[["Sky blue","#2a8fd6",0.147,0.165,0.270],["Yellow","#f2e02a",0.330,0.355,0.270],["Orange red","#ff4a2a",0.510,0.535,0.270],["Lime green","#b4f43c",0.690,0.715,0.270],["Black","#2a2d35",0.875,0.895,0.270]], pick:2, h:0.62, w:0.040 },
+  { id:'760', dir:'training', name:'Training 760', shirts:[["Green","#2fa866",0.130,0.170,0.210],["White","#e9e9f2",0.320,0.360,0.210],["Royal blue","#2a45b0",0.510,0.550,0.210],["Red","#d91c22",0.700,0.740,0.210],["Black","#1c1c1e",0.900,0.940,0.210]], pick:2, h:0.6, w:0.040 },
+  { id:'761', dir:'training', name:'Training 761', shirts:[["Black / white","#25252b",0.140,0.200,0.220],["White / red","#e4e3ee",0.320,0.370,0.270],["Red / white","#b81e32",0.500,0.540,0.300],["Royal blue / white","#3a4fb8",0.680,0.720,0.270],["Yellow / blue","#e2d95a",0.860,0.920,0.280]], pick:2, h:0.575, w:0.040 },
+  { id:'762', dir:'training', name:'Training 762', shirts:[["Black","#1f2025",0.160,0.210,0.220],["White","#f0eff6",0.370,0.430,0.220],["Orange","#ee6c43",0.640,0.690,0.220],["Navy","#2a3048",0.840,0.890,0.220]], pick:2, h:0.58, w:0.050 },
+  { id:'763', dir:'training', name:'Training 763', shirts:[["Black","#17171b",0.150,0.190,0.260],["Royal blue","#2b3fb8",0.320,0.360,0.260],["Red","#bb1a2e",0.500,0.540,0.260],["Navy","#1b2238",0.680,0.720,0.260],["White / grey","#d9dde3",0.860,0.900,0.260]], pick:2, h:0.6, w:0.040 },
+  { id:'764', dir:'training', name:'Training 764', shirts:[["White","#f2f2f4",0.130,0.170,0.340],["Neon yellow / black","#b6ff2a",0.320,0.360,0.340],["Royal blue","#2640b8",0.500,0.540,0.340],["Red","#e0161c",0.690,0.730,0.340],["Black / grey","#3a3a3d",0.870,0.910,0.340]], pick:2, h:0.61, w:0.040 },
+  { id:'765', dir:'training', name:'Training 765', shirts:[["Neon yellow","#b9ff2d",0.140,0.180,0.280],["Black","#26262a",0.320,0.360,0.280],["White","#f4f4f4",0.500,0.540,0.280],["Red","#dc1519",0.690,0.730,0.280],["Royal blue","#2640b0",0.880,0.920,0.280]], pick:2, h:0.6, w:0.040 },
+  { id:'766', dir:'training', name:'Training 766', shirts:[["Orange red","#ff5a35",0.150,0.190,0.290],["Neon yellow","#b5ff35",0.290,0.330,0.290],["White","#f0f0f4",0.440,0.480,0.290],["Sky blue","#5aaee8",0.590,0.630,0.290],["Mint green","#66e0a8",0.730,0.770,0.290],["Black","#151515",0.880,0.920,0.290]], pick:3, h:0.59, w:0.033 },
+  { id:'767', dir:'training', name:'Training 767', shirts:[["Navy","#1b2850",0.140,0.180,0.320],["Black","#1a1a1c",0.330,0.370,0.320],["White","#f3f3f3",0.510,0.550,0.320],["Red","#c8282e",0.700,0.740,0.320],["Royal blue","#2a3fb5",0.880,0.920,0.320]], pick:2, h:0.59, w:0.040 },
+  { id:'768', dir:'training', name:'Training 768', shirts:[["Royal blue / white","#2a45b8",0.125,0.165,0.310],["Light grey","#dfe5e8",0.280,0.320,0.310],["Navy / white","#1b2850",0.430,0.470,0.310],["Red / white","#e0202a",0.580,0.620,0.310],["White","#f3f3f5",0.740,0.780,0.310],["Black / white","#1a1a1a",0.890,0.930,0.310]], pick:3, h:0.62, w:0.033 },
+  { id:'769', dir:'training', name:'Training 769', shirts:[["White / black","#f4f4f6",0.120,0.160,0.300],["Pink","#f59ab0",0.280,0.320,0.300],["Sky blue","#5ab4ea",0.435,0.475,0.300],["Red","#f02828",0.590,0.630,0.300],["Black / gold","#1c1c1e",0.750,0.790,0.300],["Navy","#25305a",0.910,0.950,0.300]], pick:3, h:0.6, w:0.033 },
+  { id:'770', dir:'training', name:'Training 770', shirts:[["Red","#e01c20",0.150,0.190,0.330],["White","#f3f3f5",0.330,0.370,0.330],["Royal blue","#2540c8",0.520,0.560,0.330],["Black","#1c1c1e",0.700,0.740,0.330],["Navy","#28305a",0.880,0.920,0.330]], pick:2, h:0.62, w:0.040 },
+  { id:'771', dir:'training', name:'Training 771', shirts:[["Sky blue / white","#7ec4ec",0.190,0.240,0.320],["White / black","#f2f2f2",0.410,0.460,0.320],["Black / grey","#3a3a3c",0.600,0.650,0.320],["Red / black","#e02020",0.810,0.860,0.320]], pick:2, h:0.62, w:0.050 },
+  { id:'772', dir:'training', name:'Training 772', shirts:[["Navy","#1f2b55",0.130,0.170,0.300],["Black","#1a1a1c",0.285,0.325,0.300],["Hot pink","#f0309a",0.440,0.480,0.300],["Royal blue","#2a40c8",0.590,0.630,0.300],["Orange","#ff7a1c",0.740,0.780,0.300],["White","#f3f3f3",0.890,0.930,0.300]], pick:3, h:0.6, w:0.033 },
+
+];
+const POLO = [ // [name, swatch, front photo, back photo]
+  ['White','#f4f4f2','022','020'],['Royal blue','#2135b5','019','017'],['Black','#17181c','016','014'],['Red','#cc1428','013','011'],['Grey','#7c8088','010','008'],
+];
+const JACKET = [ // [name, swatch, front, back, chest x, chest y]
+  ['Red / black','#e5262f','006','008',.53,.28],['Royal / white','#2a45c9','014','016',.54,.31],['Black / grey','#1c1d22','010','012',.53,.28],
+  ['Navy / orange','#16223f','019','022',.55,.27],['White / red','#f3f3f1','020','023',.5,.3],['Lime','#e6f28c','015','017',.57,.3],
+  ['Charcoal','#2c2e34','041','042',.63,.27],['Blue raglan','#3346c0','043','046',.55,.3],['Ice blue','#bfe3e6','044','045',.41,.32],
+];
+const placesFor=g=> g==='kit' ? (single()&&single().b ? [...PLACES.kit,['back','Back']] : PLACES.kit) : PLACES[g];
+const PLACES = { kit:[['left','Left chest'],['centre','Centre chest']], polo:[['left','Left chest'],['back','Back']], jacket:[['left','Left chest'],['back','Back']] };
+
+// Single-shirt photos per Training colour: f/b = front/back file, h = crop height, lx/ly/w = chest crest, bx/by/bw = back crest
+const SINGLE = {"727":{"0":{"f":"727-0-front.jpg","h":1.0,"lx":0.425,"ly":0.3,"w":0.09,"b":"727-0-back.jpg","bx":0.34,"by":0.22,"bw":0.2},"1":{"f":"727-1-front.jpg","h":1.0,"lx":0.425,"ly":0.337,"w":0.09,"b":"727-1-back.jpg","bx":0.34,"by":0.22,"bw":0.2},"2":{"f":"727-2-front.jpg","h":1.0,"lx":0.425,"ly":0.34,"w":0.09,"b":"727-2-back.jpg","bx":0.34,"by":0.22,"bw":0.2},"3":{"f":"727-3-front.jpg","h":1.0,"lx":0.425,"ly":0.3,"w":0.09},"4":{"f":"727-4-front.jpg","h":1.0,"lx":0.425,"ly":0.288,"w":0.09,"b":"727-4-back.jpg","bx":0.34,"by":0.22,"bw":0.2}},"738":{"0":{"f":"738-0-front.jpg","h":1.0,"lx":0.455,"ly":0.31,"w":0.09,"b":"738-0-back.jpg","bx":0.38,"by":0.25,"bw":0.2},"1":{"f":"738-1-front.jpg","h":1.0,"lx":0.455,"ly":0.28,"w":0.09,"b":"738-1-back.jpg","bx":0.38,"by":0.25,"bw":0.2},"2":{"f":"738-2-front.jpg","h":1.0,"lx":0.455,"ly":0.29,"w":0.09,"b":"738-2-back.jpg","bx":0.38,"by":0.25,"bw":0.2},"3":{"f":"738-3-front.jpg","h":1.0,"lx":0.455,"ly":0.29,"w":0.09,"b":"738-3-back.jpg","bx":0.38,"by":0.25,"bw":0.2},"4":{"f":"738-4-front.jpg","h":1.0,"lx":0.455,"ly":0.285,"w":0.09,"b":"738-4-back.jpg","bx":0.38,"by":0.25,"bw":0.2}},"760":{"0":{"f":"760-0-front.jpg","h":1.0,"lx":0.45,"ly":0.34,"w":0.1,"b":"760-0-back.jpg","bx":0.37,"by":0.3,"bw":0.2},"1":{"f":"760-1-front.jpg","h":1.0,"lx":0.45,"ly":0.36,"w":0.1,"b":"760-1-back.jpg","bx":0.37,"by":0.3,"bw":0.2},"2":{"f":"760-2-front.jpg","h":1.0,"lx":0.45,"ly":0.36,"w":0.1,"b":"760-2-back.jpg","bx":0.37,"by":0.3,"bw":0.2},"3":{"f":"760-3-front.jpg","h":1.0,"lx":0.45,"ly":0.365,"w":0.1,"b":"760-3-back.jpg","bx":0.37,"by":0.3,"bw":0.2},"4":{"f":"760-4-front.jpg","h":1.0,"lx":0.45,"ly":0.36,"w":0.1,"b":"760-4-back.jpg","bx":0.37,"by":0.3,"bw":0.2}},"761":{"0":{"f":"761-0-front.jpg","h":1.0,"lx":0.62,"ly":0.23,"w":0.075,"b":"761-0-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"1":{"f":"761-1-front.jpg","h":1.0,"lx":0.62,"ly":0.23,"w":0.075,"b":"761-1-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"2":{"f":"761-2-front.jpg","h":1.0,"lx":0.62,"ly":0.23,"w":0.075,"b":"761-2-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"3":{"f":"761-3-front.jpg","h":1.0,"lx":0.62,"ly":0.23,"w":0.075,"b":"761-3-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"4":{"f":"761-4-front.jpg","h":1.0,"lx":0.63,"ly":0.23,"w":0.075,"b":"761-4-back.jpg","bx":0.5,"by":0.27,"bw":0.14}},"762":{"0":{"f":"762-0-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"762-0-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"1":{"f":"762-1-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"762-1-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"2":{"f":"762-2-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"762-2-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"3":{"f":"762-3-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"762-3-back.jpg","bx":0.5,"by":0.27,"bw":0.14}},"763":{"0":{"f":"763-0-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"763-0-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"1":{"f":"763-1-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"763-1-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"2":{"f":"763-2-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"763-2-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"3":{"f":"763-3-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"763-3-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"4":{"f":"763-4-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.075,"b":"763-4-back.jpg","bx":0.5,"by":0.27,"bw":0.14}},"764":{"0":{"f":"764-0-front.jpg","h":1.0,"lx":0.62,"ly":0.19,"w":0.075,"b":"764-0-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"1":{"f":"764-1-front.jpg","h":1.0,"lx":0.62,"ly":0.19,"w":0.075,"b":"764-1-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"2":{"f":"764-2-front.jpg","h":1.0,"lx":0.62,"ly":0.19,"w":0.075,"b":"764-2-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"3":{"f":"764-3-front.jpg","h":1.0,"lx":0.62,"ly":0.19,"w":0.075,"b":"764-3-back.jpg","bx":0.5,"by":0.27,"bw":0.14},"4":{"f":"764-4-front.jpg","h":1.0,"lx":0.62,"ly":0.19,"w":0.075,"b":"764-4-back.jpg","bx":0.5,"by":0.27,"bw":0.14}},"765":{"0":{"f":"765-0-front.jpg","h":1.0,"lx":0.6,"ly":0.2,"w":0.075,"b":"765-0-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"1":{"f":"765-1-front.jpg","h":1.0,"lx":0.62,"ly":0.19,"w":0.08,"b":"765-1-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"2":{"f":"765-2-front.jpg","h":1.0,"lx":0.62,"ly":0.19,"w":0.08,"b":"765-2-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"3":{"f":"765-3-front.jpg","h":1.0,"lx":0.6,"ly":0.2,"w":0.075,"b":"765-3-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"4":{"f":"765-4-front.jpg","h":1.0,"lx":0.6,"ly":0.2,"w":0.075,"b":"765-4-back.jpg","bx":0.5,"by":0.2,"bw":0.14}},"766":{"0":{"f":"766-0-front.jpg","h":0.61,"lx":0.6,"ly":0.17,"w":0.05,"b":"766-0-back.jpg","bx":0.5,"by":0.18,"bw":0.11},"1":{"f":"766-1-front.jpg","h":0.61,"lx":0.6,"ly":0.17,"w":0.05,"b":"766-1-back.jpg","bx":0.5,"by":0.18,"bw":0.11},"2":{"f":"766-2-front.jpg","h":0.61,"lx":0.6,"ly":0.17,"w":0.05,"b":"766-2-back.jpg","bx":0.5,"by":0.18,"bw":0.11},"3":{"f":"766-3-front.jpg","h":0.61,"lx":0.6,"ly":0.17,"w":0.05,"b":"766-3-back.jpg","bx":0.5,"by":0.18,"bw":0.11},"4":{"f":"766-4-front.jpg","h":0.61,"lx":0.6,"ly":0.17,"w":0.05,"b":"766-4-back.jpg","bx":0.5,"by":0.18,"bw":0.11},"5":{"f":"766-5-front.jpg","h":0.61,"lx":0.6,"ly":0.17,"w":0.05,"b":"766-5-back.jpg","bx":0.5,"by":0.18,"bw":0.11}},"767":{"0":{"f":"767-0-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.09,"b":"767-0-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"1":{"f":"767-1-front.jpg","h":1.0,"lx":0.6,"ly":0.165,"w":0.07,"b":"767-1-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"2":{"f":"767-2-front.jpg","h":1.0,"lx":0.6,"ly":0.165,"w":0.07,"b":"767-2-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"3":{"f":"767-3-front.jpg","h":1.0,"lx":0.6,"ly":0.165,"w":0.07,"b":"767-3-back.jpg","bx":0.5,"by":0.2,"bw":0.14},"4":{"f":"767-4-front.jpg","h":1.0,"lx":0.62,"ly":0.22,"w":0.09,"b":"767-4-back.jpg","bx":0.5,"by":0.2,"bw":0.14}},"768":{"0":{"f":"768-0-front.jpg","h":0.61,"lx":0.57,"ly":0.19,"w":0.065,"b":"768-0-back.jpg","bx":0.5,"by":0.2,"bw":0.12},"1":{"f":"768-1-front.jpg","h":0.61,"lx":0.57,"ly":0.19,"w":0.065,"b":"768-1-back.jpg","bx":0.5,"by":0.2,"bw":0.12},"2":{"f":"768-2-front.jpg","h":0.61,"lx":0.57,"ly":0.19,"w":0.065,"b":"768-2-back.jpg","bx":0.5,"by":0.2,"bw":0.12},"3":{"f":"768-3-front.jpg","h":0.61,"lx":0.57,"ly":0.19,"w":0.065,"b":"768-3-back.jpg","bx":0.5,"by":0.2,"bw":0.12},"4":{"f":"768-4-front.jpg","h":0.61,"lx":0.57,"ly":0.19,"w":0.065,"b":"768-4-back.jpg","bx":0.5,"by":0.2,"bw":0.12},"5":{"f":"768-5-front.jpg","h":0.61,"lx":0.57,"ly":0.19,"w":0.065,"b":"768-5-back.jpg","bx":0.5,"by":0.2,"bw":0.12}},"769":{"0":{"f":"769-0-front.jpg","h":0.995,"lx":0.62,"ly":0.2,"w":0.075,"b":"769-0-back.jpg","bx":0.52,"by":0.2,"bw":0.13},"1":{"f":"769-1-front.jpg","h":0.995,"lx":0.62,"ly":0.2,"w":0.075,"b":"769-1-back.jpg","bx":0.52,"by":0.2,"bw":0.13},"2":{"f":"769-2-front.jpg","h":0.995,"lx":0.62,"ly":0.2,"w":0.075,"b":"769-2-back.jpg","bx":0.52,"by":0.2,"bw":0.13},"3":{"f":"769-3-front.jpg","h":0.995,"lx":0.62,"ly":0.2,"w":0.075,"b":"769-3-back.jpg","bx":0.52,"by":0.2,"bw":0.13},"4":{"f":"769-4-front.jpg","h":0.995,"lx":0.62,"ly":0.2,"w":0.075,"b":"769-4-back.jpg","bx":0.52,"by":0.2,"bw":0.13},"5":{"f":"769-5-front.jpg","h":0.995,"lx":0.62,"ly":0.2,"w":0.075,"b":"769-5-back.jpg","bx":0.52,"by":0.2,"bw":0.13}},"770":{"0":{"f":"770-0-front.jpg","h":1.0,"lx":0.6,"ly":0.21,"w":0.07,"b":"770-0-back.jpg","bx":0.51,"by":0.2,"bw":0.13},"1":{"f":"770-1-front.jpg","h":1.0,"lx":0.6,"ly":0.21,"w":0.07,"b":"770-1-back.jpg","bx":0.51,"by":0.2,"bw":0.13},"2":{"f":"770-2-front.jpg","h":1.0,"lx":0.6,"ly":0.21,"w":0.07,"b":"770-2-back.jpg","bx":0.51,"by":0.2,"bw":0.13},"3":{"f":"770-3-front.jpg","h":1.0,"lx":0.6,"ly":0.21,"w":0.07,"b":"770-3-back.jpg","bx":0.51,"by":0.2,"bw":0.13},"4":{"f":"770-4-front.jpg","h":1.0,"lx":0.6,"ly":0.21,"w":0.07,"b":"770-4-back.jpg","bx":0.51,"by":0.2,"bw":0.13}},"771":{"0":{"f":"771-0-front.jpg","h":1.0,"lx":0.61,"ly":0.18,"w":0.07,"b":"771-0-back.jpg","bx":0.506,"by":0.2,"bw":0.13},"1":{"f":"771-1-front.jpg","h":1.0,"lx":0.61,"ly":0.18,"w":0.07,"b":"771-1-back.jpg","bx":0.506,"by":0.2,"bw":0.13},"2":{"f":"771-2-front.jpg","h":1.0,"lx":0.61,"ly":0.18,"w":0.07,"b":"771-2-back.jpg","bx":0.506,"by":0.2,"bw":0.13},"3":{"f":"771-3-front.jpg","h":1.0,"lx":0.61,"ly":0.18,"w":0.07,"b":"771-3-back.jpg","bx":0.506,"by":0.2,"bw":0.13}},"772":{"0":{"f":"772-0-front.jpg","h":1.0,"lx":0.59,"ly":0.2,"w":0.065,"b":"772-0-back.jpg","bx":0.507,"by":0.19,"bw":0.12},"1":{"f":"772-1-front.jpg","h":1.0,"lx":0.59,"ly":0.2,"w":0.065,"b":"772-1-back.jpg","bx":0.507,"by":0.19,"bw":0.12},"2":{"f":"772-2-front.jpg","h":1.0,"lx":0.59,"ly":0.2,"w":0.065,"b":"772-2-back.jpg","bx":0.507,"by":0.19,"bw":0.12},"3":{"f":"772-3-front.jpg","h":1.0,"lx":0.59,"ly":0.2,"w":0.065,"b":"772-3-back.jpg","bx":0.507,"by":0.19,"bw":0.12},"4":{"f":"772-4-front.jpg","h":1.0,"lx":0.59,"ly":0.2,"w":0.065,"b":"772-4-back.jpg","bx":0.507,"by":0.19,"bw":0.12},"5":{"f":"772-5-front.jpg","h":1.0,"lx":0.59,"ly":0.2,"w":0.065,"b":"772-5-back.jpg","bx":0.507,"by":0.19,"bw":0.12}}};
+const single=()=>{ const d=KIT[S.kit.d]; return d.dir==='training' ? (SINGLE[d.id]||{})[S.kit.s] : null; };
+
+// 3D view: its own patterns and free colours
+const DESIGNS3 = {
+  kit:    [['blaze','Blaze'],['stripes','Stripes'],['hoops','Hoops'],['halves','Halves'],['sash','Sash'],['fade','Fade'],['plain','Plain']],
+  polo:   [['plain','Plain'],['band','Chest band'],['yoke','Shoulders'],['halves','Halves']],
+  jacket: [['yoke','Yoke'],['raglan','Raglan'],['fade','Fade'],['plain','Plain']],
+};
+const PRESETS3 = { // [name, main, pattern, trim, shorts]
+  kit: [['Pink / black','#f39bc0','#1a1d26','#1a1d26','#14171f'],['Lime / black','#9ff03c','#14171f','#14171f','#14171f'],['Navy / sky','#16213f','#4fb3ef','#4fb3ef','#16213f'],
+        ['Royal / pink','#2346c8','#f2a5c8','#ffffff','#2346c8'],['Red / white','#d81f2a','#ffffff','#ffffff','#ffffff'],['Sky / lime','#5cc0f0','#c7f24a','#16213f','#16213f'],['Orange / navy','#f0731f','#16213f','#16213f','#16213f']],
+  polo: [['White','#f4f4f2','#1b2b52','#1b1d24'],['Royal blue','#2135b5','#0e1a4a','#ffffff'],['Black','#17181c','#3a3c44','#ffffff'],['Red','#cc1428','#7a0c18','#ffffff'],['Grey','#7c8088','#3c3f46','#ffffff']],
+  jacket: [['Red / black','#e5262f','#121318','#121318'],['Royal / black','#2a45c9','#121318','#121318'],['Black / grey','#1c1d22','#5d6068','#8a8d94'],['Navy / orange','#16223f','#f09a1a','#f09a1a'],['White / red','#f3f3f1','#d81f2a','#121318']],
+};
+const S3 = { design:{kit:'blaze',polo:'plain',jacket:'yoke'}, col:{}, name:'SILVA', num:'10' };
+Object.keys(PRESETS3).forEach(g=>{ const p=PRESETS3[g][0]; S3.col[g]={main:p[1],second:p[2],trim:p[3],shorts:p[4]||'#14171f'}; });
+const place3=()=> S.place[S.g]==='centre' ? 'centre' : 'left';
+
+// ---------- State ----------
+const S = { g:'kit', view:'photo', kit:{d:0,s:2}, polo:0, jacket:0, place:{kit:'left',polo:'left',jacket:'left'}, size:100, nudge:{}, logo:null, logoLabel:'Sample crest' };
+const VIEWS = [['photo','Photo'],['player','On a player'],['3d','3D']];
+
+function sampleCrest(){
+  const c=document.createElement('canvas'); c.width=c.height=512; const x=c.getContext('2d');
+  x.beginPath(); x.moveTo(256,30); x.lineTo(450,90); x.quadraticCurveTo(450,380,256,482); x.quadraticCurveTo(62,380,62,90); x.closePath();
+  x.fillStyle='#0d1b2e'; x.fill(); x.lineWidth=22; x.strokeStyle='#c9a84c'; x.stroke();
+  x.fillStyle='#c9a84c'; x.textAlign='center'; x.font='700 92px Montserrat, sans-serif'; x.fillText('YOUR',256,230); x.fillText('LOGO',256,330);
+  x.beginPath(); for(let i=0;i<5;i++){const a=-Math.PI/2+i*4*Math.PI/5; x.lineTo(256+34*Math.cos(a),118+34*Math.sin(a));} x.closePath(); x.fill();
+  return c;
+}
+S.logo=sampleCrest();
+document.getElementById('logoThumb').src=S.logo.toDataURL();
+
+// ---------- Image loading ----------
+const IMG={};
+function load(src){
+  if(!IMG[src]) IMG[src]=new Promise((res,rej)=>{ const i=new Image(); i.onload=()=>res(i); i.onerror=()=>rej(new Error('Could not load '+src)); i.src=src; });
+  return IMG[src];
+}
+
+// What to show right now: photo, crop, default logo spot and size (fractions of photo width)
+function current(){
+  const g=S.g, place=S.place[g];
+  if(g==='kit'){
+    const d=KIT[S.kit.d], sh=d.shirts[S.kit.s], [name,,cx,lx,ly]=sh;
+    const centre=place==='centre';
+    if(S.view==='player' && d.player){
+      const [ph,px,py]=d.player;
+      return { key:`player-${d.id}-${place}`, src:`img/kit-blank/${ph}.jpg`, crop:{cx:.3, h:.82},
+        x: centre?px-.035:px, y: centre?py+.02:py, w: centre?.045:.03,
+        label:`${d.name} on a player`, colour:name, design:d.name, side:'Front' };
+    }
+    const one=single();
+    if(one){
+      const back=place==='back' && one.b, crop=one.h<1?{cx:.5,h:one.h}:null;
+      if(back) return { key:`one-${d.id}-${S.kit.s}-back`, src:`img/single/${one.b}`, crop, x:one.bx, y:one.by, w:one.bw, label:`${d.name} · ${name} · back`, colour:name, design:d.name, side:'Back' };
+      const centre2=place==='centre';
+      return { key:`one-${d.id}-${S.kit.s}-${place}`, src:`img/single/${one.f}`, crop,
+        x: centre2?one.lx-1.3*one.w:one.lx, y: centre2?one.ly+.03:one.ly, w: centre2?one.w*1.4:one.w,
+        label:`${d.name} · ${name}`, colour:name, design:d.name, side:'Front' };
+    }
+    const w=d.w||.042;
+    return { key:`kit-${d.id}-${S.kit.s}-${place}`, src:`img/${d.dir||'kit-blank'}/${d.id}.jpg`, crop:{cx, h:d.h||.5},
+      x: centre?cx:lx, y: centre?ly+.035:ly, w: centre?w*1.6:w,
+      label:`${d.name} · ${name}`, colour:name, design:d.name, side:'Front' };
+  }
+  if(g==='polo'){
+    const [name,,f,b]=POLO[S.polo], back=place==='back';
+    return { key:`polo-${S.polo}-${place}`, src:`img/polo-blank/${back?b:f}.jpg`, crop:null,
+      x: back?.5:.655, y: back?.36:.335, w: back?.24:.085, label:`Polo · ${name}`, colour:name, side: back?'Back':'Front' };
+  }
+  const [name,,f,b,jx,jy]=JACKET[S.jacket], back=place==='back';
+  return { key:`jacket-${S.jacket}-${place}`, src:`img/jacket-blank/${back?b:f}.jpg`, crop:null,
+    x: back?.49:jx, y: back?.33:jy, w: back?.26:.085, label:`Jacket · ${name}`, colour:name, side: back?'Back':'Front' };
+}
+
+// ---------- Rendering: real photo + logo printed into the fabric ----------
+const cv=document.getElementById('view'), ctx=cv.getContext('2d');
+let layout=null, drawToken=0;
+async function draw(){
+  if(S.view==='3d') return;
+  const tok=++drawToken, v=current();
+  let img; try{ img=await load(v.src); }catch(e){ return showErr(e.message); }
+  if(tok!==drawToken) return;
+  const dpr=Math.min(devicePixelRatio||1,2), W=Math.round(cv.clientWidth*dpr), H=Math.round(cv.clientHeight*dpr);
+  if(!W||!H) return;
+  cv.width=W; cv.height=H;
+  const iw=img.naturalWidth, ih=img.naturalHeight;
+  // source rectangle: kits zoom onto the chosen shirt, single garments show the whole photo
+  let sx=0, sy=0, sw=iw, sh=ih;
+  if(v.crop){ sh=ih*v.crop.h; sw=Math.min(iw, sh*W/H); sx=Math.max(0,Math.min(iw-sw, v.crop.cx*iw-sw/2)); }
+  const k=Math.min(W/sw,H/sh), ox=(W-sw*k)/2, oy=(H-sh*k)/2;
+  ctx.fillStyle='#ffffff'; ctx.fillRect(0,0,W,H);
+  ctx.imageSmoothingQuality='high';
+  ctx.drawImage(img,sx,sy,sw,sh,ox,oy,sw*k,sh*k);
+  const toC=(nx,ny)=>[ox+(nx*iw-sx)*k, oy+(ny*ih-sy)*k];
+
+  // logo box
+  const n=S.nudge[v.key]||[0,0], [px,py]=toC(v.x+n[0], v.y+n[1]);
+  const r=S.logo.width/S.logo.height, base=v.w*iw*k*(S.size/100);
+  let lw=base, lh=base/r; if(lh>base*1.15){ lh=base*1.15; lw=lh*r; }
+  const bx=Math.round(px-lw/2), by=Math.round(py-lh/2), bw=Math.max(1,Math.round(lw)), bh=Math.max(1,Math.round(lh));
+  printLogo(bx,by,bw,bh);
+  layout={v,iw,ih,k,box:[bx,by,bw,bh],dpr};
+  document.getElementById('stageTag').textContent=v.label;
+}
+// Print effect: the logo takes on the fabric's own light and shadow so folds show through
+function printLogo(x,y,w,h){
+  const pad=2, X=Math.max(0,x-pad), Y=Math.max(0,y-pad), Wd=Math.min(cv.width-X,w+pad*2), Hd=Math.min(cv.height-Y,h+pad*2);
+  if(Wd<=0||Hd<=0) return;
+  const photo=ctx.getImageData(X,Y,Wd,Hd);
+  const blur=document.createElement('canvas'); blur.width=Wd; blur.height=Hd; const bc=blur.getContext('2d');
+  bc.filter=`blur(${Math.max(3,Math.round(Math.min(Wd,Hd)/8))}px)`; bc.drawImage(cv,X,Y,Wd,Hd,0,0,Wd,Hd);
+  const soft=bc.getImageData(0,0,Wd,Hd);
+  const lc=document.createElement('canvas'); lc.width=Wd; lc.height=Hd; const lx=lc.getContext('2d');
+  lx.imageSmoothingQuality='high'; lx.filter='blur(0.35px)'; lx.drawImage(S.logo,x-X,y-Y,w,h);
+  const L=lx.getImageData(0,0,Wd,Hd), p=photo.data, s=soft.data, l=L.data;
+  for(let i=0;i<l.length;i+=4){
+    if(!l[i+3]) continue;
+    const lum=(.3*p[i]+.59*p[i+1]+.11*p[i+2])+1, lumS=(.3*s[i]+.59*s[i+1]+.11*s[i+2])+1;
+    const shade=Math.max(.72,Math.min(1.22,lum/lumS));
+    const a=l[i+3]/255*.95;
+    for(let c=0;c<3;c++){ const ink=Math.min(255,l[i+c]*shade); p[i+c]=p[i+c]*(1-a)+ink*a; }
+  }
+  ctx.putImageData(photo,X,Y);
+}
+function showErr(msg){ const W=cv.width||600,H=cv.height||600; ctx.fillStyle='#fff'; ctx.fillRect(0,0,W,H); ctx.fillStyle='#1a1d26'; ctx.font=`${14*(devicePixelRatio||1)}px Montserrat, sans-serif`; ctx.textAlign='center'; ctx.fillText(msg+'. Reload the page to try again.',W/2,H/2); }
+
+// ---------- Garment geometry (smooth parametric surfaces) ----------
+const GARMENTS = {
+  kit:    { yh:-1.32, ys:1.02, yn:1.31, drop:.14, neck:[.25,.21], keys:[[-1.32,.71,.41],[-.45,.67,.385],[.45,.735,.43],[1.02,.77,.36]],
+            sleeve:{start:[.52,.97], dir:[1,-.78], len:.66, r0:.28, r1:.215, cuff:.09} },
+  polo:   { yh:-1.34, ys:1.02, yn:1.33, drop:.05, neck:[.24,.205], keys:[[-1.34,.71,.41],[-.45,.67,.385],[.45,.735,.43],[1.02,.77,.36]],
+            sleeve:{start:[.52,.97], dir:[1,-.8], len:.6, r0:.28, r1:.225, cuff:.07} },
+  jacket: { yh:-1.3, ys:1.0, yn:1.32, drop:0, neck:[.235,.205], keys:[[-1.3,.72,.43],[-.45,.69,.40],[.45,.75,.45],[1.0,.78,.38]],
+            sleeve:{start:[.6,.92], dir:[.2,-1], len:2.06, r0:.25, r1:.17, cuff:.1} },
+};
+const TB=.8, NC=144, NR=110;
+function lerpKeys(keys,y){
+  if(y<=keys[0][0]) return [keys[0][1],keys[0][2]];
+  for(let i=1;i<keys.length;i++){ if(y<=keys[i][0]){ const [y0,a0,b0]=keys[i-1],[y1,a1,b1]=keys[i]; const t=(1-Math.cos(Math.PI*(y-y0)/(y1-y0)))/2; return [a0+(a1-a0)*t,b0+(b1-b0)*t]; } }
+  const k=keys[keys.length-1]; return [k[1],k[2]];
+}
+function torsoPoint(c,t,th){
+  let y,rx,rz;
+  if(t<=TB){ y=c.yh+(c.ys-c.yh)*(t/TB); [rx,rz]=lerpKeys(c.keys,y); }
+  else{
+    const k=(t-TB)/(1-TB), [Rx,Rz]=lerpKeys(c.keys,c.ys), yn=c.yn-c.drop*Math.pow(Math.max(0,Math.cos(th)),4);
+    y=c.ys+(yn-c.ys)*Math.sin(k*Math.PI/2); const e=Math.cos(k*Math.PI/2);
+    rx=c.neck[0]+(Rx-c.neck[0])*e; rz=c.neck[1]+(Rz-c.neck[1])*e;
+  }
+  // soft drape folds toward the hem
+  const fold=1+0.012*Math.sin(th*9+y*1.7)*Math.max(0,Math.min(1,(0.3-y)/1.2));
+  const s=Math.sin(th), co=Math.cos(th), P=2.3;
+  return [rx*fold*Math.sign(s)*Math.pow(Math.abs(s),2/P), y, rz*fold*Math.sign(co)*Math.pow(Math.abs(co),2/P)];
+}
+// u runs by arc length starting at the wearer's right side, so the front centre sits at u=.25 and the back centre at u=.75
+function buildTorso(c){
+  const pos=[], uv=[], idx=[], rows=[];
+  for(let j=0;j<=NR;j++){
+    const t=j/NR, ring=[];
+    for(let i=0;i<=NC;i++) ring.push(torsoPoint(c,t,-Math.PI/2+i/NC*2*Math.PI));
+    rows.push(ring);
+  }
+  // vertical coordinate from the front meridian length
+  const fi=NC/4, vs=[0];
+  for(let j=1;j<=NR;j++){ const a=rows[j-1][fi], b=rows[j][fi]; vs.push(vs[j-1]+Math.hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])); }
+  const vT=vs[NR];
+  rows.forEach((ring,j)=>{
+    const d=[0]; for(let i=1;i<=NC;i++){ const a=ring[i-1],b=ring[i]; d.push(d[i-1]+Math.hypot(a[0]-b[0],a[2]-b[2])); }
+    ring.forEach((p,i)=>{ pos.push(...p); uv.push(d[i]/d[NC], vs[j]/vT); });
+  });
+  for(let j=0;j<NR;j++) for(let i=0;i<NC;i++){ const a=j*(NC+1)+i, b=a+NC+1; idx.push(a,b,a+1, b,b+1,a+1); }
+  const geo=new THREE.BufferGeometry();
+  geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+  geo.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
+  geo.setIndex(idx); geo.computeVertexNormals();
+  const n=geo.attributes.normal; // weld seam normals
+  for(let j=0;j<=NR;j++){ const a=j*(NC+1), b=a+NC; const x=(n.getX(a)+n.getX(b))/2,y=(n.getY(a)+n.getY(b))/2,z=(n.getZ(a)+n.getZ(b))/2; n.setXYZ(a,x,y,z); n.setXYZ(b,x,y,z); }
+  // chest perimeter and height mapping for undistorted logos
+  const jc=Math.round(((0.6-c.yh)/(c.ys-c.yh))*TB*NR); let per=0; for(let i=1;i<=NC;i++){ const a=rows[jc][i-1],b=rows[jc][i]; per+=Math.hypot(a[0]-b[0],a[2]-b[2]); }
+  const frontY=rows.map(r=>r[fi][1]);
+  const vAt=y=>{ for(let j=1;j<=NR;j++){ if(frontY[j]>=y){ const f=(y-frontY[j-1])/(frontY[j]-frontY[j-1]); return (vs[j-1]+f*(vs[j]-vs[j-1]))/vT; } } return 1; };
+  return {geo, rows, per, vT, vAt};
+}
+
+// ---------- Fabric painting ----------
+const TW=2048, TH=1400;
+function canvasOf(w,h){ const c=document.createElement('canvas'); c.width=w; c.height=h; return c; }
+function knit(ctx,w,h){ ctx.save(); ctx.globalAlpha=.045; for(let y=0;y<h;y+=4){ ctx.fillStyle=(y/4)%2?'#000':'#fff'; ctx.fillRect(0,y,w,2); } ctx.restore(); }
+function lum(hex){ const n=parseInt(hex.slice(1),16); return (0.299*(n>>16)+0.587*(n>>8&255)+0.114*(n&255))/255; }
+function logoBox(unit){ const r=S.logo.width/S.logo.height; return r>=1 ? [unit, unit/r] : [unit*r, unit]; }
+
+function paintTorso(g, T){
+  const c=canvasOf(TW,TH), x=c.getContext('2d'), col=S3.col[g], d=S3.design[g];
+  const ppu=TW/T.per, vpu=TH*(T.vAt(0.9)-T.vAt(0.5))/0.4;
+  const V=y=>(1-T.vAt(y))*TH, FC=.25*TW, BC=.75*TW, F=u=>FC+u*ppu, B=u=>BC-u*ppu; // B(u): wearer's left (+x) is at smaller canvas x on the back
+  const G=GARMENTS[g];
+  x.fillStyle=col.main; x.fillRect(0,0,TW,TH);
+  x.fillStyle=col.second;
+  if(d==='stripes'){ const sw=.17*ppu; for(let px=FC-sw/2-Math.ceil(FC/(2*sw))*2*sw; px<TW; px+=2*sw) x.fillRect(px,0,sw,TH); }
+  if(d==='hoops'){ for(let y=G.yh; y<1.4; y+=.5) x.fillRect(0,V(y+.25),TW,V(y)-V(y+.25)); }
+  if(d==='halves') x.fillRect(FC,0,BC-FC,TH);
+  if(d==='sash'){
+    const band=(ax,ay,bx,by,w)=>{ x.beginPath(); x.moveTo(ax-w,ay); x.lineTo(ax+w,ay); x.lineTo(bx+w,by); x.lineTo(bx-w,by); x.closePath(); x.fill(); };
+    band(F(-.62),0,F(.7),TH,.2*ppu); band(B(-.62),0,B(.7),TH,.2*ppu);
+  }
+  if(d==='blaze'){
+    [[F,1],[B,-1]].forEach(([P,s])=>{
+      for(let i=0;i<30;i++){ const t=i/30, x0=P(-.95+t*1.5), w=(4+(1-t)*14)*s, top=V(-.2+t*.9), dx=(V(G.yh)-top)*.62*s;
+        x.globalAlpha=.25+.65*(1-t); x.beginPath(); x.moveTo(x0,TH); x.lineTo(x0+w,TH); x.lineTo(x0+w+dx,top); x.lineTo(x0+dx,top); x.closePath(); x.fill(); }
+      x.globalAlpha=1;
+    });
+  }
+  if(d==='fade'){ const gr=x.createLinearGradient(0,TH,0,V(.4)); gr.addColorStop(0,col.second); gr.addColorStop(1,col.second+'00'); x.fillStyle=gr; x.fillRect(0,0,TW,TH); }
+  if(d==='band'){ x.fillRect(0,V(.62),TW,V(.4)-V(.62)); }
+  if(d==='yoke'){ x.fillRect(0,0,TW,V(.9)); }
+  if(d==='raglan'){
+    const n=.27*ppu; x.beginPath(); x.moveTo(0,0); x.lineTo(0,V(.72)); x.lineTo(FC-n,0); x.lineTo(FC+n,0); x.lineTo(.5*TW,V(.72)); x.lineTo(BC-n,0); x.lineTo(BC+n,0); x.lineTo(TW,V(.72)); x.lineTo(TW,0); x.closePath(); x.fill();
+  }
+  if(g==='jacket'){ x.fillStyle=col.trim; x.fillRect(0,V(G.yh+.1),TW,TH); }
+  knit(x,TW,TH);
+
+  // polo placket
+  if(g==='polo'){
+    x.fillStyle=col.main; x.strokeStyle='rgba(0,0,0,.28)'; x.lineWidth=3;
+    const w=.075*ppu; x.fillRect(FC-w,0,2*w,V(.8)); x.strokeRect(FC-w,0,2*w,V(.8));
+    x.fillStyle='rgba(0,0,0,.4)'; [1.05,.9].forEach(y=>{ x.beginPath(); x.arc(FC,V(y),9,0,7); x.fill(); });
+  }
+  // logo
+  const sc=S.size/100, drawLogo=(cx,cy,unit)=>{ const [w,h]=logoBox(unit); x.drawImage(S.logo,cx-w*ppu/2,V(cy)-h*vpu/2,w*ppu,h*vpu); };
+  if(place3()==='left') drawLogo(F(g==='jacket'?.36:.33), .78, .27*sc);
+  else drawLogo(FC, g==='polo'?.5:.6, .5*sc);
+  // back
+  if(g==='kit'){
+    x.fillStyle=lum(col.main)>.55?'#14171f':'#ffffff'; x.textAlign='center'; x.textBaseline='middle';
+    const txt=(s,y,size)=>{ x.save(); x.translate(BC,V(y)); x.scale(ppu/vpu,1); x.font=`700 ${size*vpu}px Montserrat, sans-serif`; x.fillText(s,0,0); x.restore(); };
+    if(S3.name) txt(S3.name.toUpperCase(),.86,.17);
+    if(S3.num) txt(S3.num,.22,.78);
+  } else drawLogo(BC,.95,.14);
+  return c;
+}
+function paintSleeve(g, side){ // side: +1 wearer's left (x>0), -1 right
+  const c=canvasOf(512,512), x=c.getContext('2d'), col=S3.col[g], d=S3.design[g], cuff=GARMENTS[g].sleeve.cuff;
+  let base=col.main;
+  if(d==='raglan' || (d==='halves' && side>0)) base=col.second;
+  x.fillStyle=base; x.fillRect(0,0,512,512);
+  if(d==='yoke'){ x.fillStyle=col.second; x.fillRect(0,0,512,512*(g==='jacket'?.18:.4)); }
+  knit(x,512,512);
+  x.fillStyle=col.trim; x.fillRect(0,512*(1-cuff),512,512*cuff);
+  if(g==='polo'){ x.fillStyle=col.main; x.fillRect(0,512*(1-cuff*.55),512,512*cuff*.2); }
+  return c;
+}
+function paintPlain(color,w=256,h=256,draw){ const c=canvasOf(w,h), x=c.getContext('2d'); x.fillStyle=color; x.fillRect(0,0,w,h); knit(x,w,h); if(draw) draw(x,w,h); return c; }
+
+// ---------- 3D scene ----------
+const canvas=document.getElementById('gl');
+let renderer, scene, camera, controls, garment, anis=8;
+function fabric(c,extra={}){ const t=new THREE.CanvasTexture(c); t.anisotropy=anis; t.encoding=THREE.sRGBEncoding; return new THREE.MeshStandardMaterial(Object.assign({map:t,roughness:.78,metalness:0,side:THREE.DoubleSide},extra)); }
+function solid(color,extra={}){ return new THREE.MeshStandardMaterial(Object.assign({color:new THREE.Color(color).convertSRGBToLinear(),roughness:.75,side:THREE.DoubleSide},extra)); }
+
+function ringStrip(ring0, ring1, segs, skip, mat){ // smooth band between two rings of points
+  const pos=[], idx=[], cols=ring0.length; let k=0; const keep=[];
+  for(let i=0;i<cols;i++) if(!skip(i)) keep.push(i);
+  keep.forEach(i=>{ for(let s=0;s<=segs;s++){ const t=s/segs, a=ring0[i], b=ring1[i], lift=Math.sin(t*Math.PI)*.025;
+    pos.push(a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t+lift, a[2]+(b[2]-a[2])*t); } });
+  for(let q=0;q<keep.length-1;q++){ if(keep[q+1]-keep[q]!==1) continue; for(let s=0;s<segs;s++){ const a=q*(segs+1)+s, b=a+segs+1; idx.push(a,b,a+1,b,b+1,a+1); } }
+  const geo=new THREE.BufferGeometry(); geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); geo.setIndex(idx); geo.computeVertexNormals();
+  return new THREE.Mesh(geo,mat);
+}
+function tubeAlong(points, r, closed, mat){
+  const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)), closed, 'centripetal');
+  return new THREE.Mesh(new THREE.TubeGeometry(curve, points.length*2, r, 12, closed), mat);
+}
+
+function buildGarment(){
+  const g=S.g, G=GARMENTS[g], col=S3.col[g], grp=new THREE.Group();
+  const T=buildTorso(G);
+  grp.add(new THREE.Mesh(T.geo, fabric(paintTorso(g,T))));
+  const top=T.rows[NR].slice(0,NC);
+
+  // sleeves
+  [1,-1].forEach(side=>{
+    const s=G.sleeve, dir=new THREE.Vector3(s.dir[0]*side,s.dir[1],0).normalize();
+    const geo=new THREE.CylinderGeometry(s.r0,s.r1,s.len,72,24,true,Math.PI,Math.PI*2); geo.scale(1,1,.9);
+    const m=new THREE.Mesh(geo, fabric(paintSleeve(g,side)));
+    m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0), dir.clone().negate());
+    m.position.set(s.start[0]*side,s.start[1],0).addScaledVector(dir,s.len/2);
+    grp.add(m);
+    // shoulder cap that blends the sleeve into the torso
+    const cap=new THREE.Mesh(new THREE.SphereGeometry(s.r0*.98,48,32), m.material);
+    cap.scale.set(1,.9,.82); cap.position.set(s.start[0]*side+dir.x*.04, s.start[1]+dir.y*.04, 0); grp.add(cap);
+  });
+
+  // collars
+  const out=(p,f,dy=0)=>[p[0]*f,p[1]+dy,p[2]*f];
+  if(g==='kit'){
+    grp.add(tubeAlong(top.map(p=>out(p,1.02,-.005)), .034, true, solid(col.trim)));
+  }
+  if(g==='polo'){
+    const th=i=>-Math.PI/2+i/NC*2*Math.PI, open=i=>Math.abs(th(i))<.2;
+    const r0=top.map(p=>out(p,1.01,.03)), r1=top.map(p=>out(p,1.75,-.15));
+    grp.add(ringStrip(r0,r1,8,open,fabric(paintPlain(col.main))));
+    const edge=[]; for(let i=NC/4+Math.ceil(.2/(2*Math.PI)*NC)+1;i<NC/4+NC-Math.ceil(.2/(2*Math.PI)*NC);i++) edge.push(r1[i%NC].map((v,k)=>k===1?v-.004:v*1.003));
+    grp.add(tubeAlong(edge,.014,false,solid(col.trim)));
+    grp.add(tubeAlong(top.map(p=>out(p,1.0,.03)),.02,true,solid(col.main)));
+  }
+  if(g==='jacket'){
+    const th=i=>-Math.PI/2+i/NC*2*Math.PI, open=i=>Math.abs(th(i))<.035;
+    const r0=top.map(p=>out(p,1.01,-.01)), r1=top.map(p=>out(p,.97,.15));
+    grp.add(ringStrip(r0,r1,6,open,fabric(paintPlain(col.trim))));
+    grp.add(tubeAlong(r1.filter((_,i)=>!open(i)).slice(0),.012,false,solid(col.trim)));
+    // zip
+    const zip=[]; for(let j=4;j<=NR;j+=2){ const p=T.rows[j][NC/4]; zip.push([p[0],p[1],p[2]+.012]); } zip.push([0,G.yn+.15,top[NC/4][2]*.97+.012]);
+    const metal=solid('#2a2c31',{roughness:.35,metalness:.6});
+    grp.add(tubeAlong(zip,.011,false,metal));
+    const pull=new THREE.Mesh(new THREE.BoxGeometry(.05,.11,.02),metal); pull.position.set(0,G.yn+.06,top[NC/4][2]+.03); grp.add(pull);
+  }
+
+  // shorts
+  if(g==='kit'){
+    const sh=col.shorts, waist=new THREE.Mesh(new THREE.CylinderGeometry(.66,.69,.44,96,6,true,Math.PI,Math.PI*2), fabric(paintPlain(sh,512,128)));
+    waist.scale.z=.58; waist.position.y=-1.38; grp.add(waist);
+    [1,-1].forEach(side=>{
+      const c=paintPlain(sh,512,512,(x,w,h)=>{ x.fillStyle=col.trim; x.fillRect(w*(side>0?.73:.23),0,w*.04,h);
+        if(side>0){ const [lw,lh]=logoBox(.5); x.drawImage(S.logo,w*.55-lw*80/2,h*.72-lh*90/2,lw*80,lh*90); } });
+      const leg=new THREE.Mesh(new THREE.CylinderGeometry(.35,.385,.7,96,10,true,Math.PI,Math.PI*2), fabric(c));
+      leg.position.set(.355*side,-1.86,0); leg.rotation.z=.07*side; leg.scale.z=.98; grp.add(leg);
+    });
+  }
+
+  const ymin = g==='kit' ? -2.22 : G.yh;
+  grp.userData.center=(ymin+G.yn)/2; grp.userData.floor=ymin;
+  return grp;
+}
+function disposeGroup(g){ g.traverse(o=>{ if(o.geometry) o.geometry.dispose(); if(o.material){ if(o.material.map) o.material.map.dispose(); o.material.dispose(); } }); }
+
+let shadow;
+function build(){
+  if(!renderer) return;
+  if(garment){ scene.remove(garment); disposeGroup(garment); }
+  garment=buildGarment(); garment.position.y=-garment.userData.center; scene.add(garment);
+  shadow.position.y=garment.userData.floor-garment.userData.center-.18;
+}
+function initGL(){
+  if(!window.THREE || !THREE.OrbitControls) throw new Error('the 3D library did not load');
+  renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.outputEncoding=THREE.sRGBEncoding;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.05;
+  anis=renderer.capabilities.getMaxAnisotropy();
+  scene=new THREE.Scene();
+  camera=new THREE.PerspectiveCamera(28,1,0.1,60); camera.position.set(0,.4,9.6);
+  scene.add(new THREE.HemisphereLight(0xfff4e2,0x1d2a44,.85));
+  const key=new THREE.DirectionalLight(0xffffff,1.25); key.position.set(3.5,5,6); scene.add(key);
+  const fill=new THREE.DirectionalLight(0xdfe8ff,.45); fill.position.set(-5,1,4); scene.add(fill);
+  const rim=new THREE.DirectionalLight(0xe3cd8c,.6); rim.position.set(-4,3,-6); scene.add(rim);
+  const back=new THREE.DirectionalLight(0xffffff,.7); back.position.set(3,3,-7); scene.add(back);
+  const sc=canvasOf(256,256), sx=sc.getContext('2d'), gr=sx.createRadialGradient(128,128,4,128,128,128); gr.addColorStop(0,'rgba(0,0,0,.45)'); gr.addColorStop(1,'rgba(0,0,0,0)'); sx.fillStyle=gr; sx.fillRect(0,0,256,256);
+  shadow=new THREE.Mesh(new THREE.PlaneGeometry(2.6,1.1),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false})); shadow.rotation.x=-Math.PI/2; scene.add(shadow);
+  controls=new THREE.OrbitControls(camera,canvas);
+  controls.enablePan=false; controls.enableDamping=true; controls.minDistance=6; controls.maxDistance=14;
+  controls.minPolarAngle=Math.PI*.3; controls.maxPolarAngle=Math.PI*.62;
+  controls.autoRotate=!matchMedia('(prefers-reduced-motion: reduce)').matches; controls.autoRotateSpeed=1.2;
+  controls.addEventListener('start',()=>{controls.autoRotate=false;});
+  new ResizeObserver(resize).observe(canvas); resize();
+  (function loop(){ requestAnimationFrame(loop); if(S.view!=="3d") return; controls.update(); renderer.render(scene,camera); })();
+}
+function resize(){ const w=canvas.clientWidth, h=canvas.clientHeight; if(!w||!h) return; renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix(); }
+function setView(v){ controls.autoRotate=false; const d=camera.position.length(); camera.position.set(0,.4, v==='back'?-d:d); controls.update(); }
+
+function designIcon(g,d){ // tiny flat preview of each pattern
+  const c=canvasOf(80,92), x=c.getContext('2d'), col=S3.col[g];
+  x.beginPath(); x.moveTo(26,6); x.quadraticCurveTo(40,16,54,6); x.lineTo(78,20); x.lineTo(70,36); x.lineTo(62,32); x.lineTo(62,88); x.lineTo(18,88); x.lineTo(18,32); x.lineTo(10,36); x.lineTo(2,20); x.closePath();
+  x.fillStyle=col.main; x.fill(); x.save(); x.clip(); x.fillStyle=col.second;
+  if(d==='stripes') for(let i=0;i<8;i++) x.fillRect(6+i*10,0,5,92);
+  if(d==='hoops') for(let i=0;i<6;i++) x.fillRect(0,14+i*16,80,8);
+  if(d==='halves') x.fillRect(40,0,40,92);
+  if(d==='sash'){ x.beginPath(); x.moveTo(18,22); x.lineTo(30,22); x.lineTo(66,88); x.lineTo(54,88); x.closePath(); x.fill(); }
+  if(d==='blaze') for(let i=0;i<9;i++){ x.globalAlpha=.9-i*.08; x.fillRect(0,0,0,0); x.beginPath(); x.moveTo(20+i*6,92); x.lineTo(23+i*6,92); x.lineTo(53+i*6,40); x.lineTo(50+i*6,40); x.fill(); }
+  x.globalAlpha=1;
+  if(d==='fade'){ const gr=x.createLinearGradient(0,92,0,40); gr.addColorStop(0,col.second); gr.addColorStop(1,col.second+'00'); x.fillStyle=gr; x.fillRect(0,0,80,92); }
+  if(d==='band') x.fillRect(0,44,80,12);
+  if(d==='yoke') x.fillRect(0,0,80,26);
+  if(d==='raglan'){ x.beginPath(); x.moveTo(0,0); x.lineTo(30,6); x.lineTo(18,40); x.lineTo(0,40); x.fill(); x.beginPath(); x.moveTo(80,0); x.lineTo(50,6); x.lineTo(62,40); x.lineTo(80,40); x.fill(); }
+  x.restore(); x.lineWidth=2; x.strokeStyle='rgba(255,255,255,.25)'; x.stroke();
+  return c;
+}
+
+// ---------- Drag the logo ----------
+let drag=null;
+function ptr(e){ const r=cv.getBoundingClientRect(), d=layout?layout.dpr:1; return [(e.clientX-r.left)*d,(e.clientY-r.top)*d]; }
+function inBox([x,y]){ if(!layout) return false; const [bx,by,bw,bh]=layout.box, m=10*layout.dpr; return x>=bx-m&&x<=bx+bw+m&&y>=by-m&&y<=by+bh+m; }
+cv.addEventListener('pointerdown',e=>{ const p=ptr(e); if(!inBox(p)) return; drag={p,start:(S.nudge[layout.v.key]||[0,0]).slice()}; cv.setPointerCapture(e.pointerId); cv.classList.add('dragging'); e.preventDefault(); });
+cv.addEventListener('pointermove',e=>{
+  const p=ptr(e);
+  if(!drag){ cv.classList.toggle('grab',inBox(p)); return; }
+  const {iw,ih,k,v}=layout; S.nudge[v.key]=[drag.start[0]+(p[0]-drag.p[0])/(iw*k), drag.start[1]+(p[1]-drag.p[1])/(ih*k)]; draw();
+});
+['pointerup','pointercancel'].forEach(t=>cv.addEventListener(t,()=>{ drag=null; cv.classList.remove('dragging'); }));
+new ResizeObserver(()=>draw()).observe(cv);
+
+// ---------- Controls ----------
+const $=id=>document.getElementById(id);
+function seg(el, items, current, onPick){
+  el.innerHTML=''; items.forEach(([k,label])=>{ const b=document.createElement('button'); b.type='button'; b.textContent=label; b.setAttribute('aria-pressed',k===current); b.onclick=()=>onPick(k); el.appendChild(b); });
+}
+function chips(list, current, onPick){
+  const el=$('chips'); el.innerHTML='';
+  list.forEach(([name,sw],i)=>{ const b=document.createElement('button'); b.type='button'; b.className='chip'; b.setAttribute('aria-pressed',i===current);
+    b.innerHTML=`<i style="background:${sw}"></i>${name}`; b.onclick=()=>onPick(i); el.appendChild(b); });
+}
+function renderUI(){
+  const g=S.g, is3d=S.view==='3d';
+  if(S.view==='player' && (g!=='kit' || !KIT[S.kit.d].player)) S.view='photo';
+  seg($('garmentSeg'), PRODUCTS.filter(p=>!p.start).map(p=>[p.id,p.name]), g, k=>{S.g=k; update();});
+  seg($('viewSeg'), VIEWS.filter(v=>v[0]!=='player'||(g==='kit'&&KIT[S.kit.d].player)), S.view, k=>{S.view=k; update();});
+  $('d3Ctl').hidden=!is3d; $('c3Ctl').hidden=!is3d; $('backCtl').hidden=!(is3d&&g==='kit');
+  $('designCtl').hidden=is3d||g!=='kit'; $('colourCtl').hidden=is3d;
+  $('view').hidden=is3d; $('gl').hidden=!is3d; $('stage').classList.toggle('dark',is3d);
+  $('resetPos').hidden=is3d; $('stageHint').textContent= is3d ? 'Drag to turn the model. Colours and patterns here are free choice.' : 'Drag the logo to move it.';
+  if(is3d) render3dUI();
+  if(is3d){
+    seg($('placeSeg'), [['left','Left chest'],['centre','Centre chest']], place3(), k=>{S.place[g]=k; update();});
+    $('vBack').hidden=false; $('vFront').setAttribute('aria-pressed','false'); $('vBack').setAttribute('aria-pressed','false');
+    $('sizeVal').textContent=S.size+'%'; $('stageTag').textContent=PRODUCTS.find(p=>p.id===g).full+' · 3D';
+    return;
+  }
+  if(g==='kit'){
+    const ds=$('designs'); ds.innerHTML='';
+    KIT.forEach((d,i)=>{
+      if(i===0||(!!d.dir)!==(!!KIT[i-1].dir)){ const h=document.createElement('p'); h.className='dgroup'; h.textContent=d.dir?'Training collection':'Blank kits'; ds.appendChild(h); }
+      const b=document.createElement('button'); b.type='button'; b.setAttribute('aria-pressed',i===S.kit.d);
+      b.innerHTML=`<img src="img/${d.dir||'kit-blank'}/${d.id}.jpg" alt="" loading="lazy">${d.name}`; b.onclick=()=>{S.kit={d:i,s:d.pick}; update();}; ds.appendChild(b); });
+    $('designName').textContent=KIT[S.kit.d].name;
+    const sh=KIT[S.kit.d].shirts; chips(sh, S.kit.s, i=>{S.kit.s=i; update();}); $('colourName').textContent=sh[S.kit.s][0];
+  } else {
+    const list = g==='polo'?POLO:JACKET; chips(list, S[g], i=>{S[g]=i; update();}); $('colourName').textContent=list[S[g]][0];
+  }
+  const pl=placesFor(g); if(!pl.some(p=>p[0]===S.place[g])) S.place[g]='left';
+  seg($('placeSeg'), pl, S.place[g], k=>{S.place[g]=k; update();});
+  $('sizeVal').textContent=S.size+'%';
+  const back=S.place[g]==='back';
+  $('vBack').hidden=!placesFor(g).some(p=>p[0]==='back'); $('vFront').setAttribute('aria-pressed',!back); $('vBack').setAttribute('aria-pressed',back);
+}
+function render3dUI(){
+  const g=S.g, col=S3.col[g];
+  const ds=$('d3Designs'); ds.innerHTML='';
+  DESIGNS3[g].forEach(([k,label])=>{ const b=document.createElement('button'); b.type='button'; b.setAttribute('aria-pressed',S3.design[g]===k);
+    b.appendChild(designIcon(g,k)); b.append(label); b.onclick=()=>{S3.design[g]=k; update();}; ds.appendChild(b); });
+  $('d3Name').textContent=DESIGNS3[g].find(d=>d[0]===S3.design[g])[1];
+  const ps=$('presets'); ps.innerHTML='';
+  PRESETS3[g].forEach(p=>{ const b=document.createElement('button'); b.type='button'; b.className='preset'; b.title=p[0]; b.setAttribute('aria-label',p[0]);
+    b.innerHTML=`<i style="background:${p[1]}"></i><i style="background:${p[2]}"></i>`;
+    b.onclick=()=>{ Object.assign(S3.col[g],{main:p[1],second:p[2],trim:p[3]}); if(p[4]) S3.col[g].shorts=p[4]; update(); }; ps.appendChild(b); });
+  $('cMain').value=col.main; $('cSecond').value=col.second; $('cTrim').value=col.trim; $('cShorts').value=col.shorts;
+  $('shortsPick').hidden=g!=='kit';
+}
+let glReady=false, glFailed=false;
+function show3d(){
+  if(glFailed) return;
+  if(!glReady){
+    try{ initGL(); glReady=true; }
+    catch(err){ glFailed=true; $('stage').insertAdjacentHTML('beforeend',`<div class="stage-err">The 3D view could not start because ${err.message}. The photo views still work.</div>`); return; }
+  }
+  resize(); build();
+}
+function update(){ renderUI(); if(S.view==='3d') show3d(); else draw(); }
+function refresh(){ if(S.view==='3d'){ if(glReady) build(); } else draw(); }
+$('vFront').onclick=()=>{ if(S.view==='3d') return setView('front'); if(S.place[S.g]==='back'){ S.place[S.g]='left'; update(); } };
+$('vBack').onclick=()=>{ if(S.view==='3d') return setView('back'); S.place[S.g]='back'; update(); };
+[['cMain','main'],['cSecond','second'],['cTrim','trim'],['cShorts','shorts']].forEach(([id,k])=>{
+  $(id).addEventListener('input',e=>{ S3.col[S.g][k]=e.target.value; refresh(); });
+  $(id).addEventListener('change',()=>renderUI());
+});
+$('nameIn').addEventListener('input',e=>{ S3.name=e.target.value.slice(0,12); refresh(); });
+$('numIn').addEventListener('input',e=>{ S3.num=e.target.value.replace(/\D/g,'').slice(0,2); e.target.value=S3.num; refresh(); });
+$('resetPos').onclick=()=>{ if(layout){ delete S.nudge[layout.v.key]; draw(); } };
+$('sizeIn').addEventListener('input',e=>{ S.size=+e.target.value; $('sizeVal').textContent=S.size+'%'; refresh(); });
+$('logoIn').addEventListener('change',e=>{
+  const f=e.target.files[0]; if(!f) return;
+  const img=new Image();
+  img.onload=()=>{ S.logo=img; S.logoLabel=f.name; $('logoName').textContent=f.name; $('logoThumb').src=img.src; refresh(); };
+  img.onerror=()=>{ $('logoName').textContent='That file could not be read as an image. Try a PNG or JPG.'; };
+  img.src=URL.createObjectURL(f);
+});
+
+// ---------- Product cards ----------
+const host=$('products');
+PRODUCTS.forEach(p=>{
+  const card=document.createElement('article'); card.className='card';
+  const src=n=>`img/${p.dir}/${n}.jpg`;
+  card.innerHTML=`<div class="card-main"><img alt="${p.full}" src="${src(p.imgs[0])}" loading="lazy"></div>
+    <div class="thumbs" role="group" aria-label="${p.name} photos"></div>
+    <div class="card-body"><span class="cat">${p.cat}</span><h3>${p.full}</h3>
+    <dl class="specs">${p.specs.map(([k,v])=>`<dt>${k}</dt><dd>${v??'<span class="tbd">Confirming with supplier</span>'}</dd>`).join('')}</dl>
+    <button class="btn" type="button">Add my logo</button></div>`;
+  const main=card.querySelector('.card-main img'), th=card.querySelector('.thumbs');
+  p.imgs.forEach((n,i)=>{ const b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label',`Photo ${i+1}`); b.setAttribute('aria-current',i===0);
+    b.innerHTML=`<img src="${src(n)}" alt="" loading="lazy">`;
+    b.onclick=()=>{ main.src=src(n); th.querySelectorAll('button').forEach(x=>x.setAttribute('aria-current',x===b)); };
+    th.appendChild(b); });
+  card.querySelector('.btn').onclick=()=>{ S.g=p.id; if(p.start){ const i=KIT.findIndex(d=>d.id===p.start); S.kit={d:i,s:KIT[i].pick}; S.view='photo'; } update(); $('studio').scrollIntoView({behavior:'smooth'}); };
+  host.appendChild(card);
+});
+
+// ---------- Quote ----------
+$('qForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=$('qName').value.trim(), contact=$('qContact').value.trim();
+  $('summary').hidden=false; $('copyOk').textContent='';
+  if(!name||!contact){ $('snap').hidden=true; $('sumText').textContent='Add your name and an email or WhatsApp number so we can reply.'; return; }
+  const v=current(), p=PRODUCTS.find(x=>x.id===S.g), lines=[
+    'A·Connect Teamwear — quote request',
+    `Name: ${name}`, $('qClub').value.trim() && `Club/company: ${$('qClub').value.trim()}`, `Contact: ${contact}`,
+    `Garment: ${p.full}`,
+    ...(S.view==='3d'
+      ? [`3D design: ${DESIGNS3[S.g].find(d=>d[0]===S3.design[S.g])[1]}`, `Colours: main ${S3.col[S.g].main}, pattern ${S3.col[S.g].second}, trim ${S3.col[S.g].trim}`+(S.g==='kit'?`, shorts ${S3.col[S.g].shorts}`:''),
+         S.g==='kit' && (S3.name||S3.num) && `Back: ${S3.name||'—'} ${S3.num||''}`.trim()]
+      : [v.design && `Design: ${v.design}`, `Colour: ${v.colour}`]),
+    `Logo: ${S.logoLabel}, ${({left:'left chest',centre:'centre chest',back:'back'})[S.view==='3d'?place3():S.place[S.g]]}, ${S.size}%`,
+    `Quantity: ${$('qQty').value||'—'}`, $('qNotes').value.trim() && `Notes: ${$('qNotes').value.trim()}`
+  ].filter(Boolean);
+  $('sumText').textContent=lines.join('\n');
+  if(S.view==='3d' && glReady) renderer.render(scene,camera);
+  try{ $('snap').src=(S.view==='3d'&&glReady?$('gl'):cv).toDataURL('image/jpeg',.85); $('snap').hidden=false; }catch(err){ $('snap').hidden=true; }
+});
+$('copyBtn').addEventListener('click',()=>{
+  const t=$('sumText').textContent;
+  navigator.clipboard.writeText(t).then(()=>{$('copyOk').textContent='Copied. Paste it into WhatsApp or email to send it to A·Connect.';})
+  .catch(()=>{ const r=document.createRange(); r.selectNodeContents($('sumText')); const s=getSelection(); s.removeAllRanges(); s.addRange(r); $('copyOk').textContent='Text selected. Press Ctrl+C or ⌘C to copy.'; });
+});
+
+update();
+document.fonts && document.fonts.ready.then(()=>draw());
+</script>

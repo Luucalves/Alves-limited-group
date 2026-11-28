@@ -1,0 +1,50 @@
+{
+  "supplier": "77-sports (Yupoo)",
+  "extracted": "2026-10-27",
+  "note": "Only unbranded items. Prices are not on the supplier site; fill in after the supplier quote.",
+  "products": [
+    {
+      "id": "kit-blank",
+      "name": "Football training kit (shirt + shorts + socks)",
+      "category": "Kits",
+      "garment": "tshirt",
+      "material": "100% polyester",
+      "feel": "medium thickness, slight stretch, medium softness, regular fit",
+      "sizes": {
+        "kids": ["16 (90-100cm)", "18 (100-110cm)", "20 (110-120cm)", "22 (120-130cm)", "24 (130-140cm)", "26 (140-150cm)", "28 (150-155cm)", "30 (155-160cm)"],
+        "adult": ["S", "M", "L", "XL", "2XL"]
+      },
+      "colors": "multiple sublimated designs, see photos",
+      "price": null,
+      "moq": null,
+      "images": "img/kit-blank/001.jpg … 017.jpg (001 = size chart)",
+      "source": "https://77-sports.x.yupoo.com/albums/135586809"
+    },
+    {
+      "id": "polo-blank",
+      "name": "Polo shirt, contrast-tipped collar and cuffs",
+      "category": "Polos",
+      "garment": "polo",
+      "material": null,
+      "sizes": { "adult": null },
+      "colors": ["white", "royal blue", "black", "red", "grey"],
+      "price": null,
+      "moq": null,
+      "images": "img/polo-blank/001.jpg … 023.jpg (001-007 fabric close-ups, 023 = all colours)",
+      "source": "https://77-sports.x.yupoo.com/albums/260044314"
+    },
+    {
+      "id": "jacket-blank",
+      "name": "Full-zip training jacket (9006)",
+      "category": "Jackets",
+      "garment": "jacket",
+      "material": null,
+      "sizes": { "adult": ["S", "M", "L", "XL", "2XL", "3XL"] },
+      "colors": "several colour blocks, see photos",
+      "price": null,
+      "moq": null,
+      "images": "img/jacket-blank/001.jpg … 049.jpg",
+      "source": "https://77-sports.x.yupoo.com/albums/146611419"
+    }
+  ]
+}

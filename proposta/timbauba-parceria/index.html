@@ -1,0 +1,622 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Timbaúba × Alves Limited Group · Proposta de parceria</title>
+<link rel="icon" href="/favicon-32x32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#0b1626;--panel:#0f2138;--line:#22395c;--gold:#d4b25a;--cyan:#5fd4ff;--cream:#f2ead8;--body:#b9c3d4;--mute:#8592a8;--green:#3db87a}
+html,body{margin:0;height:100%;background:#050c17;overflow:hidden}
+*{margin:0;box-sizing:border-box} ul{margin:0;padding:0;list-style:none}
+section{position:relative;padding:112px 128px 150px;background:linear-gradient(160deg,#071221 0%,#0d1b2e 62%,#11243d 100%);color:var(--cream);font-family:'Montserrat',Arial,sans-serif;display:flex;flex-direction:column;gap:24px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(95,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,212,255,.05) 1px,transparent 1px);background-size:80px 80px;pointer-events:none}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+.eyebrow.cy{color:var(--cyan)}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:118px;line-height:.98;font-weight:600}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;line-height:1.05;font-weight:600}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+h3{font-size:28px;line-height:1.2;font-weight:600}
+.lead{font-size:32px;line-height:1.45;font-weight:300;color:#c9d1e2}
+.txt{font-size:23px;line-height:1.45;color:var(--body)}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:2px}
+.card{background:#0f2138;border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.card.hot{border-color:var(--gold);box-shadow:0 0 40px rgba(212,178,90,.22)}
+.card.ai{border-color:#2f6f8f;box-shadow:0 0 40px rgba(95,212,255,.14)}
+.num{font-family:'Cormorant Garamond',Georgia,serif;font-size:96px;line-height:1;font-weight:600;color:var(--gold)}
+.tag{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.tag.g{color:var(--gold)}
+.row{display:flex;gap:32px}
+.col{display:flex;flex-direction:column;gap:16px}
+.footer{position:absolute;left:128px;right:128px;bottom:60px;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--mute)}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.fadein{animation:fadein 1.2s ease both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes fadein{from{opacity:0}}
+.glow{animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 20px rgba(212,178,90,.12)}to{box-shadow:0 0 56px rgba(212,178,90,.38)}}
+
+/* cover */
+#capa h1{max-width:980px}
+/* diagnosis */
+.stat{flex:1}
+.stat .num{font-size:84px}
+.blind li{display:flex;gap:18px;align-items:flex-start;font-size:25px;line-height:1.4;color:var(--cream)}
+.blind li b{color:var(--gold);font-family:'JetBrains Mono',monospace;font-weight:500;font-size:22px;padding-top:3px}
+/* who */
+.brand{flex:1;border-top:3px solid var(--c);padding-top:18px}
+.brand h3{font-size:26px}
+.person{display:flex;gap:18px;align-items:center}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.person p{font-size:20px;color:var(--body);line-height:1.35}
+.person strong{display:block;color:var(--cream);font-size:23px}
+/* engine diagram */
+.engine{position:relative;width:1664px;height:560px;margin-top:8px}
+.engine svg{position:absolute;inset:0}
+.node{position:absolute;width:400px;height:84px;border-radius:16px;background:#0f2138;border:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:0 22px;font-size:22px;line-height:1.25}
+.node i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--cyan);min-width:34px}
+.node.out{border-color:#4d4426}
+.node.out i{color:var(--gold)}
+.core{position:absolute;left:632px;top:120px;width:400px;height:320px;border-radius:28px;border:1px solid var(--cyan);background:radial-gradient(circle at 50% 40%,#123a5a 0%,#0c2236 70%);box-shadow:0 0 80px rgba(95,212,255,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:30px}
+.core .ring{width:96px;height:96px;border-radius:50%;border:2px solid var(--cyan);display:grid;place-items:center;animation:pulse 2.4s ease-in-out infinite}
+.core .ring span{width:40px;height:40px;border-radius:50%;background:var(--cyan);box-shadow:0 0 30px var(--cyan)}
+@keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 40px rgba(95,212,255,.5)}}
+.core h3{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600}
+.core p{font-size:20px;color:var(--body);line-height:1.35}
+/* chat */
+.phone{width:640px;height:850px;margin-top:-56px;border-radius:44px;background:#0a1220;border:1px solid #2a3b55;padding:26px 26px 0;display:flex;flex-direction:column;gap:14px;box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden}
+.phone .top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid #1d2c44}
+.phone .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1b2f4f,#0c1a2e);border:1px solid var(--gold);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold)}
+.phone .top b{font-size:22px}.phone .top small{display:block;font-size:17px;color:var(--green)}
+.msg{max-width:84%;padding:14px 20px;border-radius:22px;font-size:20px;line-height:1.38}
+.msg.u{align-self:flex-end;background:linear-gradient(135deg,#7a3cf0,#c13584);color:#fff;border-bottom-right-radius:6px}
+.msg.a{align-self:flex-start;background:#1a2638;color:#e9eef7;border-bottom-left-radius:6px}
+.msg.a::before{content:'IA · AJA';display:block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:2px;color:var(--cyan);margin-bottom:4px}
+.done{align-self:center;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--green);border:1px solid #2b6b4c;border-radius:30px;padding:8px 18px;background:#0d2a1e}
+.chk li{display:flex;gap:16px;font-size:24px;line-height:1.35;align-items:baseline}
+.chk li::before{content:'✓';color:var(--green);font-weight:600}
+.leadcard .k{display:flex;justify-content:space-between;font-size:21px;border-bottom:1px solid #1d2c44;padding:8px 0}
+.leadcard .k span:first-child{color:var(--mute)}
+/* agents */
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.agents .card{padding:34px 34px;min-height:300px}
+.agents .card .n{font-family:'JetBrains Mono',monospace;color:var(--cyan);font-size:20px;letter-spacing:2px}
+.agents .card h3{font-size:30px}
+.agents .card p{font-size:23px;line-height:1.42;color:var(--body)}
+/* bars */
+.bars{display:flex;flex-direction:column;gap:48px;justify-content:center}
+.bar{display:grid;grid-template-columns:240px 1fr 170px;align-items:center;gap:24px;font-size:27px}
+.bar .tr{height:22px;border-radius:12px;background:#0f2138;overflow:hidden}
+.bar .tr span{display:block;height:100%;width:var(--w);border-radius:12px;background:linear-gradient(90deg,#8a7234,var(--gold));transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.4s + var(--i)*150ms)}
+.bar.na .tr span{background:linear-gradient(90deg,#2f6f8f,var(--cyan))}
+@keyframes grow{from{transform:scaleX(0)}}
+.bar b{font-family:'Cormorant Garamond',serif;font-size:46px;color:var(--cream);text-align:right}
+/* doors */
+.door{flex:1;gap:20px;min-height:540px;padding:40px}
+.door .n{font-family:'Cormorant Garamond',serif;font-size:80px;line-height:.9;color:var(--gold)}
+.door h3{font-size:34px}
+.door p{font-size:25px;line-height:1.45;color:var(--body)}
+.door .where{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:1px;color:var(--cyan)}
+/* roadmap */
+.road{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:20px}
+.road::before{content:'';position:absolute;left:0;right:0;top:15px;height:2px;background:linear-gradient(90deg,var(--cyan),var(--gold));transform-origin:left;animation:grow 1.6s ease both}
+.step .dot{width:32px;height:32px;border-radius:50%;background:#0b1626;border:3px solid var(--cyan);margin-bottom:28px;position:relative}
+.step:last-child .dot{border-color:var(--gold)}
+.step .w{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.step h3{font-size:38px;margin:12px 0 16px}
+.step p{font-size:26px;line-height:1.45;color:var(--body)}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.why .card{min-height:440px;padding:38px;gap:16px}
+.why h3{font-size:31px}
+.why p{font-size:24px;line-height:1.45;color:var(--body)}
+.why .ic{font-size:54px}
+/* cta */
+.wa{display:inline-flex;align-items:center;gap:14px;background:#1f8f55;color:#fff;text-decoration:none;font-weight:600;font-size:26px;padding:20px 34px;border-radius:50px;width:max-content}
+
+/* player */
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px}
+#stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;opacity:0;pointer-events:none;transition:opacity .6s ease}
+#stage>section.on{opacity:1;pointer-events:auto}
+#stage>section:not(.on) *{animation:none!important}
+#stage>section:not(.on) .rise,#stage>section:not(.on) .fadein{opacity:0}
+#bar{position:fixed;left:0;bottom:0;height:3px;background:var(--gold);transition:width .4s}
+#nav{position:fixed;right:20px;bottom:16px;display:flex;gap:10px;align-items:center;font:14px 'JetBrains Mono',monospace;color:var(--mute)}
+#nav button{background:#0f2138;color:var(--cream);border:1px solid var(--line);border-radius:20px;width:40px;height:40px;font-size:18px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+/* print (PDF): ?print */
+body.print{overflow:visible;height:auto;background:#071221}
+body.print #stage{position:static;transform:none!important;width:1920px;height:auto}
+body.print #stage>section{position:relative;opacity:1;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body.print *,body.print *::before{animation:none!important;transition:none!important}
+body.print *{box-shadow:none!important}
+body.print #bar,body.print #nav{display:none}
+body.print #stage>section .rise,body.print #stage>section .fadein{opacity:1!important;transform:none!important}
+@page{size:1920px 1080px;margin:0}
+
+/* Águas de Ipanema */
+.shot{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45);background:#fff}
+.shot img{display:block;width:100%}
+.shot .bar3{height:34px;background:#0f1d33;display:flex;align-items:center;gap:9px;padding:0 14px;font:16px 'JetBrains Mono',monospace;color:#8fa3c4}
+.shot .bar3 i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.shot .bar3 i+i{background:#febc2e}.shot .bar3 i+i+i{background:#28c840;margin-right:10px}
+.find li{display:grid;grid-template-columns:52px 1fr;gap:6px 14px;padding:18px 0;border-top:1px solid var(--line)}
+.find li b{grid-row:span 2;font-family:'JetBrains Mono',monospace;font-size:24px;color:#ff6b6b;font-weight:500;padding-top:2px}
+.find li strong{font-size:25px;color:var(--cream);font-weight:600}
+.find li span{font-size:20px;line-height:1.4;color:var(--body)}
+.pin{position:absolute;width:30px;height:30px;border-radius:50%;border:3px solid #ff6b6b;animation:pulse 2s ease-in-out infinite}
+.cmp{flex:1;padding:44px;gap:18px}
+.cmp .k{display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-size:25px;border-bottom:1px solid #1d2c44;padding:14px 0}
+.cmp .k span:first-child{color:var(--mute);font-size:21px}
+.cmp.bad{border-color:#5a2a2e}.cmp.bad .tag{color:#ff8a8a}
+.cmp.good{border-color:var(--gold)}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.rules .card{min-height:330px;padding:34px;gap:14px}
+.rules .card h3{font-size:29px}.rules .card p{font-size:22px;line-height:1.45;color:var(--body)}
+.spf{display:flex;flex-direction:row;align-items:center;gap:40px;margin-top:14px;padding:30px 40px}
+.spf .from,.spf .to{white-space:nowrap;font-family:'Cormorant Garamond',serif;font-size:84px;line-height:1;font-weight:600}
+.spf .from{color:#ff8a8a;text-decoration:line-through;text-decoration-thickness:4px}
+.spf .to{color:var(--gold)}
+.mk{flex:1;padding:44px;gap:20px;min-height:560px}
+.chips{display:flex;flex-wrap:wrap;gap:16px}.chips span{border:1px solid var(--line);border-radius:40px;padding:12px 24px;font-size:23px;color:var(--cream);background:#0f2138}
+.mk h3{font-size:40px}.mk p,.mk li{font-size:28px;line-height:1.45;color:var(--body)}
+.mk li{display:flex;gap:14px}.mk li::before{content:'→';color:var(--gold)}
+.road4{grid-template-columns:repeat(4,1fr)}
+.road4 .step p{font-size:22px}
+.road4 .step h3{font-size:32px}
+.port{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:20px}
+.port .shot{height:440px}.port .shot img{height:406px;object-fit:cover;object-position:left top}
+.port h3{font-size:28px;margin-top:22px}.port p{font-size:21px;line-height:1.45;color:var(--body);margin-top:8px}
+.port .url{font-family:'JetBrains Mono',monospace;font-size:18px;letter-spacing:1px;color:var(--cyan);margin-top:10px}
+.msg.a::before{content:'IA · TIMBAÚBA EXPORT'}
+.msg.u{background:linear-gradient(135deg,#1f6fd1,#2b8fe0)}
+.route path.arc{fill:none;stroke:var(--gold);stroke-width:3;stroke-dasharray:10 12;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-44}}
+.route circle.city{fill:var(--cream)}.route circle.halo{fill:none;stroke:var(--gold);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:halo 2.2s ease-out infinite}
+@keyframes halo{from{transform:scale(.6);opacity:1}to{transform:scale(2.6);opacity:0}}
+.route text{font-family:'JetBrains Mono',monospace;font-size:22px;letter-spacing:3px;fill:var(--cream)}
+.kpis{display:flex;gap:18px;flex-wrap:wrap}.kpis span{border:1px solid var(--line);border-radius:40px;padding:8px 22px;font-size:21px;color:var(--body);background:#0f2138}.kpis b{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--gold);margin-right:6px}
+.eco{display:grid;grid-template-columns:620px 1fr;gap:34px;margin-top:6px}
+.eco .hero .shot img{height:300px;object-fit:cover;object-position:left top}
+.eco .hero h3{font-size:28px;margin:18px 0 8px}
+.pts li{position:relative;padding-left:24px;font-size:19px;line-height:1.38;color:var(--body);margin-top:6px}
+.pts li::before{content:'';position:absolute;left:0;top:10px;width:9px;height:9px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.pts.big li{font-size:25px;padding-left:30px;margin-top:14px}.pts.big li::before{top:13px;width:11px;height:11px}
+.pts li b{color:var(--cream)}
+.brands4{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.brands4 .b{display:flex;flex-direction:column;gap:12px;background:#0f2138;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:16px;padding:16px}
+.brands4 .shot{border-radius:10px;height:118px}.brands4 .shot img{height:118px;object-fit:cover;object-position:left top}
+.brands4 h4{font-size:24px;font-weight:600;color:var(--cream)}
+.brands4 .pts li{font-size:18px;margin-top:4px}
+.phones{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:10px}
+.pcol{display:flex;flex-direction:column;align-items:center;gap:8px}
+.pcol h4{font-size:22px;font-weight:600;color:var(--cream);align-self:stretch;border-top:3px solid var(--c);padding-top:10px;margin-top:4px}
+.pcol .pts{align-self:stretch}.pcol .pts li{font-size:16px;margin-top:3px;line-height:1.32}
+.iphone{position:relative;width:var(--w);padding:9px;border-radius:44px;background:#04070c;box-shadow:0 0 0 2px #2c3548,0 0 0 5px #0d1420,0 30px 70px rgba(0,0,0,.6)}
+.iphone .island{position:absolute;left:50%;top:17px;width:30%;height:22px;margin-left:-15%;border-radius:20px;background:#000;z-index:2}
+.iphone .screen{height:var(--h);border-radius:35px;overflow:hidden;background:#fff}
+.iphone .screen img{display:block;width:100%;animation:scrollpage var(--d) cubic-bezier(.45,0,.55,1) var(--dl) infinite alternate}
+@keyframes scrollpage{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(calc(-100% + var(--h)))}}
+.iphone .purl{position:absolute;left:0;right:0;bottom:-30px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:1px;color:var(--cyan)}
+.pcol .iphone{margin-bottom:26px}
+.duo{position:relative;width:960px;height:760px;flex:none}
+.duo .shot{position:absolute;left:0;top:40px;width:820px}
+.duo .iphone{position:absolute;right:0;bottom:40px}
+.kpis.sm{flex-wrap:nowrap;gap:14px}.kpis.sm span{font-size:18px;padding:7px 18px;white-space:nowrap}.kpis.sm b{font-size:22px}
+.ag6{flex:1;grid-template-columns:repeat(3,1fr);gap:20px}
+.ag6 .card{min-height:0;padding:26px 26px;gap:8px}
+.ag6 .card h3{font-size:25px}.ag6 .card p{font-size:18px;line-height:1.42}
+.term{width:640px;flex:none;background:#050b14;border:1px solid #1f3a55;border-radius:18px;overflow:hidden;box-shadow:0 0 60px rgba(95,212,255,.12);display:flex;flex-direction:column}
+.term .th{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid #16293f;font:15px 'JetBrains Mono',monospace;letter-spacing:2px;color:#8fa3c4}
+.term .live{width:11px;height:11px;border-radius:50%;background:#3ddc97;box-shadow:0 0 12px #3ddc97;animation:blink 1.2s ease-in-out infinite}
+.term .sim{margin-left:auto;font-size:12px;color:#6f7d96;border:1px solid #23395c;border-radius:12px;padding:2px 8px}
+@keyframes blink{50%{opacity:.25}}
+.term .tb{padding:14px 20px;display:flex;flex-direction:column;gap:12px;font:16px/1.4 'JetBrains Mono',monospace}
+.term .ln{display:grid;grid-template-columns:58px 44px 1fr 24px;column-gap:10px;row-gap:2px;opacity:0;animation:logline .5s ease forwards;animation-delay:calc(.8s + var(--k)*1.1s)}
+.term .ln .tm{color:#6f7d96}.term .cy2{color:var(--cyan)}.term .ag2{grid-column:3;color:var(--gold);font-size:14px;letter-spacing:1px;text-transform:uppercase}
+.term .ln .tx{grid-column:3;color:#d6deeb;font-size:15px}.term .ok{grid-column:4;grid-row:1;color:#3ddc97}.term .wt{grid-column:4;grid-row:1;color:#febc2e}
+.term .cur .tm{color:var(--cyan);animation:blink 1s steps(1) infinite}
+@keyframes logline{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+body.print .term .ln{opacity:1!important}
+@keyframes reveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes strike{to{transform:scaleX(1)}}
+@keyframes typ{0%{opacity:0;max-height:0}15%{opacity:1;max-height:60px}80%{opacity:1;max-height:60px}100%{opacity:0;max-height:0;padding-top:0;padding-bottom:0;margin-top:-14px}}
+.stat4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat4 .card{min-height:230px}
+.pulse{flex:none;width:22px;height:22px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 0 0 rgba(255,107,107,.6);animation:pring 1.6s ease-out infinite}
+@keyframes pring{to{box-shadow:0 0 0 22px rgba(255,107,107,0)}}
+.find.seq li{opacity:0;animation:reveal .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(1.2s + var(--j)*.9s)}
+.find.seq li b{animation:redflash 1.2s ease 2;animation-delay:calc(1.2s + var(--j)*.9s)}
+@keyframes redflash{50%{color:#fff;text-shadow:0 0 18px #ff6b6b}}
+.scanwrap{position:relative}
+.laser{position:absolute;left:0;right:0;top:34px;height:3px;background:var(--cyan);box-shadow:0 0 18px 4px rgba(95,212,255,.55);animation:laser 3.4s ease-in-out infinite}
+@keyframes laser{0%{top:34px;opacity:0}8%{opacity:1}50%{top:calc(100% - 4px)}92%{opacity:1}100%{top:34px;opacity:0}}
+.pin2{position:absolute;width:34px;height:34px;border-radius:50%;border:3px solid #ff6b6b;opacity:0;animation:pinin .5s ease forwards,pulse 1.8s ease-in-out infinite;animation-delay:calc(1.2s + var(--j)*.9s),calc(1.7s + var(--j)*.9s)}
+.pin2 span{position:absolute;right:-14px;top:-14px;width:24px;height:24px;border-radius:50%;background:#ff6b6b;color:#fff;font:700 14px/24px 'JetBrains Mono',monospace;text-align:center}
+@keyframes pinin{from{opacity:0;transform:scale(2.2)}to{opacity:1;transform:none}}
+.dstat{display:flex;align-items:center;gap:14px;font:17px 'JetBrains Mono',monospace;letter-spacing:2px;color:#8fa3c4;background:#050b14;border:1px solid #1f3a55;border-radius:12px;padding:12px 18px}
+.dstat .live{width:11px;height:11px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 12px #ff6b6b;animation:blink 1.2s ease-in-out infinite}
+.dstat b{color:#ff8a8a}.dstat .sep{color:#3a4d6b}.dstat .ok2{color:#3ddc97;opacity:0;animation:appear .6s ease forwards;animation-delay:5s}
+.cmp .k{opacity:0;animation:reveal .6s ease both;animation-delay:calc(1s + var(--j)*.45s)}
+.cmp.good .k{animation-delay:calc(3.2s + var(--j)*.45s)}
+.cmp.bad .k span:last-child{position:relative}
+.cmp.bad .k span:last-child::after{content:'';position:absolute;left:-4px;right:-4px;top:55%;height:2px;background:#ff6b6b;transform:scaleX(0);transform-origin:left;animation:strike .5s ease forwards;animation-delay:calc(1.4s + var(--j)*.45s)}
+.cmp.good .k span:last-child::before{content:'✓ ';color:#3ddc97}
+.verdict{margin-top:auto;padding-top:16px;font:600 20px 'JetBrains Mono',monospace;letter-spacing:3px;opacity:0;animation:appear .6s ease forwards}
+.bad2{color:#ff8a8a;animation-delay:3s!important}.good2{color:#3ddc97;animation-delay:5.2s!important}
+.flow{width:150px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.flow span{width:34px;height:34px;border-right:4px solid var(--gold);border-top:4px solid var(--gold);transform:rotate(45deg);opacity:.2;animation:chev 1.4s ease-in-out infinite}
+.flow span:nth-child(2){animation-delay:.2s}.flow span:nth-child(3){animation-delay:.4s}
+@keyframes chev{50%{opacity:1}}
+.flow p{margin-top:14px;text-align:center;font:600 16px/1.4 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--gold)}
+.ruleseq .card{opacity:0;animation:reveal .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.8s + var(--j)*.5s)}
+.ruleseq .ck{font-style:normal;margin-left:8px;color:#3ddc97;opacity:0;animation:appear .4s ease forwards;animation-delay:calc(1.6s + var(--j)*.5s)}
+.flick{animation:flick 2.6s ease-in-out infinite}
+@keyframes flick{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 28px rgba(212,178,90,.7)}}
+.rota{display:block;border-radius:16px;border:1px solid var(--line)}
+.track{position:relative;height:18px;margin:16px 6px 6px}
+.track::before{content:'';position:absolute;left:0;right:0;top:8px;height:2px;background:#1d3150}
+.track .fill{position:absolute;left:0;top:8px;height:2px;width:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));transform-origin:left;animation:grow 2.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:.6s}
+.track span{position:absolute;top:0;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#0b1626;border:3px solid var(--cyan)}
+.track span.end{border-color:var(--gold)}
+.track .comet{position:absolute;top:3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;box-shadow:0 0 16px 6px rgba(95,212,255,.8),-30px 0 26px 2px rgba(95,212,255,.35);animation:comet 4.5s ease-in-out infinite;animation-delay:1s}
+@keyframes comet{0%{left:0;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.ph{padding:30px 28px 26px;gap:12px;min-height:600px;opacity:0;animation:reveal .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.8s + var(--p)*.6s)}
+.ph .wk{font:500 17px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cyan)}.ph .wk.g{color:var(--gold)}
+.ph h3{font-size:32px}
+.ph .dl li{position:relative;padding-left:28px;font-size:21px;line-height:1.38;color:var(--body);margin-top:6px;opacity:0;animation:appear .5s ease forwards;animation-delay:calc(1.6s + var(--p)*.6s + var(--j)*.3s)}
+.ph .dl li::before{content:'✓';position:absolute;left:0;color:#3ddc97;font-weight:700}
+.ph .ia{margin-top:8px;font:500 14px 'JetBrains Mono',monospace;letter-spacing:3px;color:#8fa3c4}.ph .ia.g{color:var(--gold)}
+.aic{display:flex;flex-wrap:wrap;gap:8px}
+.aic span{font:500 17px 'JetBrains Mono',monospace;color:var(--cyan);border:1px solid #2f6f8f;background:#0c2236;border-radius:20px;padding:6px 12px;box-shadow:0 0 0 rgba(95,212,255,0);animation:aion 2.8s ease-in-out infinite;animation-delay:calc(2.6s + var(--p)*.6s)}
+.aic.g span{color:var(--gold);border-color:#6b5a2a;background:#1d1a10}
+@keyframes aion{50%{box-shadow:0 0 22px rgba(95,212,255,.45)}}
+.ph .goal{margin-top:auto;padding-top:14px;border-top:1px solid #1d3150;font-size:21px;color:var(--cream)}
+.ph .goal b{font:600 14px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--gold);margin-right:8px}
+.typing{align-self:flex-start;display:flex;gap:6px;padding:14px 18px;border-radius:20px;background:#1a2638;overflow:hidden;animation:typ 1s ease 1.2s both}
+.typing i{width:9px;height:9px;border-radius:50%;background:#8fa3c4;animation:tdot 1s ease-in-out infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{50%{transform:translateY(-5px);background:var(--cyan)}}
+.take{padding:18px 22px;gap:6px;width:340px}.take p:last-child{font-size:21px;color:var(--cream);line-height:1.35}
+.glow2{box-shadow:0 0 0 0 rgba(31,143,85,.6);animation:waglow 2s ease-out infinite}
+@keyframes waglow{to{box-shadow:0 0 0 18px rgba(31,143,85,0)}}
+body.print .find.seq li,body.print .pin2,body.print .cmp .k,body.print .verdict,body.print .ruleseq .card,body.print .ruleseq .ck,body.print .ph,body.print .ph .dl li,body.print .dstat .ok2{opacity:1!important}
+body.print .cmp.bad .k span:last-child::after{transform:scaleX(1)}
+body.print .laser,body.print .track .comet,body.print .typing{display:none}
+.dial{position:absolute;right:120px;top:250px;width:440px;height:440px}
+.dial circle{fill:none}.dial .d0{stroke:#16293f;stroke-width:14}
+.dial .d1{stroke:url(#none);stroke:var(--gold);stroke-width:14;stroke-linecap:round;stroke-dasharray:1382;stroke-dashoffset:1382;transform:rotate(-90deg);transform-origin:center;animation:dial 3s cubic-bezier(.2,.7,.2,1) .6s forwards;filter:drop-shadow(0 0 14px rgba(212,178,90,.6))}
+.dial .d2{stroke:#2f6f8f;stroke-width:2;stroke-dasharray:4 14;transform-origin:center;animation:spin 30s linear infinite}
+.dial .dn{font:600 180px 'Cormorant Garamond',serif;fill:var(--cream);text-anchor:middle}
+.dial .dm{font:500 20px 'JetBrains Mono',monospace;letter-spacing:4px;fill:var(--cyan);text-anchor:middle}
+@keyframes dial{to{stroke-dashoffset:0}}@keyframes spin{to{transform:rotate(360deg)}}
+body.print .dial .d1{stroke-dashoffset:0}
+.globe{position:absolute;left:1010px;top:110px;width:860px;height:860px;border:0;background:transparent}
+.hud{position:absolute;left:1010px;top:110px;width:860px;height:860px;pointer-events:none}
+.hud span{position:absolute;border-radius:50%}
+.hud .r1{inset:18px;border:2px dashed rgba(95,212,255,.22);animation:spin 60s linear infinite}
+.hud .r2{inset:-14px;border:1px solid rgba(212,178,90,.18);border-top-color:rgba(212,178,90,.7);animation:spin 9s linear infinite}
+.hud .sweep{inset:46px;background:conic-gradient(from 0deg,rgba(95,212,255,.16),transparent 18%);animation:spin 6s linear infinite;-webkit-mask:radial-gradient(circle,transparent 60%,#000 61%);mask:radial-gradient(circle,transparent 60%,#000 61%)}
+.htag{position:absolute;display:flex;align-items:center;gap:10px;font:500 16px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cream);background:rgba(8,18,32,.82);border:1px solid #23395c;border-radius:30px;padding:10px 18px;backdrop-filter:blur(4px)}
+.htag.t1{left:1300px;top:150px}.htag.t2{left:1530px;top:520px}.htag.t3{left:1160px;top:880px}
+.htag i{width:10px;height:10px;border-radius:50%;animation:blink 1.4s ease-in-out infinite}
+.dotg{background:var(--gold);box-shadow:0 0 10px var(--gold)}.dotc{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.lockup{font:500 22px 'JetBrains Mono',monospace;letter-spacing:5px;color:var(--cream)}.lockup b{color:var(--gold);font-weight:500;margin:0 8px}
+body.print .hud .sweep{display:none}
+.find.tight li{padding:12px 0;gap:4px 14px}.find.tight li strong{font-size:23px}.find.tight li span{font-size:18px}
+.rules.r5{grid-template-columns:repeat(5,1fr);gap:20px}.rules.r5 .card{min-height:300px;padding:28px}.rules.r5 .card h3{font-size:26px}.rules.r5 .card p{font-size:19px}
+.err500 img{height:110px;object-fit:cover}
+.mk.sm{gap:10px}.mk.sm h3{font-size:30px}.mk.sm li{font-size:22px}
+.cmp.bad .k:first-of-type span:last-child::after{display:none}
+
+/* proposta de parceria */
+.heard{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.heard .card{padding:30px 32px;gap:10px;min-height:250px}
+.heard .card h3{font-size:30px}.heard .card p{font-size:21px;line-height:1.42;color:var(--body)}
+.heard .q{font:500 15px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--cyan)}
+.heard .hot .q{color:#ff8a8a}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.pillars .card{padding:38px;gap:14px;min-height:470px;border-top:3px solid var(--c)}
+.pillars .card h3{font-size:38px}.pillars .who{font:500 16px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--c)}
+.price{display:grid;grid-template-columns:1.25fr 1fr;gap:26px}
+.price .card{padding:40px;gap:14px}
+.price .big{font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;color:var(--gold)}
+.ph4 .ph{min-height:560px}
+.ok3 li{position:relative;padding-left:34px;font-size:24px;line-height:1.4;color:var(--body);margin-top:12px}
+.ok3 li::before{content:'✓';position:absolute;left:0;color:#3ddc97;font-weight:700}
+.no3 li{position:relative;padding-left:34px;font-size:24px;line-height:1.4;color:var(--body);margin-top:12px}
+.no3 li::before{content:'✕';position:absolute;left:0;color:#ff8a8a;font-weight:700}
+#compromisso .card{min-height:500px;gap:10px}#compromisso .ok3 li,#compromisso .no3 li{font-size:29px;margin-top:20px}#compromisso .tag{font-size:18px}
+.term.wide{width:760px}
+.term.wide .ln{grid-template-columns:58px 64px 1fr 24px}
+</style></head><body>
+<div id="stage">
+
+<!-- 1 · CAPA -->
+<section id="capa" style="justify-content:space-between;padding:110px 128px 128px">
+<div class="grid"></div>
+<div class="hud fadein" aria-hidden="true"><span class="r1"></span><span class="r2"></span><span class="sweep"></span></div>
+<iframe class="globe fadein" title="Globo com as rotas de Petrolina para a Europa" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&#x27;utf-8&#x27;&gt;&lt;/head&gt;&lt;body&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;canvas id=&quot;c&quot;&gt;&lt;/canvas&gt;&lt;style&gt;html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%}&lt;/style&gt;&lt;script&gt;
+const L=&quot;000000003ff3ffff8000e000000300000000000000400787ffff800340000000200000000000001cbf807fff00000001801ffc00d800000003fce7401fff000000060e7ffff0e00001fe0c3f33f81ffe000078001fffffffff003ffffffffffffffffffff0500000000000005ffffffffffffffffffff28000000000000003fffffff1440e00001f7ffffffffffffffe01e8ffffe03a0000001f0ffffffffffffc6000501fffe03f0000030e7fffffffffff01c001000fffff7f800007007ffffffffffe0180000007ffff7fc00005bfffffffffffffc100000005fffffc4000007fffffffffffffc000000000fffff6200001ffffffffffffff4000000001ffffff000000fbf3e7fffffffe4000000001fffff0000007c4f073fffffff8c000000001ffffe000000780dff3ffffff708000000001ffffc0000007025ff3ffffff108000000000ffffc0000003f825ffffffff1700000000003fff00000007fc43ffffffff8000000000003ffb00000007fffff7ffffff8000000000001fc10000001ffffdf3ffffff80000000000007800000001ffffdfa1fffff00000000000003808000003ffffeff0ffffc00000000000003cc6000003ffffe7f03e3e800000000000000f80000003fffff7e03c3e0000000000000001e0000003fffffb80380f000000000000000020000003fffffc00380f020000000000000023f00001ffffff801002000000000000000007f80001ffffff000808060000000000000003ff000051ffff000014300000000000000007ff000000fffe00000c70000000000000000fff000000fffc00000ce80000000000000007ffe00000fff800000668180000000000000ffffc00007ff00000020c1e00000000000007fffe00003ff0000001c00e00000000000007fffc00003ff0000000080080000000000003fff800003ff8000000006400000000000003fff800007ff980000003e600000000000000fff800007ff300000007f600000000000000fff000003fc30000000fff00000000000000fff000003fe30000003fff80000000000000ff8000003fc20000003fffc0000000000000ff8000001fc00000003fffc0000000000000ff0000001f800000001fffc0000000000000ff0000000f000000001e3f80000000000000f80000000000000000101f80000000000001fc0000000000000000000700200000000001f00000000000000000000000200000000001e00000000000000000000100400000000001c00000000000000000000001800000000001c00000000000000000000000000000000003800000000000000000000000000000000001800000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&quot;,NR=57,NC=144,S=2.5,D=Math.PI/180;
+const c=document.getElementById(&#x27;c&#x27;),x=c.getContext(&#x27;2d&#x27;),W=c.width=900,H=c.height=900,R=360,CX=450,CY=450;
+const B=[];for(const h of L){const v=parseInt(h,16);for(let k=3;k&gt;=0;k--)B.push(v&gt;&gt;k&amp;1)}
+function u(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+const P=[];for(let i=0;i&lt;NR;i++)for(let j=0;j&lt;NC;j++)if(B[i*NC+j])P.push(u(80-S*i,-180+S*j));
+const G=[];for(let la=-60;la&lt;=60;la+=30)for(let lo=-180;lo&lt;180;lo+=4)G.push(u(la,lo));for(let lo=-180;lo&lt;180;lo+=30)for(let la=-80;la&lt;=80;la+=4)G.push(u(la,lo));
+const C={sp:[-9.39,-40.5,&#x27;PETROLINA&#x27;],li:[38.72,-9.14,&#x27;LISBOA&#x27;],md:[40.42,-3.7,&#x27;MADRI&#x27;],rt:[51.92,4.48,&#x27;ROTERDÃ&#x27;],hb:[53.55,9.99],pa:[48.86,2.35],ny:[40.71,-74],la:[33.84,-117.91,&#x27;EXPO WEST&#x27;]};
+const A=[&#x27;li&#x27;,&#x27;md&#x27;,&#x27;rt&#x27;,&#x27;hb&#x27;,&#x27;pa&#x27;,&#x27;ny&#x27;,&#x27;la&#x27;].map((k,i)=&gt;({a:u(C.sp[0],C.sp[1]),b:u(C[k][0],C[k][1]),hot:[&#x27;li&#x27;,&#x27;md&#x27;,&#x27;rt&#x27;].includes(k),i}));
+let rot=0,tl=0;
+function pj(p){const cr=Math.cos(rot),sr=Math.sin(rot);let X=p[0]*cr-p[2]*sr,Z=p[0]*sr+p[2]*cr;const ct=Math.cos(tl),st=Math.sin(tl);const Y=p[1]*ct-Z*st;Z=p[1]*st+Z*ct;return[CX+X*R,CY-Y*R,Z]}
+function sl(a,b,t){const d=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(d),k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s,h=1+0.28*Math.sin(Math.PI*t)*d/Math.PI;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h]}
+const t0=performance.now()-(parent.location.search.includes(&#x27;print&#x27;)?30000:0);
+function f(){const t=(performance.now()-t0)/1000;rot=(-22+16*Math.sin(t*0.12))*D;tl=14*D;x.clearRect(0,0,W,H);
+let g=x.createRadialGradient(CX-80,CY-90,40,CX,CY,R*1.25);g.addColorStop(0,&#x27;rgba(60,110,190,0.35)&#x27;);g.addColorStop(0.75,&#x27;rgba(13,27,46,0.15)&#x27;);g.addColorStop(1,&#x27;rgba(13,27,46,0)&#x27;);x.fillStyle=g;x.beginPath();x.arc(CX,CY,R*1.25,0,7);x.fill();
+x.strokeStyle=&#x27;rgba(95,212,255,0.35)&#x27;;x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,R,0,7);x.stroke();
+x.fillStyle=&quot;rgba(95,212,255,0.08)&quot;;for(const p of G){const q=pj(p);if(q[2]&gt;0){x.fillRect(q[0]-1,q[1]-1,2,2)}}
+for(const p of P){const q=pj(p);if(q[2]&gt;0.02){const a=0.25+0.7*q[2];x.fillStyle=&#x27;rgba(150,190,255,&#x27;+a.toFixed(2)+&#x27;)&#x27;;const r=1.2+1.6*q[2];x.beginPath();x.arc(q[0],q[1],r,0,7);x.fill()}}
+for(const A1 of A){const pr=Math.min(1,Math.max(0,(t-0.4-A1.i*0.15)/1.6));if(pr&lt;=0)continue;const n=60,m=Math.floor(n*pr);x.lineWidth=A1.hot?3:1.8;x.strokeStyle=A1.hot?&#x27;rgba(212,178,90,0.95)&#x27;:&#x27;rgba(212,178,90,0.55)&#x27;;x.beginPath();let on=false;for(let s=0;s&lt;=m;s++){const q=pj(sl(A1.a,A1.b,s/n));if(q[2]&gt;-0.15){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true}else on=false}x.stroke();
+if(pr&gt;=1){const ph=(t*0.35+A1.i*0.11)%1,q=pj(sl(A1.a,A1.b,ph));if(q[2]&gt;-0.15){const gg=x.createRadialGradient(q[0],q[1],0,q[0],q[1],14);gg.addColorStop(0,&#x27;rgba(255,236,180,1)&#x27;);gg.addColorStop(1,&#x27;rgba(212,178,90,0)&#x27;);x.fillStyle=gg;x.beginPath();x.arc(q[0],q[1],14,0,7);x.fill()}}}
+x.font=&#x27;600 24px Arial&#x27;;for(const k in C){const q=pj(u(C[k][0],C[k][1]));if(q[2]&lt;=0)continue;const pu=5+2.5*Math.sin(t*3+q[0]);x.fillStyle=&#x27;rgba(212,178,90,0.25)&#x27;;x.beginPath();x.arc(q[0],q[1],pu+7,0,7);x.fill();x.fillStyle=&#x27;#f2d98c&#x27;;x.beginPath();x.arc(q[0],q[1],4.5,0,7);x.fill();if(C[k][2]){x.fillStyle=&#x27;#f2ead8&#x27;;const w=x.measureText(C[k][2]).width;const lx=(k==&#x27;sp&#x27;||k==&#x27;md&#x27;)?q[0]+16:q[0]-w-16;x.fillText(C[k][2],lx,q[1]+8)}}
+requestAnimationFrame(f)}
+f();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<div class="htag t1 rise" style="--i:6"><i class="dotg"></i>PETROLINA → EUROPA · 12 MESES</div>
+<div class="htag t2 rise" style="--i:7"><i class="dotc"></i>⚡ PLATAFORMA + IA + MERCADO</div>
+<div class="htag t3 rise" style="--i:8"><i class="dotg"></i>UVA · AÇAÍ · COCO · LARANJA</div>
+<div class="col" style="gap:18px;position:relative">
+  <p class="eyebrow rise">Proposta de parceria estratégica · novembro de 2026</p>
+  <p class="lockup rise" style="--i:1">TIMBAÚBA S.A. <b>×</b> ALVES LIMITED GROUP</p>
+</div>
+<div class="col" style="gap:30px;position:relative;max-width:960px">
+  <h1 class="rise" style="--i:2;font-size:84px">Da feira ao comprador europeu. <em>Da planilha ao contêiner rastreado.</em></h1>
+  <p class="lead rise" style="--i:3;max-width:880px">Uma parceria verticalizada para abrir o mercado europeu, no varejo, em private label e no granel, sustentada por uma operação organizada com tecnologia e IA, lado a lado com a equipe de exportação.</p>
+  <div class="kpis rise" style="--i:4"><span><b data-count="4">4</b> fases</span><span><b data-count="12">12</b> meses</span><span><b data-count="3">3</b> frentes comerciais</span></div>
+</div>
+<div class="row rise" style="--i:5;gap:80px;position:relative">
+  <div class="col" style="gap:4px"><p class="tag g">PARA</p><p style="font-size:26px">Lucas Gama · Exportação, Timbaúba S.A.</p></div>
+  <div class="col" style="gap:4px"><p class="tag g">DE</p><p style="font-size:26px">Lucas Alves · Alves Limited Group</p></div>
+</div>
+<div class="footer"><span>TIMBAÚBA × ALVES LIMITED GROUP · PROPOSTA DE PARCERIA</span><span>01</span></div>
+</section>
+
+<!-- 2 · O QUE OUVIMOS -->
+<section id="ouvimos">
+<div class="grid"></div>
+<p class="eyebrow rise">O que ouvimos na reunião de 24/11 e nas respostas de 25/11</p>
+<h2 class="rise" style="--i:1;font-size:64px">O produto conquista nas feiras. <em>O desafio é o acesso comercial.</em></h2>
+<div class="heard" style="margin-top:30px">
+  <div class="card ai rise" style="--i:2"><p class="q">META 2030</p><h3>De menos de 5% para 30%</h3><p>A fatia da exportação na receita da Timbaúba, segundo o planejamento estratégico.</p></div>
+  <div class="card rise" style="--i:3"><p class="q">EUROPA</p><h3>Portugal já compra</h3><p>A presença europeia está quase toda em Portugal. Na Alemanha, uma venda pontual. França e Alemanha são a grande oportunidade.</p></div>
+  <div class="card ai rise" style="--i:4"><p class="q">PRODUTO</p><h3>Pronto para escalar</h3><p>Uva, açaí, água de coco e laranja, com marca própria, private label ou suco de uva a granel.</p></div>
+  <div class="card hot glow rise" style="--i:5"><p class="q">O DESAFIO</p><h3>Acesso comercial</h3><p>Capacidade técnica e produtiva existem. O que falta é abrir clientes e canais de distribuição.</p></div>
+  <div class="card hot rise" style="--i:6"><p class="q">OPERAÇÃO</p><h3>Tudo em Excel</h3><p>Pedidos, contatos e embarques em planilhas. Saber onde está cada contêiner exige ligações e e-mails.</p></div>
+  <div class="card ai rise" style="--i:7"><p class="q">O QUE BUSCAM</p><h3>Um parceiro, não um broker</h3><p>Parceria estratégica e verticalizada, com IA, e com os contatos ficando com a Timbaúba.</p></div>
+</div>
+<div class="footer"><span>TIMBAÚBA × ALVES LIMITED GROUP · PROPOSTA DE PARCERIA</span><span>02</span></div>
+</section>
+
+<!-- 3 · HOJE × COM A PARCERIA -->
+<section id="antes">
+<div class="grid"></div>
+<p class="eyebrow rise">Hoje × com a parceria</p>
+<h2 class="rise" style="--i:1">A casa em ordem <em>e o mercado aberto, ao mesmo tempo.</em></h2>
+<div class="row" style="margin-top:36px;gap:0;align-items:stretch">
+  <div class="card cmp bad rise" style="--i:2"><p class="tag">HOJE</p>
+    <div class="k" style="--j:0"><span>Operação</span><span>planilhas de Excel</span></div>
+    <div class="k" style="--j:1"><span>Contêineres</span><span>"onde está?" por telefone</span></div>
+    <div class="k" style="--j:2"><span>Contatos de feira</span><span>cartões e e-mails soltos</span></div>
+    <div class="k" style="--j:3"><span>Europa</span><span>quase só Portugal</span></div>
+    <p class="verdict bad2">✕ CRESCIMENTO NO LIMITE DA PLANILHA</p>
+  </div>
+  <div class="flow rise" style="--i:3"><span></span><span></span><span></span><p>12<br>MESES</p></div>
+  <div class="card cmp good glow rise" style="--i:4"><p class="tag g">COM A PARCERIA</p>
+    <div class="k" style="--j:0"><span>Operação</span><span>plataforma única com IA</span></div>
+    <div class="k" style="--j:1"><span>Contêineres</span><span>painel ao vivo, alerta de atraso</span></div>
+    <div class="k" style="--j:2"><span>Contatos de feira</span><span>no CRM, com follow-up automático</span></div>
+    <div class="k" style="--j:3"><span>Europa</span><span>Espanha, França e Alemanha em abordagem</span></div>
+    <p class="verdict good2">✓ OPERAÇÃO PRONTA PARA ESCALAR</p>
+  </div>
+</div>
+<div class="footer"><span>TIMBAÚBA × ALVES LIMITED GROUP · PROPOSTA DE PARCERIA</span><span>03</span></div>
+</section>
+
+<!-- 4 · O MODELO VERTICALIZADO -->
+<section id="modelo">
+<div class="grid"></div>
+<p class="eyebrow rise">A parceria verticalizada</p>
+<h2 class="rise" style="--i:1">Mercado, plataforma e IA. <em>Um só parceiro.</em></h2>
+<div class="pillars" style="margin-top:30px">
+  <div class="card ai rise" style="--i:2;--c:var(--cyan)"><p class="who">PLATAFORMA · ENGENHARIA EM LISBOA</p><h3>Sistema de exportação</h3><ul class="pts big"><li>CRM de importadores e distribuidores</li><li>Pedidos, embarques e contêineres</li><li>Documentos e dossiês por produto</li><li>Construído e mantido pela Chama Inteligente</li></ul></div>
+  <div class="card ai rise" style="--i:3;--c:#3ddc97"><p class="who">INTELIGÊNCIA ARTIFICIAL</p><h3>Operação que não dorme</h3><ul class="pts big"><li>Atendimento a importadores 24/7, em 5 idiomas</li><li>Cotação FOB e CIF em minutos</li><li>Alertas de ETA e de documentos</li><li>Relatório semanal para a diretoria</li></ul></div>
+  <div class="card hot rise" style="--i:4;--c:var(--gold)"><p class="who">MERCADO · CONDUZIDO PELA ALVES</p><h3>Abertura na Europa</h3><ul class="pts big"><li>Varejo, private label e granel</li><li>Radar de importadores, redes e engarrafadores</li><li>Abordagem, reuniões e follow-up</li><li>Marcas e contratos com advogada internacional</li></ul></div>
+</div>
+<div class="kpis sm rise" style="--i:5;margin-top:24px"><span><b>◆</b> a Alves Limited Group conduz a parceria</span><span><b>⌖</b> Plasencia · Lisboa · São Paulo</span><span><b>§</b> contatos e dados sempre da Timbaúba</span></div>
+<div class="footer"><span>TIMBAÚBA × ALVES LIMITED GROUP · PROPOSTA DE PARCERIA</span><span>04</span></div>
+</section>
+
+<!-- 5 · PLATAFORMA (MOTOR) -->
+<section id="plataforma" style="padding-top:90px">
+<div class="grid"></div>
+<p class="eyebrow cy rise">Fase 1 · a plataforma de exportação</p>
+<h2 class="rise" style="--i:1">Tudo o que hoje está em planilhas, <em>numa torre de controle.</em></h2>
+<div class="engine fadein" style="--i:2;flex:none">
+  <svg viewBox="0 0 1664 560" width="1664" height="560">
+    <defs><linearGradient id="gi2" x1="0" x2="1"><stop offset="0" stop-color="#5fd4ff" stop-opacity=".15"/><stop offset="1" stop-color="#5fd4ff" stop-opacity=".75"/></linearGradient>
+    <linearGradient id="go2" x1="0" x2="1"><stop offset="0" stop-color="#d4b25a" stop-opacity=".75"/><stop offset="1" stop-color="#d4b25a" stop-opacity=".2"/></linearGradient></defs>
+    <g fill="none" stroke-width="2"><path id="ai0" d="M400 42 C520 42,520 280,632 280" stroke="url(#gi2)"/><path id="ai1" d="M400 161 C520 161,520 280,632 280" stroke="url(#gi2)"/><path id="ai2" d="M400 280 C520 280,520 280,632 280" stroke="url(#gi2)"/><path id="ai3" d="M400 399 C520 399,520 280,632 280" stroke="url(#gi2)"/><path id="ai4" d="M400 518 C520 518,520 280,632 280" stroke="url(#gi2)"/><path id="ao0" d="M1032 280 C1144 280,1144 42,1264 42" stroke="url(#go2)"/><path id="ao1" d="M1032 280 C1144 280,1144 161,1264 161" stroke="url(#go2)"/><path id="ao2" d="M1032 280 C1144 280,1144 280,1264 280" stroke="url(#go2)"/><path id="ao3" d="M1032 280 C1144 280,1144 399,1264 399" stroke="url(#go2)"/><path id="ao4" d="M1032 280 C1144 280,1144 518,1264 518" stroke="url(#go2)"/></g>
+    <g fill="#5fd4ff"><circle r="5"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-0.00s"><mpath href="#ai0"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-1.00s"><mpath href="#ai0"/></animateMotion></circle><circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-0.37s"><mpath href="#ai1"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-1.37s"><mpath href="#ai1"/></animateMotion></circle><circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.74s"><mpath href="#ai2"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-1.74s"><mpath href="#ai2"/></animateMotion></circle><circle r="5"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-1.11s"><mpath href="#ai3"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-2.11s"><mpath href="#ai3"/></animateMotion></circle><circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-1.48s"><mpath href="#ai4"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-2.48s"><mpath href="#ai4"/></animateMotion></circle></g><g fill="#f2d98c"><circle r="5"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-0.20s"><mpath href="#ao0"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-1.20s"><mpath href="#ao0"/></animateMotion></circle><circle r="5"><animateMotion dur="2.3s" repeatCount="indefinite" begin="-0.61s"><mpath href="#ao1"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.3s" repeatCount="indefinite" begin="-1.61s"><mpath href="#ao1"/></animateMotion></circle><circle r="5"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-1.02s"><mpath href="#ao2"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-2.02s"><mpath href="#ao2"/></animateMotion></circle><circle r="5"><animateMotion dur="2.3s" repeatCount="indefinite" begin="-1.43s"><mpath href="#ao3"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.3s" repeatCount="indefinite" begin="-2.43s"><mpath href="#ao3"/></animateMotion></circle><circle r="5"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-1.84s"><mpath href="#ao4"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-2.84s"><mpath href="#ao4"/></animateMotion></circle></g>
+  </svg>
+  <div class="node rise" style="--i:3;left:0;top:0px"><i>PED</i>Pedidos e contratos de venda</div><div class="node rise" style="--i:4;left:0;top:119px"><i>CTN</i>Contêineres, armadores e booking</div><div class="node rise" style="--i:5;left:0;top:238px"><i>IMP</i>Importadores e contatos de feira</div><div class="node rise" style="--i:6;left:0;top:357px"><i>DOC</i>Fichas, certificados, BL, fatura</div><div class="node rise" style="--i:7;left:0;top:476px"><i>XLS</i>As planilhas atuais, migradas</div>
+  <div class="core rise" style="--i:8"><div class="ring"><span></span></div><h3>Torre de controle Timbaúba</h3><p>Uma base única, com IA que lê, organiza e avisa antes do problema</p></div>
+  <div class="node out rise" style="--i:9;left:1264px;top:0px"><i>01</i>Painel de contêineres ao vivo</div><div class="node out rise" style="--i:10;left:1264px;top:119px"><i>02</i>Alerta de atraso e de ETA</div><div class="node out rise" style="--i:11;left:1264px;top:238px"><i>03</i>Pipeline de importadores por país</div><div class="node out rise" style="--i:12;left:1264px;top:357px"><i>04</i>Cotação FOB/CIF em minutos</div><div class="node out rise" style="--i:13;left:1264px;top:476px"><i>05</i>Relatório semanal da diretoria</div>
+</div>
+<div class="footer"><span>A EQUIPE DEIXA DE PROCURAR INFORMAÇÃO E PASSA A DECIDIR</span><span>05</span></div>
+</section>
+
+<!-- 6 · TORRE DE CONTROLE (SIMULAÇÃO) -->
+<section id="torre" style="flex-direction:row;gap:64px;align-items:center">
+<div class="grid"></div>
+<div class="col" style="flex:1;gap:24px;position:relative">
+  <p class="eyebrow cy rise">Prévia · torre de controle</p>
+  <h2 class="rise" style="--i:1;font-size:62px">Onde está cada contêiner? <em>A resposta em um segundo.</em></h2>
+  <ul class="ok3 rise" style="--i:2">
+    <li>Cada embarque com status, ETA e documentos</li>
+    <li>Atraso detectado, cliente avisado antes de perguntar</li>
+    <li>Pedido, fatura e contêiner ligados ao mesmo importador</li>
+    <li>Tudo acessível no celular da equipe e da diretoria</li>
+  </ul>
+  <div class="kpis rise" style="--i:3"><span><b>0</b> planilhas paralelas</span><span><b>24/7</b> visibilidade</span></div>
+</div>
+<div class="term wide rise" style="--i:3">
+  <div class="th"><span class="live"></span>TORRE DE CONTROLE · EMBARQUES<span class="sim">SIMULAÇÃO</span></div>
+  <div class="tb"><div class="ln" style="--k:0"><span class="tm">07:30</span><span class="cy2">CTN 01</span><span class="ag2">embarque</span><span class="tx">suco de uva · Pecém → Roterdã · em trânsito · ETA no prazo</span><span class="ok">✓</span></div><div class="ln" style="--k:1"><span class="tm">07:31</span><span class="cy2">CTN 02</span><span class="ag2">alerta</span><span class="tx">transbordo atrasado 3 dias · importador avisado com nova ETA</span><span class="wt">!</span></div><div class="ln" style="--k:2"><span class="tm">09:10</span><span class="cy2">DOC</span><span class="ag2">documentos</span><span class="tx">BL e certificado de origem do CTN 01 conferidos</span><span class="ok">✓</span></div><div class="ln" style="--k:3"><span class="tm">11:45</span><span class="cy2">PED</span><span class="ag2">pedido</span><span class="tx">novo pedido de açaí · reserva de contêiner solicitada</span><span class="wt">…</span></div><div class="ln" style="--k:4"><span class="tm">15:20</span><span class="cy2">IMP</span><span class="ag2">crm</span><span class="tx">contato da feira recebe ficha técnica da laranja em alemão</span><span class="ok">✓</span></div><div class="ln" style="--k:5"><span class="tm">18:00</span><span class="cy2">DIR</span><span class="ag2">painel</span><span class="tx">resumo do dia enviado à diretoria</span><span class="ok">✓</span></div><div class="ln cur" style="--k:6"><span class="tm">_</span></div></div>
+</div>
+<div class="footer"><span>TELA ILUSTRATIVA · A VERSÃO REAL É DESENHADA COM A EQUIPE DA TIMBAÚBA NA FASE 1</span><span>06</span></div>
+</section>
+
+<!-- 7 · ROTEIRO 12 MESES -->
+<section id="roteiro" style="padding-top:96px;gap:18px">
+<div class="grid"></div>
+<p class="eyebrow cy rise">O plano · 12 meses em 4 fases</p>
+<h2 class="rise" style="--i:1;font-size:62px;max-width:1660px">Casa em ordem nos meses 1 a 3. <em>Trabalho comercial desde o mês 1.</em></h2>
+<div class="track rise" style="--i:2"><div class="fill"></div><div class="comet"></div><span style="left:0"></span><span style="left:33.3%"></span><span style="left:66.6%"></span><span style="left:100%" class="end"></span></div>
+<div class="plan ph4">
+  <div class="ph card ai" style="--p:0"><p class="wk">FASE 1 · MESES 1–3</p><h3>Casa em ordem</h3>
+    <ul class="dl"><li style="--j:0">Plataforma de exportação no ar, planilhas migradas</li><li style="--j:1">Site corrigido, área B2B multilíngue</li><li style="--j:2">Pedido de registro das marcas na UE</li><li style="--j:3">Checklist UE e kit comercial por produto</li><li style="--j:4">Radar comercial já no mês 1</li></ul>
+    <p class="ia">IA EM OPERAÇÃO</p><div class="aic"><span>⚡ Torre de controle</span><span>⚡ SDR 24/7</span></div>
+    <p class="goal"><b>ENTREGA</b> operação fora do Excel, marcas protocoladas</p></div>
+  <div class="ph card ai" style="--p:1"><p class="wk">FASE 2 · MESES 3–6</p><h3>Marca na Europa</h3>
+    <ul class="dl"><li style="--j:0">Pilotos: Espanha, França e Alemanha</li><li style="--j:1">Lista qualificada de importadores, redes e engarrafadores</li><li style="--j:2">Abordagem multilíngue e agenda de reuniões</li><li style="--j:3">Feiras de 2027 com apoio da ApexBrasil</li></ul>
+    <p class="ia">IA EM OPERAÇÃO</p><div class="aic"><span>⚡ Radar de importadores</span><span>⚡ Follow-up</span></div>
+    <p class="goal"><b>ENTREGA</b> relatório mensal de contatos e reuniões</p></div>
+  <div class="ph card ai" style="--p:2"><p class="wk">FASE 3 · MESES 6–9</p><h3>Pedidos-piloto</h3>
+    <ul class="dl"><li style="--j:0">Amostras, propostas e negociação acompanhadas</li><li style="--j:1">Propostas de private label e de granel</li><li style="--j:2">Contratos com distribuidores revisados por advogada internacional</li><li style="--j:3">Incoterms, logística e documentação dos embarques</li></ul>
+    <p class="ia">IA EM OPERAÇÃO</p><div class="aic"><span>⚡ Cotação rápida</span><span>⚡ Copiloto UE</span></div>
+    <p class="goal"><b>ENTREGA</b> funil completo e propostas enviadas</p></div>
+  <div class="ph card hot" style="--p:3"><p class="wk g">FASE 4 · MESES 9–12</p><h3>Escala</h3>
+    <ul class="dl"><li style="--j:0">Modelo local escolhido com dados reais</li><li style="--j:1">Distribuidor, venda direta ao varejo ou estoque próprio</li><li style="--j:2">Plataforma evoluída com o uso da equipe</li><li style="--j:3">Plano do ano 2, com os próximos mercados</li></ul>
+    <p class="ia g">OPERAÇÃO COMPLETA</p><div class="aic g"><span>⚡ Painel de exportação</span></div>
+    <p class="goal"><b>ENTREGA</b> plano de 12 meses para o ano 2</p></div>
+</div>
+<div class="footer"><span>A DECISÃO DE COMPRA É DO IMPORTADOR · O TRABALHO PARA CHEGAR ATÉ ELE É NOSSO</span><span>07</span></div>
+</section>
+
+<!-- 8 · MERCADOS -->
+<section id="mercados" style="flex-direction:row;gap:56px;align-items:center">
+<div class="grid"></div>
+<div class="col" style="flex:none;width:860px;gap:14px;position:relative">
+  <p class="eyebrow rise">Mercados e frentes comerciais</p>
+  <h2 class="rise" style="--i:1">Portugal como base. <em>Espanha, França e Alemanha como pilotos.</em></h2>
+  <img class="rota rise" style="--i:2" src="../timbauba/img/rota.gif" width="860" alt="Rota animada de Petrolina para Lisboa, Madri e Roterdã">
+</div>
+<div class="col" style="flex:1;gap:20px;position:relative">
+  <div class="card mk sm rise" style="--i:3;min-height:0;padding:24px 30px"><p class="tag">PORTUGAL · MERCADO ATUAL</p><h3>Crescer sobre o que já existe</h3><ul class="col" style="gap:8px">
+    <li>Entender o canal de hoje e respeitar o parceiro atual</li><li>Lisboa como vitrine para a Península Ibérica</li></ul></div>
+  <div class="card mk sm hot rise" style="--i:4;min-height:0;padding:24px 30px"><p class="tag g">ESPANHA · FRANÇA · ALEMANHA</p><h3>Pilotos de abertura</h3><ul class="col" style="gap:8px">
+    <li>Espanha com a nossa equipe em Plasencia</li><li>França e Alemanha, a grande oportunidade que vocês apontaram</li></ul></div>
+  <div class="card mk sm rise" style="--i:5;min-height:0;padding:24px 30px"><p class="tag">TRÊS FRENTES</p><h3>Varejo, private label e granel</h3><ul class="col" style="gap:8px">
+    <li>OQ no varejo e produtos exclusivos para redes</li><li>Suco de uva concentrado e NFC para engarrafadores</li></ul></div>
+</div>
+<div class="footer"><span>TIMBAÚBA × ALVES LIMITED GROUP · PROPOSTA DE PARCERIA</span><span>08</span></div>
+</section>
+
+<!-- 9 · BROKER × PARCERIA -->
+<section id="broker">
+<div class="grid"></div>
+<p class="eyebrow rise">Broker × parceria</p>
+<h2 class="rise" style="--i:1">O broker vende o seu produto. <em>A parceria constrói a sua estrutura.</em></h2>
+<div class="row" style="margin-top:32px;gap:0;align-items:stretch">
+  <div class="card cmp bad rise" style="--i:2"><p class="tag">BROKER OU AGENTE COMERCIAL</p>
+    <div class="k" style="--j:0"><span>Custo usual</span><span>5% a 15% das vendas</span></div>
+    <div class="k" style="--j:1"><span>Contatos</span><span>ficam com o intermediário</span></div>
+    <div class="k" style="--j:2"><span>Exclusividade</span><span>territorial, em geral exigida</span></div>
+    <div class="k" style="--j:3"><span>Ao encerrar</span><span>indenização de até 1 ano</span></div>
+    <div class="k" style="--j:4"><span>Sistema e operação</span><span>fora do escopo</span></div>
+  </div>
+  <div class="flow rise" style="--i:3"><span></span><span></span><span></span><p>PARCERIA</p></div>
+  <div class="card cmp good glow rise" style="--i:4"><p class="tag g">ALVES LIMITED GROUP</p>
+    <div class="k" style="--j:0"><span>Custo</span><span>fixo por fase + success fee</span></div>
+    <div class="k" style="--j:1"><span>Contatos</span><span>no CRM da Timbaúba</span></div>
+    <div class="k" style="--j:2"><span>Exclusividade</span><span>não exigimos</span></div>
+    <div class="k" style="--j:3"><span>Ao encerrar</span><span>contrato por fase</span></div>
+    <div class="k" style="--j:4"><span>Sistema e operação</span><span>plataforma e IA incluídas</span></div>
+  </div>
+</div>
+<p class="txt rise" style="--i:5;margin-top:20px;font-size:17px">Faixas de comissão: guias de exportação do British Business Bank, NI Business Info e do governo de Alberta (indicativas, variam por produto e país). Indenização: Diretiva 86/653/CEE, art. 17 (até 1 ano de comissões) e art. 15 (aviso prévio de 1 a 3 meses). Em sucos, importadores e distribuidores pesam mais do que agentes (CBI, 2025).</p>
+<div class="footer"><span>TIMBAÚBA × ALVES LIMITED GROUP · PROPOSTA DE PARCERIA</span><span>09</span></div>
+</section>
+
+<!-- 10 · INVESTIMENTO -->
+<section id="investimento">
+<div class="grid"></div>
+<p class="eyebrow rise">Modelo de investimento</p>
+<h2 class="rise" style="--i:1">Uma base fixa para construir. <em>Um success fee para crescermos juntos.</em></h2>
+<div class="price" style="margin-top:32px">
+  <div class="card cmp good rise" style="--i:2;flex:none"><p class="tag g">FEE MENSAL FIXO · POR FASE</p>
+    <div class="k" style="--j:0"><span>Fase 1 · meses 1–3</span><span>plataforma, site, marcas e radar</span></div>
+    <div class="k" style="--j:1"><span>Fase 2 · meses 3–6</span><span>abordagem em ES, FR e DE</span></div>
+    <div class="k" style="--j:2"><span>Fase 3 · meses 6–9</span><span>pedidos-piloto e negociação</span></div>
+    <div class="k" style="--j:3"><span>Fase 4 · meses 9–12</span><span>modelo local e escala</span></div>
+    <p class="txt" style="font-size:20px;margin-top:10px">Cobre a equipe, a engenharia da plataforma, as ferramentas de IA e a operação na Europa.</p>
+  </div>
+  <div class="card hot glow rise" style="--i:3"><p class="tag g">SUCCESS FEE</p><p class='big'>% das vendas</p><p class='txt' style='font-size:22px'>apenas sobre vendas a importadores apresentados pela Alves, por período definido em contrato. Sem venda, sem success fee.</p>
+    <ul class="ok3" style="margin-top:8px"><li>Sem exclusividade</li><li>Contrato por fase, renovado por resultado de entregas</li><li>A plataforma é da Timbaúba</li></ul>
+  </div>
+</div>
+<div class="footer"><span>TIMBAÚBA × ALVES LIMITED GROUP · PROPOSTA DE PARCERIA</span><span>10</span></div>
+</section>
+
+<!-- 11 · COMPROMISSOS -->
+<section id="compromisso">
+<div class="grid"></div>
+<p class="eyebrow rise">Transparência</p>
+<h2 class="rise" style="--i:1">O que garantimos. <em>E o que depende do mercado.</em></h2>
+<div class="row" style="gap:26px;margin-top:34px;align-items:stretch">
+  <div class="card ai glow rise" style="--i:2;flex:1.2;padding:40px 44px"><p class="tag">GARANTIMOS</p><ul class="ok3">
+    <li>Plataforma, site e ferramentas de IA 100% funcionando</li>
+    <li>Cada entrega de cada fase, com data e responsável</li>
+    <li>Relatório mensal: contatos, respostas, reuniões, propostas</li>
+    <li>Todos os dados e contatos na conta da Timbaúba</li></ul></div>
+  <div class="card rise" style="--i:3;flex:1;padding:40px 44px"><p class="tag">NÃO PROMETEMOS</p><ul class="no3">
+    <li>Volume de vendas ou distribuidor fechado em prazo fixo</li>
+    <li>Decisões que são do importador ou do varejista</li></ul>
+    <p class="txt" style="font-size:28px;line-height:1.4;margin-top:auto;padding-top:20px;color:var(--cream)">Por isso o success fee: <b style="color:var(--gold)">a parte variável só existe quando a venda acontece.</b></p></div>
+</div>
+<div class="footer"><span>NOSSO PAPEL: ESTRUTURA 100% E TRABALHO DE MERCADO CONSTANTE · A DECISÃO COMERCIAL É DA TIMBAÚBA</span><span>11</span></div>
+</section>
+
+<!-- 12 · PRÓXIMOS PASSOS -->
+<section id="contato" style="justify-content:space-between;padding:128px">
+<div class="grid"></div>
+<p class="eyebrow rise" style="position:relative">Próximos passos</p>
+<div class="col" style="gap:30px;position:relative">
+  <h2 class="rise" style="--i:1;font-size:92px;max-width:1180px">3 passos. <em>E a Fase 1 começa.</em></h2>
+  <div class="row rise" style="--i:2;gap:18px"><div class="card ai take"><p class="tag">01 · ESTA SEMANA</p><p>Call sobre prioridades: canais, Portugal e plataforma</p></div><div class="card ai take"><p class="tag">02 · EM SEGUIDA</p><p>Ajustes da proposta e contrato da Fase 1</p></div><div class="card ai take"><p class="tag">03 · KICKOFF</p><p>Plataforma, registro de marcas e radar comercial</p></div></div>
+  <a class="wa glow2 rise" style="--i:3" href="https://wa.me/351930637401?text=Ol%C3%A1%20Lucas%2C%20vi%20a%20proposta%20de%20parceria%20para%20a%20Timba%C3%BAba." target="_blank" rel="noopener">Falar no WhatsApp →</a>
+</div>
+<div class="row rise" style="--i:4;gap:120px;position:relative">
+  <div class="col" style="gap:6px"><p class="tag g">CONTATO DIRETO</p><p style="font-size:30px;font-weight:600">Lucas Alves</p><p class="txt">Cofundador · lucas@alveslimitedgroup.com</p><p class="txt">+351 930 637 401</p></div>
+  <div class="col" style="gap:6px"><p class="tag g">ONDE NOS ENCONTRAR</p><p style="font-size:30px;font-weight:600">alveslimitedgroup.com</p><p class="txt">linkedin.com/company/alves-limited-group</p><p class="txt">Plasencia · São Paulo</p></div>
+</div>
+<svg class="dial fadein" viewBox="0 0 520 520" aria-hidden="true"><circle cx="260" cy="260" r="220" class="d0"/><circle cx="260" cy="260" r="220" class="d1"/><circle cx="260" cy="260" r="180" class="d2"/><text x="260" y="262" class="dn">12</text><text x="260" y="340" class="dm">MESES</text></svg>
+<div class="footer" style="bottom:56px"><span>PREPARADO EXCLUSIVAMENTE PARA A TIMBAÚBA S.A.</span><span>12</span></div>
+</section>
+</div>
+<div id="bar"></div><div id="nav"><button id="prev" aria-label="Anterior">‹</button><span id="count"></span><button id="next" aria-label="Seguinte">›</button><button id="fs" aria-label="Tela cheia">⛶</button></div>
+<script>
+const P=location.search.includes('print');if(P)document.body.classList.add('print');
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+function fit(){if(P)return;const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('count').textContent=(i+1)+' / '+S.length;document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')document.getElementById('fs').click()});
+document.getElementById('next').onclick=()=>go(i+1);document.getElementById('prev').onclick=()=>go(i-1);
+document.getElementById('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(i+(d<0?1:-1));x0=null});
+fit();if(!P)go((parseInt(location.hash.slice(1))||1)-1);
+</script><script>
+(function(){var P=location.search.indexOf('print')>-1;
+function run(s){s.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,suf=el.dataset.suffix||'';
+if(P){el.textContent=to+suf;return}el.textContent='0'+suf;var n=0,N=45;setTimeout(function(){var h=setInterval(function(){n++;var e=1-Math.pow(1-n/N,3);el.textContent=Math.round(to*e)+suf;if(n>=N)clearInterval(h)},33)},600)})}
+var S=document.querySelectorAll('#stage>section');
+if(P){S.forEach(run);return}
+var o=new MutationObserver(function(ms){ms.forEach(function(m){if(m.target.classList.contains('on'))run(m.target)})});
+S.forEach(function(s){o.observe(s,{attributes:true,attributeFilter:['class']});if(s.classList.contains('on'))run(s)})})();
+</script></body></html>

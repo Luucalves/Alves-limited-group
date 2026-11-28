@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <!-- Google tag (gtag.js) + Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    /* Nothing is stored until the visitor consents. */
+    gtag('consent','default',{
+      'ad_storage':'denied',
+      'ad_user_data':'denied',
+      'ad_personalization':'denied',
+      'analytics_storage':'denied',
+      'wait_for_update':500
+    });
+    /* Re-apply a previously saved choice before the tag fires. */
+    try{
+      var alc=JSON.parse(localStorage.getItem('al_consent')||'null');
+      if(alc&&alc.v===1){
+        gtag('consent','update',{
+          'ad_storage':alc.ad?'granted':'denied',
+          'ad_user_data':alc.ad?'granted':'denied',
+          'ad_personalization':alc.ad?'granted':'denied',
+          'analytics_storage':alc.analytics?'granted':'denied'
+        });
+      }
+    }catch(e){}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFYDNNH47N"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-WFYDNNH47N');
+  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<title>A·Connect — Ligamos o seu negócio ao sucesso</title>
+<meta name="description" content="A·Connect by Alves Limited — sites multilingues para restaurantes e negócios locais, e uma rede profissional Portugal–Espanha.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#c9a84c; --gold-dark:#a07830; --gold-light:#e3cd8c;
+    --cream:#f0e9d6; --navy:#0d1b2e; --navy-2:#132540;
+    --cyan:#6fe3d6; --violet:#b48cf0;
+    --serif:'Cormorant Garamond',serif; --ui:'Montserrat',sans-serif;
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--navy); color:var(--cream); font-family:var(--ui);
+    min-height:100vh; overflow-x:hidden;
+    padding-bottom: env(safe-area-inset-bottom,0px);
+  }
+  h1,h2,h3{font-family:var(--serif); margin:0; font-weight:600}
+  p{margin:0}
+  a{color:inherit}
+  img{max-width:100%}
+  [hidden]{display:none!important}
+
+  /* ---------- background ---------- */
+  .bg{
+    position:fixed; inset:0; z-index:-2;
+    background:
+      radial-gradient(ellipse 900px 600px at 20% -10%, rgba(201,168,76,.14), transparent 60%),
+      radial-gradient(ellipse 900px 700px at 100% 20%, rgba(111,227,214,.10), transparent 60%),
+      radial-gradient(ellipse 800px 600px at 10% 100%, rgba(180,140,240,.10), transparent 60%),
+      linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 55%, var(--navy) 100%);
+  }
+  .bg::after{
+    content:""; position:absolute; inset:0;
+    background-image:
+      linear-gradient(rgba(240,233,214,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(240,233,214,.035) 1px, transparent 1px);
+    background-size:42px 42px;
+    mask-image:radial-gradient(ellipse 80% 60% at 50% 20%, #000, transparent 75%);
+  }
+
+  /* ---------- layout shell ---------- */
+  .wrap{max-width:720px; margin:0 auto; padding:28px 20px 60px}
+
+  header.top{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    padding:4px 0 10px; text-align:center;
+  }
+  .brandmark{display:flex; align-items:center; gap:10px}
+  .brandmark svg{width:26px;height:26px;flex:none}
+  .brand-text{display:flex; flex-direction:column; align-items:flex-start; line-height:1}
+  .brand-name{font-family:var(--serif); font-size:17px; font-weight:600; letter-spacing:.04em; color:var(--cream)}
+  .brand-sub{font-size:7.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--gold-light); margin-top:3px}
+
+  /* ---------- hero / card stage ---------- */
+  .stage{
+    margin-top:26px;
+    display:flex; flex-direction:column; align-items:center; gap:10px;
+    opacity:0; transform:translateY(16px);
+    animation: rise .9s cubic-bezier(.2,.8,.2,1) .15s forwards;
+  }
+  @keyframes rise{to{opacity:1; transform:none}}
+
+  .card-scene{
+    width:min(380px, 88vw);
+    aspect-ratio: 85/55;
+    perspective: 1400px;
+    touch-action: pan-y;
+  }
+  .card3d{
+    position:relative; width:100%; height:100%;
+    transform-style:preserve-3d;
+    transition: transform .6s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+  }
+  .card3d.flipped{ transform: rotateY(180deg) !important; }
+
+  .face{
+    position:absolute; inset:0;
+    border-radius:18px;
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+    overflow:hidden;
+    background:
+      linear-gradient(135deg, rgba(255,255,255,.14), rgba(255,255,255,.03) 40%, rgba(255,255,255,.08) 100%),
+      linear-gradient(160deg, rgba(19,37,64,.82), rgba(13,27,46,.92));
+    border:1px solid rgba(240,233,214,.22);
+    box-shadow:
+      0 30px 60px -20px rgba(0,0,0,.65),
+      0 0 0 1px rgba(255,255,255,.04) inset,
+      0 1px 0 rgba(255,255,255,.18) inset;
+    backdrop-filter: blur(6px);
+  }
+  .face.back{ transform: rotateY(180deg); }
+
+  /* holo shimmer sweep */
+  .holo{
+    position:absolute; inset:0; mix-blend-mode:color-dodge; opacity:.5; pointer-events:none;
+    background:linear-gradient(115deg,
+      transparent 20%,
+      rgba(201,168,76,.55) 34%,
+      rgba(111,227,214,.5) 44%,
+      rgba(180,140,240,.5) 54%,
+      transparent 68%);
+    background-size:220% 220%;
+    background-position: var(--holo-x,50%) var(--holo-y,50%);
+    transition: background-position .15s ease-out;
+  }
+  .sheen{
+    position:absolute; inset:0; pointer-events:none;
+    background: radial-gradient(420px circle at var(--mx,50%) var(--my,20%), rgba(255,255,255,.22), transparent 55%);
+  }
+
+  .face-inner{ position:relative; z-index:2; height:100%; display:flex; flex-direction:column; justify-content:space-between; padding:7% 8%; }
+  .face .corner-logo{display:flex; align-items:center; gap:8px}
+  .face .corner-logo svg{width:22px;height:22px;flex:none}
+  .face .corner-logo span{font-family:var(--serif); font-size:clamp(13px,3.6vw,16px); font-weight:600; letter-spacing:.03em}
+  .face .tagline{font-size:clamp(10px,2.6vw,12px); color:var(--gold-light); letter-spacing:.02em; max-width:80%}
+  .face .corner-mark{position:absolute; top:7%; right:8%; font-size:9px; letter-spacing:.3em; text-transform:uppercase; color:rgba(240,233,214,.45)}
+
+  .back .face-inner{justify-content:center; gap:10px; align-items:flex-start}
+  .back .contact-name{font-family:var(--serif); font-size:clamp(16px,4.2vw,19px); font-weight:600}
+  .back .contact-role{font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-light)}
+  .back .contact-line{font-size:clamp(11px,3vw,12.5px); color:var(--cream); opacity:.92; display:flex; align-items:center; gap:7px; margin-top:2px}
+  .back .contact-line svg{width:13px;height:13px;flex:none;opacity:.8}
+
+  .hint{font-size:11px; color:rgba(240,233,214,.55); letter-spacing:.03em; display:flex; align-items:center; gap:6px}
+  .hint svg{width:13px;height:13px}
+
+  /* ---------- section shell ---------- */
+  section{margin-top:54px}
+  .eyebrow{font-size:10.5px; letter-spacing:.26em; text-transform:uppercase; color:var(--gold-light); text-align:center; display:block; margin-bottom:8px}
+  .section-title{font-size:clamp(21px,5vw,27px); text-align:center; margin-bottom:28px; color:var(--cream)}
+
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1; transform:none}
+
+  /* ---------- glass panel base ---------- */
+  .glass{
+    border-radius:16px;
+    background:linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.015));
+    border:1px solid rgba(240,233,214,.14);
+    box-shadow:0 20px 40px -24px rgba(0,0,0,.55), 0 1px 0 rgba(255,255,255,.08) inset;
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+  }
+
+  /* ---------- pillars ---------- */
+  .pillars{display:grid; grid-template-columns:1fr; gap:16px}
+  @media(min-width:620px){ .pillars{grid-template-columns:1fr 1fr} }
+  .pillar{padding:24px 22px; position:relative; overflow:hidden}
+  .pillar::before{
+    content:""; position:absolute; inset:0; opacity:.5; pointer-events:none;
+    background:radial-gradient(180px circle at 15% 0%, rgba(201,168,76,.18), transparent 60%);
+  }
+  .pillar.network::before{ background:radial-gradient(180px circle at 15% 0%, rgba(111,227,214,.16), transparent 60%); }
+  .pillar-icon{width:34px;height:34px; margin-bottom:14px; color:var(--gold)}
+  .pillar.network .pillar-icon{color:var(--cyan)}
+  .pillar h3{font-size:18px; margin-bottom:10px; color:var(--cream)}
+  .pillar ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+  .pillar li{font-size:13px; line-height:1.5; color:rgba(240,233,214,.85); padding-left:16px; position:relative}
+  .pillar li::before{content:"";position:absolute; left:0; top:7px; width:5px; height:5px; border-radius:50%; background:var(--gold)}
+  .pillar.network li::before{background:var(--cyan)}
+  .pillar p.desc{font-size:13px; line-height:1.55; color:rgba(240,233,214,.85)}
+
+  /* ---------- process ---------- */
+  .process{display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+  @media(min-width:620px){ .process{grid-template-columns:repeat(4,1fr)} }
+  .step{padding:20px 16px; text-align:center}
+  .step-num{
+    width:30px;height:30px; margin:0 auto 12px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--serif); font-weight:700; font-size:14px; color:#1a1204;
+    background:linear-gradient(135deg,var(--gold),var(--gold-dark));
+    box-shadow:0 0 0 1px rgba(201,168,76,.3), 0 6px 18px -6px rgba(201,168,76,.6);
+  }
+  .step p{font-size:12px; line-height:1.5; color:rgba(240,233,214,.88)}
+
+  /* ---------- price ---------- */
+  .price-panel{padding:30px 24px; text-align:center}
+  .price-eyebrow{font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:rgba(240,233,214,.6); margin-bottom:8px; display:block}
+  .price-value{font-family:var(--serif); font-size:clamp(28px,7vw,38px); font-weight:700;
+    background:linear-gradient(135deg,var(--gold-light),var(--gold));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .price-note{font-size:12px; color:rgba(240,233,214,.65); margin-top:8px}
+
+  /* ---------- ecosystem ---------- */
+  .eco-strip{display:flex; flex-wrap:wrap; justify-content:center; gap:12px}
+  .eco-chip{
+    padding:12px 20px; border-radius:100px; font-size:12.5px; font-weight:600; letter-spacing:.02em;
+    display:flex; align-items:center; gap:8px; color:var(--cream);
+  }
+  .eco-dot{width:6px;height:6px;border-radius:50%; background:var(--gold)}
+  .eco-chip:nth-child(2) .eco-dot{background:var(--cyan)}
+  .eco-chip:nth-child(3) .eco-dot{background:var(--violet)}
+
+  /* ---------- CTA ---------- */
+  .cta-wrap{text-align:center; padding:40px 24px}
+  .cta-btn{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:var(--ui); font-size:13.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+    background:linear-gradient(135deg,var(--gold),var(--gold-dark)); color:#1a1204; text-decoration:none;
+    padding:16px 32px; border-radius:100px;
+    box-shadow:0 0 0 1px rgba(201,168,76,.35), 0 14px 36px -10px rgba(201,168,76,.6);
+    transition:filter .2s, transform .2s;
+  }
+  .cta-btn:hover{filter:brightness(1.08); transform:translateY(-1px)}
+  .cta-sub{margin-top:16px; font-size:12px; color:rgba(240,233,214,.6)}
+  .cta-sub a{color:var(--gold-light); text-decoration:none; border-bottom:1px solid rgba(227,205,140,.35)}
+
+  footer{text-align:center; padding:30px 20px 10px; font-size:10.5px; color:rgba(240,233,214,.4); letter-spacing:.03em}
+
+  /* ---------- reduced motion ---------- */
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important;}
+    .card3d{transition:none}
+  }
+
+  /* ---------- print ---------- */
+  @media print{
+    @page{ size:A4; margin:12mm; }
+    .bg, .bg::after{display:none}
+    body{background:#fff; color:#15202e}
+    .stage{animation:none; opacity:1; transform:none}
+    .card-scene{perspective:none}
+    .card3d{transform:none !important; transition:none}
+    .face.back{ position:static; transform:none; backface-visibility:visible; margin-top:14px; page-break-inside:avoid; }
+    .face{ position:relative; box-shadow:none; border:1px solid #c9a84c; backdrop-filter:none; break-inside:avoid; }
+    .holo, .sheen{display:none}
+    .hint{display:none}
+    .reveal{opacity:1 !important; transform:none !important}
+    section{margin-top:24px; break-inside:avoid}
+    .glass{backdrop-filter:none; background:#f6f2e6; border:1px solid #d9cda0; box-shadow:none}
+    .cta-wrap{padding:20px}
+    .price-value{-webkit-text-fill-color:#a07830; color:#a07830}
+    .brand-name, .section-title, h3{color:#0d1b2e}
+    .pillar li, .pillar p.desc, .step p, .price-note, .cta-sub, footer{color:#334}
+    .eco-chip{background:#f6f2e6; border:1px solid #d9cda0}
+  }
+
+.demo-form{display:grid;gap:12px;max-width:420px;margin:20px auto 0;text-align:left}
+.demo-form[hidden]{display:none}
+.demo-form label{display:grid;gap:6px;font:600 11px/1.2 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:rgba(240,233,214,.75)}
+.demo-form input:not([type=checkbox]):not([type=hidden]){font:400 15px/1.3 var(--ui);letter-spacing:0;text-transform:none;padding:12px 14px;border-radius:10px;border:1px solid rgba(201,168,76,.35);background:rgba(255,255,255,.06);color:#f0e9d6}
+.demo-form input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.demo-form .demo-consent{display:flex;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font-weight:400;font-size:12.5px;line-height:1.45}
+.demo-form button{font:700 12px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;padding:15px;border:0;border-radius:999px;background:var(--gold);color:var(--navy);cursor:pointer}
+.demo-form button:disabled{opacity:.6;cursor:wait}
+.demo-msg{min-height:1em;font:500 13px/1.4 var(--ui);color:#f0e9d6}
+.demo-msg.err{color:#e0605a}
+@media print{.demo-form{display:none!important}}
+</style>
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"></div>
+
+<div class="wrap">
+
+  <header class="top">
+    <div class="brandmark">
+      <svg viewBox="100 105 195 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <line x1="115" y1="117" x2="285" y2="117" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="115" y1="128" x2="285" y2="128" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="127" y1="122" x2="127" y2="283" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="138" y1="122" x2="138" y2="274" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="130" y1="274" x2="175" y2="274" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="130" y1="285" x2="175" y2="285" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="200" y1="122" x2="200" y2="285" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="211" y1="122" x2="211" y2="285" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="267" y1="122" x2="267" y2="257" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <line x1="278" y1="122" x2="278" y2="257" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+        <path d="M267 257 Q267 285 243 285 L222 285" stroke="#c9a84c" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M278 257 Q278 274 243 274 L222 274" stroke="#c9a84c" stroke-width="7" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-name">Alves Limited</span>
+        <span class="brand-sub">Group</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">A·Connect — Ligamos o seu negócio ao sucesso</h1>
+
+    <div class="stage">
+      <div class="card-scene" id="cardScene">
+        <div class="card3d" id="card3d" role="button" tabindex="0" aria-pressed="false" aria-label="Cartão A·Connect. Toque para ver os contactos.">
+          <div class="face front">
+            <div class="holo" aria-hidden="true"></div>
+            <div class="sheen" aria-hidden="true"></div>
+            <div class="face-inner">
+              <div class="corner-logo">
+                <svg viewBox="100 105 195 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <line x1="115" y1="117" x2="285" y2="117" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="115" y1="128" x2="285" y2="128" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="127" y1="122" x2="127" y2="283" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="138" y1="122" x2="138" y2="274" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="130" y1="274" x2="175" y2="274" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="130" y1="285" x2="175" y2="285" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="200" y1="122" x2="200" y2="285" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="211" y1="122" x2="211" y2="285" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="267" y1="122" x2="267" y2="257" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="278" y1="122" x2="278" y2="257" stroke="#c9a84c" stroke-width="9" stroke-linecap="round"/>
+                  <path d="M267 257 Q267 285 243 285 L222 285" stroke="#c9a84c" stroke-width="9" fill="none" stroke-linecap="round"/>
+                  <path d="M278 257 Q278 274 243 274 L222 274" stroke="#c9a84c" stroke-width="9" fill="none" stroke-linecap="round"/>
+                </svg>
+                <span>A·Connect</span>
+              </div>
+              <p class="tagline">Ligamos o seu negócio ao sucesso.</p>
+            </div>
+            <span class="corner-mark">by Alves Limited</span>
+          </div>
+
+          <div class="face back">
+            <div class="holo" aria-hidden="true"></div>
+            <div class="sheen" aria-hidden="true"></div>
+            <div class="face-inner">
+              <div>
+                <p class="contact-name">Lucas Alves</p>
+                <p class="contact-role">A·Connect — by Alves Limited</p>
+              </div>
+              <div>
+                <p class="contact-line">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+                  lucas@alveslimitedgroup.com
+                </p>
+                <p class="contact-line">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 6 4 9s-1.5 6.4-4 9c-2.5-2.6-4-6-4-9s1.5-6.4 4-9z"/></svg>
+                  alveslimitedgroup.com
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="hint" id="hintText">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 3h3a1 1 0 011 1v10a2 2 0 01-2 2H6a2 2 0 01-2-2V8a1 1 0 011-1h3l1-3z"/><circle cx="12" cy="13" r="3.5"/></svg>
+        Toque no cartão para ver os contactos
+      </p>
+    </div>
+
+    <section id="pillars" class="reveal">
+      <span class="eyebrow">O que fazemos</span>
+      <h2 class="section-title">Dois pilares, um só objetivo</h2>
+      <div class="pillars">
+        <div class="pillar glass">
+          <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+          <h3>A·Connect Digital</h3>
+          <ul>
+            <li>Sites multilingues (PT · EN · ES · FR) — para turistas e clientes internacionais</li>
+            <li>Visíveis no Google e nos assistentes de IA (como o ChatGPT)</li>
+            <li>Menu, reservas e WhatsApp integrados</li>
+            <li>Perfil Google Business configurado</li>
+            <li>Publicidade Google/Meta e automações (lembretes, pedidos de avaliação) — opcional</li>
+            <li>Tratamos de tudo: textos, design, alojamento, manutenção</li>
+          </ul>
+        </div>
+        <div class="pillar network glass">
+          <svg class="pillar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="12" cy="18" r="3"/><path d="M9 8.5L10.5 16M15 8.5L13.5 16"/></svg>
+          <h3>A·Connect Network</h3>
+          <p class="desc">Rede profissional curada: apresentações certas entre empresas, parceiros e profissionais no corredor Portugal–Espanha (e Brasil–Europa).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="reveal">
+      <span class="eyebrow">Como funciona</span>
+      <h2 class="section-title">Do primeiro contacto ao site no ar</h2>
+      <div class="process">
+        <div class="step glass"><div class="step-num">1</div><p>Conversa de 30 min</p></div>
+        <div class="step glass"><div class="step-num">2</div><p>Demonstração gratuita do seu site em 48 horas</p></div>
+        <div class="step glass"><div class="step-num">3</div><p>Site pronto em 2–3 semanas</p></div>
+        <div class="step glass"><div class="step-num">4</div><p>Acompanhamento contínuo</p></div>
+      </div>
+    </section>
+
+    <section id="price" class="reveal">
+      <div class="price-panel glass">
+        <span class="price-eyebrow">Investimento</span>
+        <p class="price-value">Sites a partir de 590 €</p>
+        <p class="price-note">Sem surpresas — tudo incluído na proposta inicial.</p>
+      </div>
+    </section>
+
+    <section id="eco" class="reveal">
+      <span class="eyebrow">O ecossistema Alves Limited</span>
+      <div class="eco-strip">
+        <span class="eco-chip glass"><span class="eco-dot"></span>A·Connect — negócios &amp; digital</span>
+        <span class="eco-chip glass"><span class="eco-dot"></span>A·Broad — universidades no estrangeiro</span>
+        <span class="eco-chip glass"><span class="eco-dot"></span>ProPath — gestão de atletas</span>
+      </div>
+    </section>
+
+    <section id="cta" class="reveal">
+      <div class="cta-wrap">
+        <a class="cta-btn" id="demo-open" href="#cta">
+          Peça a sua demonstração gratuita
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <form class='demo-form' hidden method='POST' name='demo-request' data-netlify="true" netlify-honeypot="bot-field"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+  <input type="hidden" name="form-name" value="demo-request">
+  <input type="hidden" name="source" value="cartao">
+  <label>Nome<input name="name" autocomplete="name" required></label>
+  <label>Restaurante / negócio<input name="business" autocomplete="organization" required></label>
+  <label>Email<input type="email" name="email" autocomplete="email" required></label>
+  <label>Telefone (opcional)<input type="tel" name="phone" autocomplete="tel"></label>
+  <label>Cidade<input name="city" autocomplete="address-level2"></label>
+  <label class="demo-consent"><input type="checkbox" name="consent" value="yes" required> Aceito que a Alves Limited use estes dados para me contactar sobre este pedido. <a href="/privacidade" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Política de privacidade</a></label>
+  <button type="submit">Pedir demonstração gratuita</button>
+  <p class="demo-msg" role="status" aria-live="polite"></p>
+</form>
+        <p class="cta-sub">Lucas Alves · <a href="mailto:lucas@alveslimitedgroup.com">lucas@alveslimitedgroup.com</a> · <a href="https://alveslimitedgroup.com">alveslimitedgroup.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>A·Connect by Alves Limited · <a href="/privacidade" style="color:inherit">Política de privacidade</a></footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- card tilt + flip ---------- */
+  var scene = document.getElementById('cardScene');
+  var card = document.getElementById('card3d');
+  var hint = document.getElementById('hintText');
+  var flipped = false;
+  var faces = card.querySelectorAll('.face');
+
+  function setHolo(el, px, py){
+    el.style.setProperty('--holo-x', (px*100)+'%');
+    el.style.setProperty('--holo-y', (py*100)+'%');
+    el.style.setProperty('--mx', (px*100)+'%');
+    el.style.setProperty('--my', (py*100)+'%');
+  }
+
+  function onMove(clientX, clientY){
+    var rect = scene.getBoundingClientRect();
+    var px = (clientX - rect.left) / rect.width;
+    var py = (clientY - rect.top) / rect.height;
+    px = Math.min(1, Math.max(0, px));
+    py = Math.min(1, Math.max(0, py));
+    var rotY = (px - 0.5) * 24;
+    var rotX = (0.5 - py) * 18;
+    if(!reduceMotion){
+      card.style.transform = 'rotateY('+(rotY + (flipped?180:0))+'deg) rotateX('+rotX+'deg)';
+    }
+    faces.forEach(function(f){ setHolo(f, px, py); });
+  }
+
+  function resetTilt(){
+    if(!reduceMotion){
+      card.style.transform = flipped ? 'rotateY(180deg)' : '';
+    }
+    faces.forEach(function(f){ setHolo(f, 0.5, 0.3); });
+  }
+
+  scene.addEventListener('mousemove', function(e){ onMove(e.clientX, e.clientY); });
+  scene.addEventListener('mouseleave', resetTilt);
+  scene.addEventListener('touchmove', function(e){
+    if(e.touches && e.touches[0]){ onMove(e.touches[0].clientX, e.touches[0].clientY); }
+  }, {passive:true});
+  scene.addEventListener('touchend', resetTilt);
+
+  function toggleFlip(){
+    flipped = !flipped;
+    card.classList.toggle('flipped', flipped);
+    card.setAttribute('aria-pressed', flipped ? 'true' : 'false');
+    hint.style.opacity = flipped ? '0' : '1';
+    if(reduceMotion){
+      card.style.transform = flipped ? 'rotateY(180deg)' : 'none';
+    }
+  }
+  card.addEventListener('click', toggleFlip);
+  card.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggleFlip(); }
+  });
+
+  resetTilt();
+
+  /* ---------- scroll reveal ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduceMotion){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+      });
+    }, {threshold:0.15});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script>
+(function(){
+  var btn=document.getElementById('demo-open'), form=document.querySelector('.demo-form');
+  btn.addEventListener('click',function(e){e.preventDefault();form.hidden=false;btn.hidden=true;form.querySelector('input[name=name]').focus();});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var b=form.querySelector('button'), m=form.querySelector('.demo-msg');
+    b.disabled=true; m.className='demo-msg'; m.textContent='A enviar…';
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
+      .then(function(r){ if(!r.ok) throw new Error(r.status);
+        form.innerHTML='<p class="demo-msg">Pedido recebido. Entramos em contacto em breve para preparar a sua demonstração.</p>'; })
+      .catch(function(){ b.disabled=false; m.className='demo-msg err';
+        m.textContent='Não foi possível enviar. Tente novamente ou escreva para lucas@alveslimitedgroup.com.'; });
+  });
+})();
+</script>
+<!-- Cookie consent (GDPR / ePrivacy) -->
+<style>
+#alcc{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#0d1117;color:#e6e8ea;
+ border-top:1px solid rgba(255,255,255,.14);padding:20px 22px;display:none;
+ box-shadow:0 -10px 34px rgba(0,0,0,.4);--alcc-accent:#b8860b}
+#alcc.alcc-show{display:block}
+#alcc .alcc-in{max-width:1100px;margin:0 auto;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+#alcc p{font-size:13px;line-height:1.6;margin:0;flex:1 1 400px;color:#c8ccd2;font-weight:300}
+#alcc .alcc-btns{display:flex;gap:10px;flex-wrap:wrap}
+#alcc button{font-family:inherit;font-size:12.5px;font-weight:500;padding:11px 20px;border-radius:3px;
+ cursor:pointer;border:1px solid rgba(255,255,255,.28);background:transparent;color:#fff;letter-spacing:.02em}
+#alcc button:hover{border-color:rgba(255,255,255,.6)}
+#alcc button.alcc-yes{background:var(--alcc-accent);border-color:var(--alcc-accent);color:#0d1117;font-weight:600}
+#alcc .alcc-prefs{flex:1 1 100%;display:none;gap:22px;padding-top:15px;margin-top:6px;
+ border-top:1px solid rgba(255,255,255,.1);flex-wrap:wrap;align-items:center}
+#alcc .alcc-prefs.alcc-show{display:flex}
+#alcc label{font-size:12.5px;display:flex;gap:8px;align-items:center;color:#c8ccd2;cursor:pointer}
+#alcc input[type=checkbox]{accent-color:var(--alcc-accent);width:15px;height:15px;cursor:pointer}
+.alcc-reopen{cursor:pointer;text-decoration:underline;opacity:.7;font-size:12px}
+@media(max-width:640px){#alcc .alcc-btns{width:100%}#alcc button{flex:1 1 auto}}
+</style>
+<div id="alcc" role="dialog" aria-live="polite" aria-label="Cookies">
+  <div class="alcc-in">
+    <p id="alcc-txt"></p>
+    <div class="alcc-btns">
+      <button type="button" class="alcc-yes" id="alcc-all"></button>
+      <button type="button" id="alcc-none"></button>
+      <button type="button" id="alcc-cust"></button>
+    </div>
+    <div class="alcc-prefs" id="alcc-prefs">
+      <label><input type="checkbox" id="alcc-an"><span id="alcc-an-l"></span></label>
+      <label><input type="checkbox" id="alcc-ad"><span id="alcc-ad-l"></span></label>
+      <button type="button" id="alcc-save"></button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  /* Privacy policy URL for each banner language. */
+  var PRIVACY_URLS={en:'/privacy',pt:'/privacidade',es:'/privacidad'};
+
+  var TX={
+    en:{txt:"We use cookies to understand how our site is used and to measure our advertising. Analytics and advertising cookies are only set if you accept. You can change your choice at any time.",
+        all:"Accept all",none:"Reject all",cust:"Customise",save:"Save choices",
+        an:"Analytics",ad:"Advertising",re:"Cookie settings",pp:"Privacy policy"},
+    pt:{txt:"Utilizamos cookies para perceber como o site é utilizado e para medir a nossa publicidade. Os cookies de análise e de publicidade só são ativados se os aceitares. Podes alterar a tua escolha a qualquer momento.",
+        all:"Aceitar tudo",none:"Rejeitar tudo",cust:"Personalizar",save:"Guardar escolhas",
+        an:"Análise",ad:"Publicidade",re:"Definições de cookies",pp:"Política de privacidade"},
+    es:{txt:"Utilizamos cookies para entender cómo se usa el sitio y para medir nuestra publicidad. Las cookies de análisis y publicidad solo se activan si las aceptas. Puedes cambiar tu elección en cualquier momento.",
+        all:"Aceptar todo",none:"Rechazar todo",cust:"Personalizar",save:"Guardar opciones",
+        an:"Análisis",ad:"Publicidad",re:"Configuración de cookies",pp:"Política de privacidad"}
+  };
+
+  var $=function(id){return document.getElementById(id);};
+  function lang(){var h=(document.documentElement.lang||'en').slice(0,2);return TX[h]?h:'en';}
+  function read(){try{var c=JSON.parse(localStorage.getItem('al_consent')||'null');return (c&&c.v===1)?c:null;}catch(e){return null;}}
+
+  function drop(){
+    /* Withdrawing consent must also remove cookies already set. */
+    document.cookie.split(';').forEach(function(c){
+      var n=c.split('=')[0].trim();
+      if(!/^_ga|^_gid|^_gcl/.test(n))return;
+      ['/',location.pathname].forEach(function(p){
+        document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path='+p;
+        document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path='+p+';domain='+location.hostname;
+        document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path='+p+';domain=.'+location.hostname;
+      });
+    });
+  }
+
+  function apply(an,ad){
+    try{localStorage.setItem('al_consent',JSON.stringify({v:1,analytics:!!an,ad:!!ad,ts:Date.now()}));}catch(e){}
+    if(!an&&!ad)drop();
+    if(typeof gtag==='function'){
+      gtag('consent','update',{
+        'analytics_storage':an?'granted':'denied',
+        'ad_storage':ad?'granted':'denied',
+        'ad_user_data':ad?'granted':'denied',
+        'ad_personalization':ad?'granted':'denied'
+      });
+    }
+    $('alcc').classList.remove('alcc-show');
+  }
+
+  function paint(){
+    var t=TX[lang()];
+    var link=' <a href="'+PRIVACY_URLS[lang()]+'" style="color:inherit">'+t.pp+'</a>.';
+    $('alcc-txt').innerHTML=t.txt+link;
+    $('alcc-all').textContent=t.all; $('alcc-none').textContent=t.none;
+    $('alcc-cust').textContent=t.cust; $('alcc-save').textContent=t.save;
+    $('alcc-an-l').textContent=t.an;  $('alcc-ad-l').textContent=t.ad;
+    var r=document.querySelector('.alcc-reopen'); if(r)r.textContent=t.re;
+  }
+
+  function open(){
+    var c=read();
+    $('alcc-an').checked=c?!!c.analytics:false;
+    $('alcc-ad').checked=c?!!c.ad:false;
+    paint();
+    $('alcc').classList.add('alcc-show');
+  }
+
+  document.addEventListener('DOMContentLoaded',function(){
+    /* "Cookie settings" link in the footer, so the choice can always be changed. */
+    var fs=document.querySelectorAll('footer'),f=fs[fs.length-1];
+    if(f){
+      var a=document.createElement('a');
+      a.className='alcc-reopen'; a.href='javascript:void(0)';
+      a.style.cssText='display:block;margin-top:14px;color:inherit';
+      a.onclick=function(){$('alcc-prefs').classList.add('alcc-show');open();};
+      f.appendChild(a);
+    }
+    paint();
+    if(!read())$('alcc').classList.add('alcc-show');
+
+    $('alcc-all').onclick=function(){apply(true,true);};
+    $('alcc-none').onclick=function(){apply(false,false);};
+    $('alcc-cust').onclick=function(){$('alcc-prefs').classList.toggle('alcc-show');};
+    $('alcc-save').onclick=function(){apply($('alcc-an').checked,$('alcc-ad').checked);};
+
+    /* Keep the banner in sync with the site's language switcher. */
+    if(typeof window.setLang==='function'){
+      var orig=window.setLang;
+      window.setLang=function(l){orig.apply(this,arguments);paint();};
+    }
+  });
+})();
+</script>
+
+<!-- WhatsApp floating button -->
+<style>
+.waf{position:fixed;right:24px;bottom:24px;z-index:900;display:flex;align-items:center;gap:10px}
+.waf-btn{width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 22px rgba(0,0,0,.35);transition:transform .2s;animation:waf-pulse 2.6s infinite}
+.waf-btn:hover,.waf-btn:focus-visible{transform:scale(1.08)}
+.waf-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.waf-btn svg{width:30px;height:30px}
+.waf-tip{background:#fff;color:#0d1b2e;font:600 13px/1 system-ui,sans-serif;padding:9px 12px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.2);opacity:0;transform:translateX(6px);transition:.2s;pointer-events:none;white-space:nowrap}
+.waf:hover .waf-tip{opacity:1;transform:none}
+@keyframes waf-pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 6px 22px rgba(0,0,0,.35)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0),0 6px 22px rgba(0,0,0,.35)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 6px 22px rgba(0,0,0,.35)}}
+@media (max-width:600px){.waf{right:16px;bottom:16px}.waf-btn{width:52px;height:52px}.waf-tip{display:none}}
+@media (prefers-reduced-motion:reduce){.waf-btn{animation:none}}
+@media print{.waf{display:none}}
+</style>
+<div class="waf"><span class="waf-tip" id="waf-tip">Chat with us</span><a class="waf-btn" id="waf-link" href="https://wa.me/34662000361" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"> <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/> </svg></a></div>
+<script>
+(function(){
+  var M={"pt": "Olá, vi o cartão da A·Connect e gostaria de uma demonstração gratuita do meu site.", "en": "Hello, I saw the A·Connect card and would like a free website demo.", "es": "Hola, vi la tarjeta de A·Connect y me gustaría una demostración gratuita de mi web."}, T={"en": "Chat with us", "pt": "Fale connosco", "es": "Escríbanos"};
+  var a=document.getElementById('waf-link'), t=document.getElementById('waf-tip');
+  function upd(){var l=(document.documentElement.lang||'en').slice(0,2); if(!M[l]) l='en';
+    a.href='https://wa.me/34662000361?text='+encodeURIComponent(M[l]); t.textContent=T[l]||T.en;}
+  upd(); a.addEventListener('mouseenter',upd); a.addEventListener('focus',upd); a.addEventListener('touchstart',upd,{passive:true});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>AJA Educação × Alves Limited Group · Proposta</title>
+<link rel="icon" href="/favicon-32x32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#0b1626;--panel:#0f2138;--line:#22395c;--gold:#d4b25a;--cyan:#5fd4ff;--cream:#f2ead8;--body:#b9c3d4;--mute:#8592a8;--green:#3db87a}
+html,body{margin:0;height:100%;background:#050c17;overflow:hidden}
+*{margin:0;box-sizing:border-box} ul{margin:0;padding:0;list-style:none}
+section{position:relative;padding:112px 128px 150px;background:linear-gradient(160deg,#071221 0%,#0d1b2e 62%,#11243d 100%);color:var(--cream);font-family:'Montserrat',Arial,sans-serif;display:flex;flex-direction:column;gap:24px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(95,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,212,255,.05) 1px,transparent 1px);background-size:80px 80px;pointer-events:none}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+.eyebrow.cy{color:var(--cyan)}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:118px;line-height:.98;font-weight:600}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;line-height:1.05;font-weight:600}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+h3{font-size:28px;line-height:1.2;font-weight:600}
+.lead{font-size:32px;line-height:1.45;font-weight:300;color:#c9d1e2}
+.txt{font-size:23px;line-height:1.45;color:var(--body)}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:2px}
+.card{background:#0f2138;border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.card.hot{border-color:var(--gold);box-shadow:0 0 40px rgba(212,178,90,.22)}
+.card.ai{border-color:#2f6f8f;box-shadow:0 0 40px rgba(95,212,255,.14)}
+.num{font-family:'Cormorant Garamond',Georgia,serif;font-size:96px;line-height:1;font-weight:600;color:var(--gold)}
+.tag{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.tag.g{color:var(--gold)}
+.row{display:flex;gap:32px}
+.col{display:flex;flex-direction:column;gap:16px}
+.footer{position:absolute;left:128px;right:128px;bottom:60px;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--mute)}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.fadein{animation:fadein 1.2s ease both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes fadein{from{opacity:0}}
+.glow{animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 20px rgba(212,178,90,.12)}to{box-shadow:0 0 56px rgba(212,178,90,.38)}}
+
+/* cover */
+#capa h1{max-width:980px}
+/* diagnosis */
+.stat{flex:1}
+.stat .num{font-size:84px}
+.blind li{display:flex;gap:18px;align-items:flex-start;font-size:25px;line-height:1.4;color:var(--cream)}
+.blind li b{color:var(--gold);font-family:'JetBrains Mono',monospace;font-weight:500;font-size:22px;padding-top:3px}
+/* who */
+.brand{flex:1;border-top:3px solid var(--c);padding-top:18px}
+.brand h3{font-size:26px}
+.person{display:flex;gap:18px;align-items:center}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.person p{font-size:20px;color:var(--body);line-height:1.35}
+.person strong{display:block;color:var(--cream);font-size:23px}
+/* engine diagram */
+.engine{position:relative;width:1664px;height:560px;margin-top:8px}
+.engine svg{position:absolute;inset:0}
+.node{position:absolute;width:400px;height:84px;border-radius:16px;background:#0f2138;border:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:0 22px;font-size:22px;line-height:1.25}
+.node i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--cyan);min-width:34px}
+.node.out{border-color:#4d4426}
+.node.out i{color:var(--gold)}
+.core{position:absolute;left:632px;top:120px;width:400px;height:320px;border-radius:28px;border:1px solid var(--cyan);background:radial-gradient(circle at 50% 40%,#123a5a 0%,#0c2236 70%);box-shadow:0 0 80px rgba(95,212,255,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:30px}
+.core .ring{width:96px;height:96px;border-radius:50%;border:2px solid var(--cyan);display:grid;place-items:center;animation:pulse 2.4s ease-in-out infinite}
+.core .ring span{width:40px;height:40px;border-radius:50%;background:var(--cyan);box-shadow:0 0 30px var(--cyan)}
+@keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 40px rgba(95,212,255,.5)}}
+.core h3{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600}
+.core p{font-size:20px;color:var(--body);line-height:1.35}
+/* chat */
+.phone{width:640px;height:850px;margin-top:-56px;border-radius:44px;background:#0a1220;border:1px solid #2a3b55;padding:26px 26px 0;display:flex;flex-direction:column;gap:14px;box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden}
+.phone .top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid #1d2c44}
+.phone .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1b2f4f,#0c1a2e);border:1px solid var(--gold);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold)}
+.phone .top b{font-size:22px}.phone .top small{display:block;font-size:17px;color:var(--green)}
+.msg{max-width:84%;padding:14px 20px;border-radius:22px;font-size:20px;line-height:1.38}
+.msg.u{align-self:flex-end;background:linear-gradient(135deg,#7a3cf0,#c13584);color:#fff;border-bottom-right-radius:6px}
+.msg.a{align-self:flex-start;background:#1a2638;color:#e9eef7;border-bottom-left-radius:6px}
+.msg.a::before{content:'IA · AJA';display:block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:2px;color:var(--cyan);margin-bottom:4px}
+.done{align-self:center;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--green);border:1px solid #2b6b4c;border-radius:30px;padding:8px 18px;background:#0d2a1e}
+.chk li{display:flex;gap:16px;font-size:24px;line-height:1.35;align-items:baseline}
+.chk li::before{content:'✓';color:var(--green);font-weight:600}
+.leadcard .k{display:flex;justify-content:space-between;font-size:21px;border-bottom:1px solid #1d2c44;padding:8px 0}
+.leadcard .k span:first-child{color:var(--mute)}
+/* agents */
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.agents .card{padding:34px 34px;min-height:300px}
+.agents .card .n{font-family:'JetBrains Mono',monospace;color:var(--cyan);font-size:20px;letter-spacing:2px}
+.agents .card h3{font-size:30px}
+.agents .card p{font-size:23px;line-height:1.42;color:var(--body)}
+/* bars */
+.bars{display:flex;flex-direction:column;gap:48px;justify-content:center}
+.bar{display:grid;grid-template-columns:240px 1fr 170px;align-items:center;gap:24px;font-size:27px}
+.bar .tr{height:22px;border-radius:12px;background:#0f2138;overflow:hidden}
+.bar .tr span{display:block;height:100%;width:var(--w);border-radius:12px;background:linear-gradient(90deg,#8a7234,var(--gold));transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.4s + var(--i)*150ms)}
+.bar.na .tr span{background:linear-gradient(90deg,#2f6f8f,var(--cyan))}
+@keyframes grow{from{transform:scaleX(0)}}
+.bar b{font-family:'Cormorant Garamond',serif;font-size:46px;color:var(--cream);text-align:right}
+/* doors */
+.door{flex:1;gap:20px;min-height:540px;padding:40px}
+.door .n{font-family:'Cormorant Garamond',serif;font-size:80px;line-height:.9;color:var(--gold)}
+.door h3{font-size:34px}
+.door p{font-size:25px;line-height:1.45;color:var(--body)}
+.door .where{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:1px;color:var(--cyan)}
+/* roadmap */
+.road{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:20px}
+.road::before{content:'';position:absolute;left:0;right:0;top:15px;height:2px;background:linear-gradient(90deg,var(--cyan),var(--gold));transform-origin:left;animation:grow 1.6s ease both}
+.step .dot{width:32px;height:32px;border-radius:50%;background:#0b1626;border:3px solid var(--cyan);margin-bottom:28px;position:relative}
+.step:last-child .dot{border-color:var(--gold)}
+.step .w{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.step h3{font-size:38px;margin:12px 0 16px}
+.step p{font-size:26px;line-height:1.45;color:var(--body)}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.why .card{min-height:440px;padding:38px;gap:16px}
+.why h3{font-size:31px}
+.why p{font-size:24px;line-height:1.45;color:var(--body)}
+.why .ic{font-size:54px}
+/* cta */
+.wa{display:inline-flex;align-items:center;gap:14px;background:#1f8f55;color:#fff;text-decoration:none;font-weight:600;font-size:26px;padding:20px 34px;border-radius:50px;width:max-content}
+
+/* player */
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px}
+#stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;opacity:0;pointer-events:none;transition:opacity .6s ease}
+#stage>section.on{opacity:1;pointer-events:auto}
+#stage>section:not(.on) *{animation:none!important}
+#stage>section:not(.on) .rise,#stage>section:not(.on) .fadein{opacity:0}
+#bar{position:fixed;left:0;bottom:0;height:3px;background:var(--gold);transition:width .4s}
+#nav{position:fixed;right:20px;bottom:16px;display:flex;gap:10px;align-items:center;font:14px 'JetBrains Mono',monospace;color:var(--mute)}
+#nav button{background:#0f2138;color:var(--cream);border:1px solid var(--line);border-radius:20px;width:40px;height:40px;font-size:18px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+/* print (PDF): ?print */
+body.print{overflow:visible;height:auto;background:#071221}
+body.print #stage{position:static;transform:none!important;width:1920px;height:auto}
+body.print #stage>section{position:relative;opacity:1;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body.print *,body.print *::before{animation:none!important;transition:none!important}
+body.print *{box-shadow:none!important}
+body.print #bar,body.print #nav{display:none}
+body.print #stage>section .rise,body.print #stage>section .fadein{opacity:1!important;transform:none!important}
+@page{size:1920px 1080px;margin:0}
+</style></head><body>
+<div id="stage">
+
+<!-- 1 · CAPA -->
+<section id="capa" style="justify-content:space-between;padding:128px">
+<div class="grid"></div>
+<iframe class="embed" style="position:absolute;left:1050px;top:100px;width:900px;height:900px;border:0" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&#x27;utf-8&#x27;&gt;&lt;/head&gt;&lt;body&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;canvas id=&quot;c&quot;&gt;&lt;/canvas&gt;&lt;style&gt;html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%}&lt;/style&gt;&lt;script&gt;
+const L=&quot;000000003ff3ffff8000e000000300000000000000400787ffff800340000000200000000000001cbf807fff00000001801ffc00d800000003fce7401fff000000060e7ffff0e00001fe0c3f33f81ffe000078001fffffffff003ffffffffffffffffffff0500000000000005ffffffffffffffffffff28000000000000003fffffff1440e00001f7ffffffffffffffe01e8ffffe03a0000001f0ffffffffffffc6000501fffe03f0000030e7fffffffffff01c001000fffff7f800007007ffffffffffe0180000007ffff7fc00005bfffffffffffffc100000005fffffc4000007fffffffffffffc000000000fffff6200001ffffffffffffff4000000001ffffff000000fbf3e7fffffffe4000000001fffff0000007c4f073fffffff8c000000001ffffe000000780dff3ffffff708000000001ffffc0000007025ff3ffffff108000000000ffffc0000003f825ffffffff1700000000003fff00000007fc43ffffffff8000000000003ffb00000007fffff7ffffff8000000000001fc10000001ffffdf3ffffff80000000000007800000001ffffdfa1fffff00000000000003808000003ffffeff0ffffc00000000000003cc6000003ffffe7f03e3e800000000000000f80000003fffff7e03c3e0000000000000001e0000003fffffb80380f000000000000000020000003fffffc00380f020000000000000023f00001ffffff801002000000000000000007f80001ffffff000808060000000000000003ff000051ffff000014300000000000000007ff000000fffe00000c70000000000000000fff000000fffc00000ce80000000000000007ffe00000fff800000668180000000000000ffffc00007ff00000020c1e00000000000007fffe00003ff0000001c00e00000000000007fffc00003ff0000000080080000000000003fff800003ff8000000006400000000000003fff800007ff980000003e600000000000000fff800007ff300000007f600000000000000fff000003fc30000000fff00000000000000fff000003fe30000003fff80000000000000ff8000003fc20000003fffc0000000000000ff8000001fc00000003fffc0000000000000ff0000001f800000001fffc0000000000000ff0000000f000000001e3f80000000000000f80000000000000000101f80000000000001fc0000000000000000000700200000000001f00000000000000000000000200000000001e00000000000000000000100400000000001c00000000000000000000001800000000001c00000000000000000000000000000000003800000000000000000000000000000000001800000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&quot;,NR=57,NC=144,S=2.5,D=Math.PI/180;
+const c=document.getElementById(&#x27;c&#x27;),x=c.getContext(&#x27;2d&#x27;),W=c.width=900,H=c.height=900,R=360,CX=450,CY=450;
+const B=[];for(const h of L){const v=parseInt(h,16);for(let k=3;k&gt;=0;k--)B.push(v&gt;&gt;k&amp;1)}
+function u(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+const P=[];for(let i=0;i&lt;NR;i++)for(let j=0;j&lt;NC;j++)if(B[i*NC+j])P.push(u(80-S*i,-180+S*j));
+const G=[];for(let la=-60;la&lt;=60;la+=30)for(let lo=-180;lo&lt;180;lo+=4)G.push(u(la,lo));for(let lo=-180;lo&lt;180;lo+=30)for(let la=-80;la&lt;=80;la+=4)G.push(u(la,lo));
+const C={sp:[-23.55,-46.63,&#x27;SÃO PAULO&#x27;],li:[38.72,-9.14,&#x27;LISBOA&#x27;],md:[40.42,-3.7],pa:[48.86,2.35],lo:[51.51,-0.13,&#x27;LONDRES&#x27;],mi:[25.76,-80.19,&#x27;MIAMI&#x27;],ny:[40.71,-74],to:[43.65,-79.38,&#x27;TORONTO&#x27;]};
+const A=[&#x27;li&#x27;,&#x27;md&#x27;,&#x27;pa&#x27;,&#x27;lo&#x27;,&#x27;mi&#x27;,&#x27;ny&#x27;,&#x27;to&#x27;].map((k,i)=&gt;({a:u(C.sp[0],C.sp[1]),b:u(C[k][0],C[k][1]),hot:[&#x27;li&#x27;,&#x27;mi&#x27;,&#x27;to&#x27;].includes(k),i}));
+let rot=0,tl=0;
+function pj(p){const cr=Math.cos(rot),sr=Math.sin(rot);let X=p[0]*cr-p[2]*sr,Z=p[0]*sr+p[2]*cr;const ct=Math.cos(tl),st=Math.sin(tl);const Y=p[1]*ct-Z*st;Z=p[1]*st+Z*ct;return[CX+X*R,CY-Y*R,Z]}
+function sl(a,b,t){const d=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(d),k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s,h=1+0.28*Math.sin(Math.PI*t)*d/Math.PI;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h]}
+const t0=performance.now()-(parent.location.search.includes(&#x27;print&#x27;)?30000:0);
+function f(){const t=(performance.now()-t0)/1000;rot=(-22+16*Math.sin(t*0.12))*D;tl=14*D;x.clearRect(0,0,W,H);
+let g=x.createRadialGradient(CX-80,CY-90,40,CX,CY,R*1.25);g.addColorStop(0,&#x27;rgba(60,110,190,0.35)&#x27;);g.addColorStop(0.75,&#x27;rgba(13,27,46,0.15)&#x27;);g.addColorStop(1,&#x27;rgba(13,27,46,0)&#x27;);x.fillStyle=g;x.beginPath();x.arc(CX,CY,R*1.25,0,7);x.fill();
+x.strokeStyle=&#x27;rgba(95,212,255,0.35)&#x27;;x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,R,0,7);x.stroke();
+x.fillStyle=&quot;rgba(95,212,255,0.08)&quot;;for(const p of G){const q=pj(p);if(q[2]&gt;0){x.fillRect(q[0]-1,q[1]-1,2,2)}}
+for(const p of P){const q=pj(p);if(q[2]&gt;0.02){const a=0.25+0.7*q[2];x.fillStyle=&#x27;rgba(150,190,255,&#x27;+a.toFixed(2)+&#x27;)&#x27;;const r=1.2+1.6*q[2];x.beginPath();x.arc(q[0],q[1],r,0,7);x.fill()}}
+for(const A1 of A){const pr=Math.min(1,Math.max(0,(t-0.4-A1.i*0.15)/1.6));if(pr&lt;=0)continue;const n=60,m=Math.floor(n*pr);x.lineWidth=A1.hot?3:1.8;x.strokeStyle=A1.hot?&#x27;rgba(212,178,90,0.95)&#x27;:&#x27;rgba(212,178,90,0.55)&#x27;;x.beginPath();let on=false;for(let s=0;s&lt;=m;s++){const q=pj(sl(A1.a,A1.b,s/n));if(q[2]&gt;-0.15){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true}else on=false}x.stroke();
+if(pr&gt;=1){const ph=(t*0.35+A1.i*0.11)%1,q=pj(sl(A1.a,A1.b,ph));if(q[2]&gt;-0.15){const gg=x.createRadialGradient(q[0],q[1],0,q[0],q[1],14);gg.addColorStop(0,&#x27;rgba(255,236,180,1)&#x27;);gg.addColorStop(1,&#x27;rgba(212,178,90,0)&#x27;);x.fillStyle=gg;x.beginPath();x.arc(q[0],q[1],14,0,7);x.fill()}}}
+x.font=&#x27;600 24px Arial&#x27;;for(const k in C){const q=pj(u(C[k][0],C[k][1]));if(q[2]&lt;=0)continue;const pu=5+2.5*Math.sin(t*3+q[0]);x.fillStyle=&#x27;rgba(212,178,90,0.25)&#x27;;x.beginPath();x.arc(q[0],q[1],pu+7,0,7);x.fill();x.fillStyle=&#x27;#f2d98c&#x27;;x.beginPath();x.arc(q[0],q[1],4.5,0,7);x.fill();if(C[k][2]){x.fillStyle=&#x27;#f2ead8&#x27;;const w=x.measureText(C[k][2]).width;const lx=k==&#x27;sp&#x27;?q[0]+16:q[0]-w-16;x.fillText(C[k][2],lx,q[1]+8)}}
+requestAnimationFrame(f)}
+f();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<div class="col" style="gap:20px;position:relative">
+  <p class="eyebrow rise">Proposta exclusiva · AJA Educação</p>
+</div>
+<div class="col" style="gap:34px;position:relative">
+  <h1 class="rise" style="--i:1">O próximo nível da AJA é <em>internacional.</em></h1>
+  <p class="lead rise" style="--i:2;max-width:860px">Inteligência artificial que atende, vende e ensina 24 horas por dia. E o caminho para levar a AJA à Europa, aos Estados Unidos e ao Canadá.</p>
+</div>
+<p class="mono rise" style="--i:3;font-size:22px;color:var(--mute);position:relative">ALVES LIMITED GROUP · PLASENCIA · SÃO PAULO · NOVEMBRO 2026</p>
+</section>
+
+<!-- 2 · O QUE VIMOS -->
+<section id="vimos">
+<div class="grid"></div>
+<p class="eyebrow rise">O que vimos na AJA</p>
+<h2 class="rise" style="--i:1;max-width:1300px">Uma marca que já acelera <em>milhares de clínicas.</em></h2>
+<div class="row" style="margin-top:12px">
+  <div class="card stat rise" style="--i:2"><p class="num">+5 mil</p><p class="txt">clínicas e profissionais acelerados, segundo a própria AJA</p></div>
+  <div class="card stat rise" style="--i:3"><p class="num">11,4 mil</p><p class="txt">seguidores no Instagram e 349 publicações</p></div>
+  <div class="card stat rise" style="--i:4"><p class="num">4</p><p class="txt">programas: GLE, Maison, First Class e Full Face</p></div>
+  <div class="card stat rise" style="--i:5"><p class="num">5–6 dez</p><p class="txt">First Class Experience no Transamerica Expo, São Paulo</p></div>
+</div>
+<div class="card hot glow rise" style="--i:6;margin-top:8px;flex-direction:row;gap:56px;align-items:center;padding:34px 40px">
+  <div style="min-width:330px"><p class="tag g">O PONTO CEGO</p><h3 style="font-family:'Cormorant Garamond',serif;font-size:46px;margin-top:8px">A máquina ainda não está à altura da marca.</h3></div>
+  <ul class="blind col" style="gap:14px">
+    <li><b>01</b>Quem digita ajaeducacao.com.br hoje não encontra a AJA: o endereço não abre.</li>
+    <li><b>02</b>A demanda depende do Instagram e de um link na bio. Fora do horário, ninguém responde na hora.</li>
+    <li><b>03</b>Não existe porta de entrada em inglês ou espanhol para quem está fora do Brasil.</li>
+  </ul>
+</div>
+<div class="footer"><span>FONTES: INSTAGRAM @AJAEDUCACAO · AGENDA TRANSAMERICA EXPO · VERIFICADO EM 17/11/2026</span><span>02</span></div>
+</section>
+
+<!-- 3 · QUEM SOMOS -->
+<section id="quem">
+<div class="grid"></div>
+<p class="eyebrow rise">Quem somos</p>
+<h2 class="rise" style="--i:1">Alves Limited Group. <em>A ponte entre o Brasil e o mundo.</em></h2>
+<p class="lead rise" style="--i:2;max-width:1500px;font-size:29px">Brasileiros que viveram a imigração, o estudo e o esporte no exterior. Bases em Plasencia (Espanha) e São Paulo. Inteligência artificial em cada contato.</p>
+<div class="row rise" style="--i:3;gap:0;margin-top:6px">
+  <div style="flex:1"><p class="num" style="font-size:80px">4</p><p class="txt">marcas ativas</p></div>
+  <div style="flex:1"><p class="num" style="font-size:80px">10+</p><p class="txt">países atendidos</p></div>
+  <div style="flex:1"><p class="num" style="font-size:80px">200+</p><p class="txt">pessoas atendidas</p></div>
+  <div style="flex:1"><p class="num" style="font-size:80px">8 anos</p><p class="txt">de experiência somada</p></div>
+</div>
+<div class="row" style="margin-top:4px">
+  <div class="brand rise" style="--i:4;--c:#c9a84c"><h3>A·Connect</h3><p class="txt" style="font-size:20px">Negócios internacionais, sites e automação com IA</p></div>
+  <div class="brand rise" style="--i:5;--c:#3db87a"><h3>Vivir Sin Fronteras</h3><p class="txt" style="font-size:20px">Vistos, residência e cidadania na Espanha</p></div>
+  <div class="brand rise" style="--i:6;--c:#4a7fc9"><h3>Study Abroad</h3><p class="txt" style="font-size:20px">Universidades em 8 países, da Europa à América do Norte</p></div>
+  <div class="brand rise" style="--i:7;--c:#f56f00"><h3>ProPath</h3><p class="txt" style="font-size:20px">Atletas e camps do Chelsea FC e do Liverpool FC</p></div>
+</div>
+<div class="row rise" style="--i:8;gap:64px;margin-top:44px">
+  <div class="person"><img src="../../apresentacao/img/thais.jpg" alt=""><p><strong>Thaís Alves</strong>Operações · imigração</p></div>
+  <div class="person"><img src="../../apresentacao/img/joyce.jpg" alt=""><p><strong>Joyce Alves</strong>Jurídico · advogada internacional</p></div>
+  <div class="person"><img src="../../apresentacao/img/lucas.jpg" alt=""><p><strong>Lucas Alves</strong>Educação · esporte · cofundador</p></div>
+</div>
+<div class="footer"><span>AJA EDUCAÇÃO × ALVES LIMITED GROUP</span><span>03</span></div>
+</section>
+
+<!-- 4 · MOTOR DE IA -->
+<section id="motor">
+<div class="grid"></div>
+<p class="eyebrow cy rise">Parte 1 · Inteligência artificial e automação</p>
+<h2 class="rise" style="--i:1">A AJA funcionando <em>24 horas por dia.</em></h2>
+<div class="engine fadein" style="--i:2">
+  <svg viewBox="0 0 1664 560" width="1664" height="560">
+    <defs><linearGradient id="gi" x1="0" x2="1"><stop offset="0" stop-color="#5fd4ff" stop-opacity=".15"/><stop offset="1" stop-color="#5fd4ff" stop-opacity=".7"/></linearGradient>
+    <linearGradient id="go" x1="0" x2="1"><stop offset="0" stop-color="#d4b25a" stop-opacity=".7"/><stop offset="1" stop-color="#d4b25a" stop-opacity=".2"/></linearGradient></defs>
+    <g fill="none" stroke-width="2">
+      <path id="i1" d="M400 42 C520 42,520 280,632 280" stroke="url(#gi)"/>
+      <path id="i2" d="M400 161 C520 161,520 280,632 280" stroke="url(#gi)"/>
+      <path id="i3" d="M400 280 C520 280,520 280,632 280" stroke="url(#gi)"/>
+      <path id="i4" d="M400 399 C520 399,520 280,632 280" stroke="url(#gi)"/>
+      <path id="i5" d="M400 518 C520 518,520 280,632 280" stroke="url(#gi)"/>
+      <path id="o1" d="M1032 280 C1144 280,1144 42,1264 42" stroke="url(#go)"/>
+      <path id="o2" d="M1032 280 C1144 280,1144 161,1264 161" stroke="url(#go)"/>
+      <path id="o3" d="M1032 280 C1144 280,1144 280,1264 280" stroke="url(#go)"/>
+      <path id="o4" d="M1032 280 C1144 280,1144 399,1264 399" stroke="url(#go)"/>
+      <path id="o5" d="M1032 280 C1144 280,1144 518,1264 518" stroke="url(#go)"/>
+    </g>
+    <g fill="#5fd4ff">
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-0s"><mpath href="#i1"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-.5s"><mpath href="#i2"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-1.1s"><mpath href="#i3"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-.3s"><mpath href="#i4"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-.8s"><mpath href="#i5"/></animateMotion></circle>
+    </g>
+    <g fill="#f2d98c">
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-.2s"><mpath href="#o1"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-.9s"><mpath href="#o2"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-.4s"><mpath href="#o3"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-1.3s"><mpath href="#o4"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-.7s"><mpath href="#o5"/></animateMotion></circle>
+    </g>
+  </svg>
+  <div class="node rise" style="--i:3;left:0;top:0"><i>IG</i>Instagram: Direct e comentários</div>
+  <div class="node rise" style="--i:4;left:0;top:119px"><i>WA</i>WhatsApp, a qualquer hora</div>
+  <div class="node rise" style="--i:5;left:0;top:238px"><i>WEB</i>Site em português, inglês e espanhol</div>
+  <div class="node rise" style="--i:6;left:0;top:357px"><i>ADS</i>Anúncios no Google e na Meta</div>
+  <div class="node rise" style="--i:7;left:0;top:476px"><i>EVT</i>Eventos e imersões First Class</div>
+  <div class="core rise" style="--i:8"><div class="ring"><span></span></div><h3>Cérebro AJA</h3><p>IA treinada nos programas, no método e no tom de voz da AJA</p></div>
+  <div class="node out rise" style="--i:9;left:1264px;top:0"><i>01</i>Lead qualificado no CRM, com o porquê</div>
+  <div class="node out rise" style="--i:10;left:1264px;top:119px"><i>02</i>Reunião marcada com o consultor certo</div>
+  <div class="node out rise" style="--i:11;left:1264px;top:238px"><i>03</i>Aluno respondido em segundos</div>
+  <div class="node out rise" style="--i:12;left:1264px;top:357px"><i>04</i>Conteúdo multiplicado em 3 idiomas</div>
+  <div class="node out rise" style="--i:13;left:1264px;top:476px"><i>05</i>Faturamento e funil em tempo real</div>
+</div>
+<div class="footer"><span>A IA CUIDA DA VELOCIDADE · A SUA EQUIPE CUIDA DO FECHAMENTO</span><span>04</span></div>
+</section>
+
+<!-- 5 · DEMO -->
+<section id="demo" style="flex-direction:row;gap:80px;align-items:flex-start">
+<div class="grid"></div>
+<div class="phone rise" style="position:relative">
+  <div class="top"><div class="av">A</div><div><b>ajaeducacao</b><small>● IA ativa · 02:14</small></div></div>
+  <div class="msg u rise" style="animation-delay:.6s">Oi! Sou dentista e tenho clínica de harmonização em Lisboa. A mentoria de vocês serve pra quem está em Portugal?</div>
+  <div class="msg a rise" style="animation-delay:1.8s">Oi, doutora! Serve sim: gestão, vendas e liderança funcionam em qualquer país. Pra indicar o programa certo: a clínica tem equipe ou você atende sozinha?</div>
+  <div class="msg u rise" style="animation-delay:3.2s">Tenho 3 pessoas na equipe e quero dobrar o faturamento em 2027.</div>
+  <div class="msg a rise" style="animation-delay:4.5s">Pelo seu momento, o caminho é o GLE: Gestão, Liderança &amp; Estratégia. Tenho horário com a nossa consultora amanhã às 10h de Lisboa (7h em Brasília). Posso reservar?</div>
+  <div class="msg u rise" style="animation-delay:5.8s">Pode!</div>
+  <div class="done rise" style="animation-delay:6.6s">✓ Reunião marcada · ✓ Lead no CRM</div>
+</div>
+<div class="col" style="flex:1;gap:26px;position:relative">
+  <p class="eyebrow cy rise">Demonstração · Instagram Direct</p>
+  <h2 class="rise" style="--i:1">02h14 da manhã. <em>A equipe dormindo. A AJA vendendo.</em></h2>
+  <ul class="chk col rise" style="--i:2;gap:12px;margin-top:6px">
+    <li>Respondeu na hora, no tom da AJA</li>
+    <li>Qualificou: país, equipe e meta</li>
+    <li>Indicou o programa certo</li>
+    <li>Converteu o fuso e marcou a reunião</li>
+    <li>Registrou tudo no CRM e avisou a consultora</li>
+  </ul>
+  <div class="card ai leadcard rise" style="animation-delay:7s;gap:2px;max-width:820px">
+    <p class="tag" style="margin-bottom:8px">LEAD QUALIFICADO · PRIORIDADE ALTA</p>
+    <div class="k"><span>País</span><span>Portugal</span></div>
+    <div class="k"><span>Perfil</span><span>Dentista · clínica própria · 3 pessoas</span></div>
+    <div class="k"><span>Meta</span><span>Dobrar o faturamento em 2027</span></div>
+    <div class="k" style="border:0"><span>Programa indicado</span><span>GLE</span></div>
+  </div>
+</div>
+<div class="footer"><span>CONVERSA ILUSTRATIVA</span><span>05</span></div>
+</section>
+
+<!-- 6 · AGENTES -->
+<section id="agentes">
+<div class="grid"></div>
+<p class="eyebrow cy rise">O que construímos para a AJA</p>
+<h2 class="rise" style="--i:1">Seis agentes de IA. <em>Uma operação inteira.</em></h2>
+<div class="agents" style="margin-top:30px">
+  <div class="card ai rise" style="--i:2"><p class="n">01</p><h3>Closer IA</h3><p>Responde Direct, comentários e WhatsApp em segundos, qualifica e agenda com o consultor certo.</p></div>
+  <div class="card ai rise" style="--i:3"><p class="n">02</p><h3>Agente de eventos</h3><p>First Class do início ao fim: inscrição, lembretes, check-in, pós-evento e a oferta do próximo programa.</p></div>
+  <div class="card ai rise" style="--i:4"><p class="n">03</p><h3>Copiloto do aluno</h3><p>Um tutor treinado no método AJA que responde os alunos 24 horas por dia, entre um encontro e outro.</p></div>
+  <div class="card ai rise" style="--i:5"><p class="n">04</p><h3>Fábrica de conteúdo</h3><p>Cada aula e cada live viram reels, carrosséis e e-mails, em português, inglês e espanhol.</p></div>
+  <div class="card hot rise" style="--i:6"><p class="n" style="color:var(--gold)">05</p><h3>Site que a IA recomenda</h3><p>ajaeducacao.com.br no ar, em 3 idiomas, pronto para o Google e para o ChatGPT, o Gemini e o Perplexity.</p></div>
+  <div class="card ai rise" style="--i:7"><p class="n">06</p><h3>Painel do CEO</h3><p>Funil, custo por lead, conversão por consultor e faturamento por programa, numa tela só.</p></div>
+</div>
+<div class="footer"><span>INTEGRADO AO CRM E ÀS FERRAMENTAS QUE A AJA JÁ USA</span><span>06</span></div>
+</section>
+
+<!-- 7 · MERCADO -->
+<section id="mercado">
+<div class="grid"></div>
+<p class="eyebrow rise">Parte 2 · Expansão internacional</p>
+<h2 class="rise" style="--i:1;max-width:1500px"><em>5,3 milhões</em> de brasileiros já vivem lá fora.</h2>
+<div class="row" style="gap:80px;margin-top:56px;align-items:stretch;height:500px">
+  <div class="bars" style="flex:1.25">
+    <div class="bar na rise" style="--i:2"><span>Estados Unidos</span><div class="tr"><span style="--w:100%;--i:0"></span></div><b>2,07 mi</b></div>
+    <div class="bar rise" style="--i:3"><span>Portugal</span><div class="tr"><span style="--w:30.4%;--i:1"></span></div><b>628 mil</b></div>
+    <div class="bar rise" style="--i:4"><span>Espanha</span><div class="tr"><span style="--w:9.5%;--i:2"></span></div><b>197 mil</b></div>
+    <div class="bar rise" style="--i:5"><span>Reino Unido</span><div class="tr"><span style="--w:9.2%;--i:3"></span></div><b>190 mil</b></div>
+    <div class="bar na rise" style="--i:6"><span>Canadá</span><div class="tr"><span style="--w:7.3%;--i:4"></span></div><b>151 mil</b></div>
+  </div>
+  <div class="card hot rise" style="--i:7;flex:1;justify-content:center;gap:20px;padding:44px">
+    <p class="tag g">A VANTAGEM DA AJA</p>
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:50px;line-height:1.08">A técnica clínica depende de licença local. <em style="color:var(--gold)">Gestão, vendas e liderança, não.</em></h3>
+    <p class="txt">O método AJA viaja sem barreira: para os profissionais brasileiros que já estão lá fora e para as clínicas locais, em inglês e espanhol.</p>
+  </div>
+</div>
+<div class="footer"><span>FONTE: ITAMARATY, RELATÓRIO CONSULAR · ANO-BASE 2025 (ESTIMATIVAS)</span><span>07</span></div>
+</section>
+
+<!-- 8 · TRÊS PORTAS -->
+<section id="portas">
+<div class="grid"></div>
+<p class="eyebrow rise">Como levamos a AJA</p>
+<h2 class="rise" style="--i:1">Três portas para a Europa, <em>os Estados Unidos e o Canadá.</em></h2>
+<div class="row" style="margin-top:36px;align-items:stretch">
+  <div class="card door rise" style="--i:2"><p class="n">01</p><h3>Imersões fora do Brasil</h3><p>Uma edição First Class ou Maison em Lisboa, Madri, Miami ou Toronto. Escolha do destino, parceiros locais e logística do grupo.</p><p class="where">LISBOA · MADRI · MIAMI · TORONTO</p></div>
+  <div class="card door rise" style="--i:3"><p class="n">02</p><h3>Turmas internacionais</h3><p>Os programas vendidos para brasileiros no exterior e versões em inglês e espanhol, com site, anúncios e IA atendendo em cada fuso.</p><p class="where">EUROPA · EUA · CANADÁ</p></div>
+  <div class="card door hot rise" style="--i:4"><p class="n">03</p><h3>Base própria</h3><p>Empresa constituída através de parceiros, conta bancária, contabilidade e vistos para a equipe e as famílias, com revisão jurídica.</p><p class="where" style="color:var(--gold)">QUANDO A OPERAÇÃO PEDIR</p></div>
+</div>
+<div class="footer"><span>UM SÓ PARCEIRO DO PRIMEIRO ANÚNCIO À PRIMEIRA TURMA LÁ FORA</span><span>08</span></div>
+</section>
+
+<!-- 9 · ROTEIRO -->
+<section id="roteiro">
+<div class="grid"></div>
+<p class="eyebrow rise">Roteiro sugerido</p>
+<h2 class="rise" style="--i:1;max-width:1500px">Da primeira conversa ao <em>primeiro piloto internacional.</em></h2>
+<div class="road" style="margin-top:110px">
+  <div class="step rise" style="--i:2"><div class="dot"></div><p class="w">SEMANAS 1–2</p><h3>Diagnóstico</h3><p>Funil, canais, programas e mercados-alvo. A IA aprende o conteúdo e o tom da AJA.</p></div>
+  <div class="step rise" style="--i:3"><div class="dot"></div><p class="w">SEMANAS 3–6</p><h3>Máquina no ar</h3><p>Closer IA no Instagram e no WhatsApp, site em 3 idiomas e painel do CEO.</p></div>
+  <div class="step rise" style="--i:4"><div class="dot"></div><p class="w">SEMANAS 7–12</p><h3>Piloto lá fora</h3><p>Campanha para brasileiros em Portugal, Espanha, EUA e Canadá. Escolha do destino da primeira imersão.</p></div>
+  <div class="step rise" style="--i:5"><div class="dot"></div><p class="w" style="color:var(--gold)">DEPOIS</p><h3>Escala</h3><p>Novos agentes, mentoria mensal e a base própria no exterior quando fizer sentido.</p></div>
+</div>
+<div class="footer"><span>PRAZOS E INVESTIMENTO DEFINIDOS APÓS O DIAGNÓSTICO</span><span>09</span></div>
+</section>
+
+<!-- 10 · POR QUE NÓS -->
+<section id="porque">
+<div class="grid"></div>
+<p class="eyebrow rise">Por que a Alves</p>
+<h2 class="rise" style="--i:1">Não vendemos o que <em>nunca usamos.</em></h2>
+<div class="why" style="margin-top:44px">
+  <div class="card ai rise" style="--i:2"><p class="ic">⚡</p><h3>IA em produção</h3><p>O primeiro atendimento das nossas marcas já é feito por IA no WhatsApp, 24 horas por dia. Mostramos funcionando.</p></div>
+  <div class="card rise" style="--i:3"><p class="ic">🌍</p><h3>Vivemos lá fora</h3><p>Base em Plasencia, na Espanha, e em São Paulo. Conhecemos os dois lados do oceano porque fizemos a travessia.</p></div>
+  <div class="card rise" style="--i:4"><p class="ic">⚖️</p><h3>Segurança jurídica</h3><p>Contratos e estruturas revisados pela nossa advogada internacional antes de qualquer passo.</p></div>
+  <div class="card rise" style="--i:5"><p class="ic">✈️</p><h3>Programas no exterior</h3><p>Camps do Chelsea FC e do Liverpool FC na Inglaterra e universidades em 8 países, da Europa à América do Norte.</p></div>
+</div>
+<div class="footer"><span>A IA CUIDA DA VELOCIDADE · AS PESSOAS CUIDAM DO JULGAMENTO</span><span>10</span></div>
+</section>
+
+<!-- 11 · PRÓXIMO PASSO -->
+<section id="contato" style="justify-content:space-between;padding:128px">
+<div class="grid"></div>
+<p class="eyebrow rise" style="position:relative">Próximo passo</p>
+<div class="col" style="gap:30px;position:relative">
+  <h2 class="rise" style="--i:1;font-size:96px;max-width:1500px">30 minutos. <em>A AJA rodando com IA, ao vivo.</em></h2>
+  <p class="lead rise" style="--i:2;max-width:1300px">Na chamada, mostramos o Closer IA respondendo com os programas da AJA e o mapa da expansão para a Europa, os Estados Unidos e o Canadá.</p>
+  <a class="wa rise" style="--i:3" href="https://wa.me/351930637401?text=Ol%C3%A1%20Lucas%2C%20vi%20a%20proposta%20para%20a%20AJA%20Educa%C3%A7%C3%A3o%20e%20quero%20conversar." target="_blank" rel="noopener">Falar no WhatsApp →</a>
+</div>
+<div class="row rise" style="--i:4;gap:120px;position:relative">
+  <div class="col" style="gap:6px"><p class="tag g">CONTATO DIRETO</p><p style="font-size:30px;font-weight:600">Lucas Alves</p><p class="txt">Cofundador · lucas@alveslimitedgroup.com</p><p class="txt">+351 930 637 401</p></div>
+  <div class="col" style="gap:6px"><p class="tag g">O GRUPO</p><p style="font-size:30px;font-weight:600">alveslimitedgroup.com</p><p class="txt">contact@alveslimitedgroup.com</p><p class="txt">Plasencia · São Paulo</p></div>
+</div>
+<div class="footer" style="bottom:56px"><span>PREPARADO EXCLUSIVAMENTE PARA A AJA EDUCAÇÃO</span><span>11</span></div>
+</section>
+
+</div>
+<div id="bar"></div><div id="nav"><button id="prev" aria-label="Anterior">‹</button><span id="count"></span><button id="next" aria-label="Seguinte">›</button><button id="fs" aria-label="Tela cheia">⛶</button></div>
+<script>
+const P=location.search.includes('print');if(P)document.body.classList.add('print');
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+function fit(){if(P)return;const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('count').textContent=(i+1)+' / '+S.length;document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')document.getElementById('fs').click()});
+document.getElementById('next').onclick=()=>go(i+1);document.getElementById('prev').onclick=()=>go(i-1);
+document.getElementById('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(i+(d<0?1:-1));x0=null});
+fit();if(!P)go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

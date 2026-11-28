@@ -1,0 +1,350 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Alves Limited Group · Apresentação Institucional</title>
+<link rel="icon" href="/favicon-32x32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>:root {
+  --bg: #0b1626;
+  --panel: #0f2138;
+  --line: #22395c;
+  --gold: #d4b25a;
+  --cyan: #5fd4ff;
+  --cream: #f2ead8;
+  --body: #b9c3d4;
+  --mute: #8592a8;
+}
+section {
+  counter-increment: page;
+  box-sizing: border-box;
+  padding: 128px 128px 160px;
+  background: linear-gradient(160deg, #071221 0%, #0d1b2e 62%, #11243d 100%);
+  color: var(--cream);
+  font-family: 'Montserrat', Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.eyebrow { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); }
+.eyebrow.cy { color: var(--cyan); }
+h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 112px; line-height: 1.0; font-weight: 600; color: var(--cream); }
+h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 72px; line-height: 1.05; font-weight: 600; color: var(--cream); }
+h1 .em, h2 .em { font-style: italic; color: var(--gold); }
+h3 { font-family: 'Montserrat', Arial, sans-serif; font-size: 30px; line-height: 1.2; font-weight: 600; color: var(--cream); }
+.lead { font-size: 32px; line-height: 1.45; font-weight: 300; color: #c9d1e2; }
+.txt { font-size: 24px; line-height: 1.45; font-weight: 400; color: var(--body); }
+.mono { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; letter-spacing: 2px; }
+.card { background: #0f2138; border: 1px solid #22395c; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0px 24px 60px rgba(0,0,0,0.28); }
+.card.hot { border: 1px solid #d4b25a; box-shadow: 0px 0px 40px rgba(212,178,90,0.22); }
+.card.ai { border: 1px solid #2f6f8f; box-shadow: 0px 0px 40px rgba(95,212,255,0.14); }
+.num { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 112px; line-height: 1.0; font-weight: 600; color: var(--gold); }
+.pill { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; padding: 10px 22px; border-radius: 40px; border: 1px solid #2f6f8f; color: var(--cyan); background: #0c2236; }
+.pill.gold { border: 1px solid #8a7234; color: var(--gold); background: #1d1c18; }
+.row { display: flex; flex-direction: row; gap: 32px; }
+.col { display: flex; flex-direction: column; gap: 16px; }
+.head { display: flex; flex-direction: column; gap: 16px; }
+.footer { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; flex-direction: row; justify-content: space-between; }
+.footer p { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; letter-spacing: 2px; color: var(--mute); }
+.pg::after { content: counter(page); }
+.rise { animation: rise 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: calc(var(--i, 0) * 130ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+.fadein { animation: fadein 1200ms ease both; animation-delay: calc(var(--i, 0) * 130ms); }
+@keyframes fadein { from { opacity: 0; } }
+.glow { animation: glow 3000ms ease-in-out infinite alternate; }
+@keyframes glow { from { box-shadow: 0px 0px 20px rgba(212,178,90,0.12); } to { box-shadow: 0px 0px 56px rgba(212,178,90,0.38); } }
+
+html,body{margin:0;height:100%;background:#050c17;overflow:hidden}
+*{margin:0} ul{margin:0}
+
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;opacity:0;pointer-events:none;transition:opacity .6s ease}
+#stage>section.on{opacity:1;pointer-events:auto}
+#stage>section:not(.on) .rise,#stage>section:not(.on) .fadein{animation:none;opacity:0}
+#bar{position:fixed;left:0;bottom:0;height:3px;background:#d4b25a;transition:width .4s}
+#nav{position:fixed;right:20px;bottom:16px;display:flex;gap:10px;align-items:center;font:14px 'JetBrains Mono',monospace;color:#8592a8}
+#nav button{background:#0f2138;color:#f2ead8;border:1px solid #22395c;border-radius:20px;width:40px;height:40px;font-size:18px;cursor:pointer}
+</style></head><body>
+<div id="stage"><section id="capa" data-transition="fade" style="padding:128px;justify-content:space-between">
+<svg aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0px;top:0px;width:1920px;height:1080px"><defs><pattern id="gc" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0 H0 V80" fill="none" stroke="#5fd4ff" stroke-opacity="0.06" stroke-width="1"/></pattern></defs><rect width="1920" height="1080" fill="url(#gc)"/></svg>
+<iframe class="embed" style="position:absolute;left:940px;top:90px;width:900px;height:900px;border:0" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&#x27;utf-8&#x27;&gt;&lt;/head&gt;&lt;body&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;canvas id=&quot;c&quot;&gt;&lt;/canvas&gt;&lt;style&gt;html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%}&lt;/style&gt;&lt;script&gt;
+const L=&quot;000000003ff3ffff8000e000000300000000000000400787ffff800340000000200000000000001cbf807fff00000001801ffc00d800000003fce7401fff000000060e7ffff0e00001fe0c3f33f81ffe000078001fffffffff003ffffffffffffffffffff0500000000000005ffffffffffffffffffff28000000000000003fffffff1440e00001f7ffffffffffffffe01e8ffffe03a0000001f0ffffffffffffc6000501fffe03f0000030e7fffffffffff01c001000fffff7f800007007ffffffffffe0180000007ffff7fc00005bfffffffffffffc100000005fffffc4000007fffffffffffffc000000000fffff6200001ffffffffffffff4000000001ffffff000000fbf3e7fffffffe4000000001fffff0000007c4f073fffffff8c000000001ffffe000000780dff3ffffff708000000001ffffc0000007025ff3ffffff108000000000ffffc0000003f825ffffffff1700000000003fff00000007fc43ffffffff8000000000003ffb00000007fffff7ffffff8000000000001fc10000001ffffdf3ffffff80000000000007800000001ffffdfa1fffff00000000000003808000003ffffeff0ffffc00000000000003cc6000003ffffe7f03e3e800000000000000f80000003fffff7e03c3e0000000000000001e0000003fffffb80380f000000000000000020000003fffffc00380f020000000000000023f00001ffffff801002000000000000000007f80001ffffff000808060000000000000003ff000051ffff000014300000000000000007ff000000fffe00000c70000000000000000fff000000fffc00000ce80000000000000007ffe00000fff800000668180000000000000ffffc00007ff00000020c1e00000000000007fffe00003ff0000001c00e00000000000007fffc00003ff0000000080080000000000003fff800003ff8000000006400000000000003fff800007ff980000003e600000000000000fff800007ff300000007f600000000000000fff000003fc30000000fff00000000000000fff000003fe30000003fff80000000000000ff8000003fc20000003fffc0000000000000ff8000001fc00000003fffc0000000000000ff0000001f800000001fffc0000000000000ff0000000f000000001e3f80000000000000f80000000000000000101f80000000000001fc0000000000000000000700200000000001f00000000000000000000000200000000001e00000000000000000000100400000000001c00000000000000000000001800000000001c00000000000000000000000000000000003800000000000000000000000000000000001800000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&quot;,NR=57,NC=144,S=2.5,D=Math.PI/180;
+const c=document.getElementById(&#x27;c&#x27;),x=c.getContext(&#x27;2d&#x27;),W=c.width=900,H=c.height=900,R=360,CX=450,CY=450;
+const B=[];for(const h of L){const v=parseInt(h,16);for(let k=3;k&gt;=0;k--)B.push(v&gt;&gt;k&amp;1)}
+function u(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+const P=[];for(let i=0;i&lt;NR;i++)for(let j=0;j&lt;NC;j++)if(B[i*NC+j])P.push(u(80-S*i,-180+S*j));
+const G=[];for(let la=-60;la&lt;=60;la+=30)for(let lo=-180;lo&lt;180;lo+=4)G.push(u(la,lo));for(let lo=-180;lo&lt;180;lo+=30)for(let la=-80;la&lt;=80;la+=4)G.push(u(la,lo));
+const C={sp:[-23.55,-46.63,&#x27;SÃO PAULO&#x27;],pl:[40.03,-6.09,&#x27;PLASENCIA&#x27;],li:[38.72,-9.14],md:[40.42,-3.7],lo:[51.51,-0.13,&#x27;LONDRES&#x27;],am:[52.37,4.9],pa:[48.86,2.35],ro:[41.9,12.5],ny:[40.71,-74],to:[43.65,-79.38,&#x27;TORONTO&#x27;]};
+const A=[&#x27;pl&#x27;,&#x27;li&#x27;,&#x27;md&#x27;,&#x27;lo&#x27;,&#x27;am&#x27;,&#x27;pa&#x27;,&#x27;ro&#x27;,&#x27;ny&#x27;,&#x27;to&#x27;].map((k,i)=&gt;({a:u(C.sp[0],C.sp[1]),b:u(C[k][0],C[k][1]),hot:k==&#x27;pl&#x27;,i}));
+let rot=0,tl=0;
+function pj(p){const cr=Math.cos(rot),sr=Math.sin(rot);let X=p[0]*cr-p[2]*sr,Z=p[0]*sr+p[2]*cr;const ct=Math.cos(tl),st=Math.sin(tl);const Y=p[1]*ct-Z*st;Z=p[1]*st+Z*ct;return[CX+X*R,CY-Y*R,Z]}
+function sl(a,b,t){const d=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(d),k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s,h=1+0.28*Math.sin(Math.PI*t)*d/Math.PI;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h]}
+const t0=performance.now();
+function f(){const t=(performance.now()-t0)/1000;rot=(-22+16*Math.sin(t*0.12))*D;tl=14*D;x.clearRect(0,0,W,H);
+let g=x.createRadialGradient(CX-80,CY-90,40,CX,CY,R*1.25);g.addColorStop(0,&#x27;rgba(60,110,190,0.35)&#x27;);g.addColorStop(0.75,&#x27;rgba(13,27,46,0.15)&#x27;);g.addColorStop(1,&#x27;rgba(13,27,46,0)&#x27;);x.fillStyle=g;x.beginPath();x.arc(CX,CY,R*1.25,0,7);x.fill();
+x.strokeStyle=&#x27;rgba(95,212,255,0.35)&#x27;;x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,R,0,7);x.stroke();
+x.fillStyle=&quot;rgba(95,212,255,0.08)&quot;;for(const p of G){const q=pj(p);if(q[2]&gt;0){x.fillRect(q[0]-1,q[1]-1,2,2)}}
+for(const p of P){const q=pj(p);if(q[2]&gt;0.02){const a=0.25+0.7*q[2];x.fillStyle=&#x27;rgba(150,190,255,&#x27;+a.toFixed(2)+&#x27;)&#x27;;const r=1.2+1.6*q[2];x.beginPath();x.arc(q[0],q[1],r,0,7);x.fill()}}
+for(const A1 of A){const pr=Math.min(1,Math.max(0,(t-0.4-A1.i*0.15)/1.6));if(pr&lt;=0)continue;const n=60,m=Math.floor(n*pr);x.lineWidth=A1.hot?3:1.8;x.strokeStyle=A1.hot?&#x27;rgba(212,178,90,0.95)&#x27;:&#x27;rgba(212,178,90,0.55)&#x27;;x.beginPath();let on=false;for(let s=0;s&lt;=m;s++){const q=pj(sl(A1.a,A1.b,s/n));if(q[2]&gt;-0.15){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true}else on=false}x.stroke();
+if(pr&gt;=1){const ph=(t*0.35+A1.i*0.11)%1,q=pj(sl(A1.a,A1.b,ph));if(q[2]&gt;-0.15){const gg=x.createRadialGradient(q[0],q[1],0,q[0],q[1],14);gg.addColorStop(0,&#x27;rgba(255,236,180,1)&#x27;);gg.addColorStop(1,&#x27;rgba(212,178,90,0)&#x27;);x.fillStyle=gg;x.beginPath();x.arc(q[0],q[1],14,0,7);x.fill()}}}
+x.font=&#x27;600 24px Arial&#x27;;for(const k in C){const q=pj(u(C[k][0],C[k][1]));if(q[2]&lt;=0)continue;const pu=5+2.5*Math.sin(t*3+q[0]);x.fillStyle=&#x27;rgba(212,178,90,0.25)&#x27;;x.beginPath();x.arc(q[0],q[1],pu+7,0,7);x.fill();x.fillStyle=&#x27;#f2d98c&#x27;;x.beginPath();x.arc(q[0],q[1],4.5,0,7);x.fill();if(C[k][2]){x.fillStyle=&#x27;#f2ead8&#x27;;const w=x.measureText(C[k][2]).width;const lx=k==&#x27;sp&#x27;?q[0]+16:q[0]-w-16;x.fillText(C[k][2],lx,q[1]+8)}}
+requestAnimationFrame(f)}
+f();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<div class="rise" style="display:flex;flex-direction:row;align-items:center;gap:24px;--i:0">
+<svg aria-label="Alves Limited Group" width="72" height="72" viewBox="100 105 195 190"><g fill="none" stroke="#d4b25a" stroke-width="7" stroke-linecap="round"><line x1="115" y1="117" x2="285" y2="117"/><line x1="115" y1="128" x2="285" y2="128"/><line x1="127" y1="122" x2="127" y2="283"/><line x1="138" y1="122" x2="138" y2="274"/><line x1="130" y1="274" x2="175" y2="274"/><line x1="130" y1="285" x2="175" y2="285"/><line x1="200" y1="122" x2="200" y2="285"/><line x1="211" y1="122" x2="211" y2="285"/><line x1="267" y1="122" x2="267" y2="257"/><line x1="278" y1="122" x2="278" y2="257"/><path d="M267 257 Q267 285 243 285 L222 285"/><path d="M278 257 Q278 274 243 274 L222 274"/></g></svg>
+<p style="font-size:28px;letter-spacing:10px;font-weight:500;color:#f2ead8">ALVES LIMITED GROUP</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:32px;width:860px">
+<p class="eyebrow cy rise" style="--i:1">Apresentação institucional · 2026</p>
+<h1 class="rise" style="--i:2">A ponte entre o Brasil <span class="em">e a Espanha.</span></h1>
+<p class="lead rise" style="--i:3;width:780px">Imigração, educação, esporte e negócios. Especialistas que viveram cada passo, com inteligência artificial em cada contato.</p>
+</div>
+<p class="mono rise" style="--i:4;color:#8592a8;letter-spacing:4px">PLASENCIA · SÃO PAULO — BRASIL · PORTUGAL · ESPANHA</p>
+
+</section>
+
+<section id="oportunidade" data-transition="fade">
+<svg aria-label="" width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;left:0px;top:0px;width:1920px;height:1080px"><defs><pattern id="go" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0 H0 V80" fill="none" stroke="#5fd4ff" stroke-opacity="0.05" stroke-width="1"/></pattern></defs><rect width="1920" height="1080" fill="url(#go)"/><path d="M-40 900 Q 700 300 1960 380" fill="none" stroke="#d4b25a" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="8 14"/><circle cx="-40" cy="900" r="7" fill="#f2d98c"><animateMotion dur="7s" repeatCount="indefinite" path="M0 0 Q 740 -600 2000 -520"/></circle></svg>
+<div class="head">
+<p class="eyebrow rise" style="--i:0">A oportunidade</p>
+<h2 class="rise" style="--i:1;width:1500px">O Brasil investe no mundo. <span class="em">A Espanha pode receber muito mais.</span></h2>
+</div>
+<div class="row" style="gap:28px;align-items:stretch">
+<div class="card rise" style="flex:1;--i:2"><p class="num" style="font-size:88px">US$ 24,3 bi</p><p class="txt">investidos pelo Brasil no exterior em 2024, o maior volume da América Latina.</p></div>
+<div class="card rise" style="flex:1;--i:3"><p class="num" style="font-size:88px">€ 6,1 bi</p><p class="txt">de investimento brasileiro acumulado na Espanha: o 3º da América Latina.</p></div>
+<div class="card hot rise" style="flex:1;--i:4"><p class="num" style="font-size:88px">Nº 1</p><p class="txt">O Brasil foi o país com mais vistos espanhóis de nômade digital em 2024.</p></div>
+</div>
+<div class="rise" style="display:flex;flex-direction:row;align-items:center;gap:28px;padding:30px 40px;border-radius:20px;background:#0c2236;border:1px solid #2f6f8f;--i:5">
+<p class="mono" style="color:#5fd4ff;white-space:nowrap">A LEITURA</p>
+<p style="font-family:'Cormorant Garamond', Georgia, serif;font-size:44px;font-style:italic;color:#f2ead8;line-height:1.15">As pessoas já estão indo. As empresas precisam de quem as leve.</p>
+</div>
+<div class="footer"><p>FONTE: ICEX-INVEST IN SPAIN · GLOBAL LATAM 2025 (DADOS DE 2024)</p><p class="pg"></p></div>
+
+</section>
+
+<section id="ecossistema" data-transition="fade">
+<iframe class="embed" style="position:absolute;left:960px;top:200px;width:832px;height:720px;border:0" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&#x27;utf-8&#x27;&gt;&lt;/head&gt;&lt;body&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;canvas id=&quot;c&quot;&gt;&lt;/canvas&gt;&lt;style&gt;html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%}&lt;/style&gt;&lt;script&gt;
+const c=document.getElementById(&#x27;c&#x27;),x=c.getContext(&#x27;2d&#x27;),W=c.width=832,H=c.height=720,O=[416,360];
+const N=[[170,85,&#x27;#3db87a&#x27;],[662,85,&#x27;#d4b25a&#x27;],[170,635,&#x27;#4a7fc9&#x27;],[662,635,&#x27;#f56f00&#x27;]];
+const t0=performance.now();
+function q(a,b,cx,cy,t){const u=1-t;return[u*u*a[0]+2*u*t*cx+t*t*b[0],u*u*a[1]+2*u*t*cy+t*t*b[1]]}
+function f(){const t=(performance.now()-t0)/1000;x.clearRect(0,0,W,H);
+let g=x.createRadialGradient(O[0],O[1],10,O[0],O[1],330);g.addColorStop(0,&#x27;rgba(95,212,255,0.18)&#x27;);g.addColorStop(1,&#x27;rgba(95,212,255,0)&#x27;);x.fillStyle=g;x.beginPath();x.arc(O[0],O[1],330,0,7);x.fill();
+x.save();x.translate(O[0],O[1]);[[150,0.25,1],[230,0.16,-0.6],[310,0.1,0.35]].forEach(([r,a,s])=&gt;{x.rotate(t*0.12*s);x.setLineDash([4,12]);x.strokeStyle=&#x27;rgba(95,212,255,&#x27;+a+&#x27;)&#x27;;x.lineWidth=1.5;x.beginPath();x.arc(0,0,r,0,7);x.stroke();x.setLineDash([]);for(let k=0;k&lt;3;k++){const an=t*0.4*s+k*2.1;x.fillStyle=&#x27;rgba(95,212,255,0.8)&#x27;;x.beginPath();x.arc(Math.cos(an)*r,Math.sin(an)*r,3,0,7);x.fill()}});x.restore();
+N.forEach((n,i)=&gt;{const pr=Math.min(1,Math.max(0,(t-0.3-i*0.15)/1.1)),cx=(O[0]+n[0])/2+(n[1]&lt;360?-40:40),cy=(O[1]+n[1])/2;x.strokeStyle=n[2]+&#x27;aa&#x27;;x.lineWidth=2;x.beginPath();x.moveTo(O[0],O[1]);for(let s=1;s&lt;=30*pr;s++){const p=q(O,n,cx,cy,s/30);x.lineTo(p[0],p[1])}x.stroke();
+if(pr&gt;=1){for(let k=0;k&lt;2;k++){const ph=(t*0.45+i*0.2+k*0.5)%1,p=q(O,n,cx,cy,k?1-ph:ph);const gg=x.createRadialGradient(p[0],p[1],0,p[0],p[1],13);gg.addColorStop(0,&#x27;#ffffff&#x27;);gg.addColorStop(0.3,n[2]);gg.addColorStop(1,n[2]+&#x27;00&#x27;);x.fillStyle=gg;x.beginPath();x.arc(p[0],p[1],13,0,7);x.fill()}}});
+requestAnimationFrame(f)}f();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<div class="col" style="width:760px;gap:24px">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Quem somos</p>
+<h2 class="rise" style="--i:1">Um grupo, quatro marcas, <span class="em">uma só ponte.</span></h2>
+</div>
+<p class="txt rise" style="--i:2;font-size:26px">Fundado por brasileiros que viveram a imigração, o estudo e o esporte no exterior. Bases em Plasencia (Espanha) e São Paulo (Brasil).</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+<div class="card rise" style="padding:24px 28px;gap:4px;--i:3"><p class="num" style="font-size:72px">4</p><p class="txt">marcas ativas</p></div>
+<div class="card rise" style="padding:24px 28px;gap:4px;--i:4"><p class="num" style="font-size:72px">10+</p><p class="txt">países atendidos</p></div>
+<div class="card rise" style="padding:24px 28px;gap:4px;--i:5"><p class="num" style="font-size:72px">200+</p><p class="txt">pessoas atendidas</p></div>
+<div class="card rise" style="padding:24px 28px;gap:4px;--i:6"><p class="num" style="font-size:72px">8 anos</p><p class="txt">de experiência somada</p></div>
+</div>
+</div>
+<div class="glow" style="position:absolute;left:1306px;top:490px;width:140px;height:140px;border-radius:70px;background:#0b1626;border:2px solid #d4b25a;display:flex;flex-direction:column;justify-content:center;align-items:center">
+<svg aria-label="Alves Limited Group" width="70" height="70" viewBox="100 105 195 190"><g fill="none" stroke="#d4b25a" stroke-width="7" stroke-linecap="round"><line x1="115" y1="117" x2="285" y2="117"/><line x1="115" y1="128" x2="285" y2="128"/><line x1="127" y1="122" x2="127" y2="283"/><line x1="138" y1="122" x2="138" y2="274"/><line x1="130" y1="274" x2="175" y2="274"/><line x1="130" y1="285" x2="175" y2="285"/><line x1="200" y1="122" x2="200" y2="285"/><line x1="211" y1="122" x2="211" y2="285"/><line x1="267" y1="122" x2="267" y2="257"/><line x1="278" y1="122" x2="278" y2="257"/><path d="M267 257 Q267 285 243 285 L222 285"/><path d="M278 257 Q278 274 243 274 L222 274"/></g></svg>
+</div>
+<div class="card rise" style="position:absolute;left:960px;top:230px;width:380px;height:112px;box-sizing:border-box;padding:18px 24px;gap:6px;justify-content:center;border-left:4px solid #3db87a;--i:4"><div style="display:flex;flex-direction:row;align-items:center;gap:12px"><img src="img/vsf-logo.png" alt="Vivir Sin Fronteras" style="width:44px;height:31px;object-fit:contain"><h3 style="font-size:28px;white-space:nowrap">Vivir Sin Fronteras</h3></div><p class="mono" style="color:#6fd3a1">IMIGRAÇÃO</p></div>
+<div class="card rise" style="position:absolute;left:1412px;top:230px;width:380px;height:112px;box-sizing:border-box;padding:18px 24px;gap:6px;justify-content:center;border-left:4px solid #d4b25a;--i:5"><div style="display:flex;flex-direction:row;align-items:center;gap:12px"><svg aria-label="A·Connect" width="34" height="34" viewBox="0 0 40 40"><g fill="#d4b25a"><circle cx="20" cy="3" r="3.5"/><circle cx="20" cy="22" r="3"/></g><g stroke="#d4b25a" stroke-width="3.8" stroke-linecap="round"><line x1="20" y1="6" x2="4" y2="38"/><line x1="20" y1="6" x2="36" y2="38"/></g></svg><h3 style="font-size:28px;white-space:nowrap">A·Connect</h3></div><p class="mono" style="color:#d4b25a">NEGÓCIOS</p></div>
+<div class="card rise" style="position:absolute;left:960px;top:780px;width:380px;height:112px;box-sizing:border-box;padding:18px 24px;gap:6px;justify-content:center;border-left:4px solid #4a7fc9;--i:6"><div style="display:flex;flex-direction:row;align-items:center;gap:12px"><svg aria-label="Study Abroad" width="34" height="34" viewBox="0 0 40 40"><g fill="none" stroke="#8fb4ea"><circle cx="20" cy="20" r="17" stroke-width="2.4"/><path d="M20 3C27 10 27 30 20 37C13 30 13 10 20 3Z" stroke-width="2"/><line x1="3" y1="20" x2="37" y2="20" stroke-width="1.6"/></g></svg><h3 style="font-size:28px;white-space:nowrap">Study Abroad</h3></div><p class="mono" style="color:#8fb4ea">UNIVERSIDADES</p></div>
+<div class="card rise" style="position:absolute;left:1412px;top:780px;width:380px;height:112px;box-sizing:border-box;padding:18px 24px;gap:6px;justify-content:center;border-left:4px solid #f56f00;--i:7"><div style="display:flex;flex-direction:row;align-items:center;gap:12px"><svg aria-label="ProPath" width="52" height="31" viewBox="0 0 108 64"><path d="M4 6 L30 32 L4 58 L18 58 L44 32 L18 6 Z" fill="#a8521a"/><path d="M36 6 L62 32 L36 58 L50 58 L76 32 L50 6 Z" fill="#d6650c"/><path d="M68 6 L94 32 L68 58 L82 58 L108 32 L82 6 Z" fill="#f78a2e"/></svg><h3 style="font-size:28px;white-space:nowrap">ProPath</h3></div><p class="mono" style="color:#f7a25a">ATLETAS</p></div>
+<div class="footer"><p>ALVES LIMITED GROUP · ECOSSISTEMA</p><p class="pg"></p></div>
+
+</section>
+
+<section id="ia" data-transition="fade">
+<div class="head">
+<p class="eyebrow cy rise" style="--i:0">Tecnologia · Inteligência artificial</p>
+<h2 class="rise" style="--i:1;width:1600px">IA no primeiro contato. <span class="em">Especialistas em cada decisão.</span></h2>
+</div>
+<div class="row" style="gap:48px;align-items:stretch">
+<div class="card ai rise" style="width:700px;box-sizing:border-box;padding:28px;gap:16px;--i:2">
+<div style="display:flex;flex-direction:row;align-items:center;gap:14px"><div style="width:16px;height:16px;border-radius:8px;background:#3ddc84"></div><p class="mono" style="color:#5fd4ff">ASSISTENTE IA · WHATSAPP · 24/7</p></div>
+<div style="display:flex;flex-direction:row;justify-content:flex-end"><p class="rise" style="width:520px;font-size:24px;line-height:1.4;padding:16px 20px;border-radius:18px;background:#1f3a5c;color:#f2ead8;--i:3">Olá! Sou brasileira e quero me mudar para a Espanha com a minha família.</p></div>
+<p class="rise" style="width:560px;font-size:24px;line-height:1.4;padding:16px 20px;border-radius:18px;background:#0c2236;border:1px solid #2f6f8f;color:#f2ead8;--i:5">Olá! Posso ajudar agora mesmo. Para brasileiros, a cidadania espanhola exige 2 anos de residência legal. Vamos começar pelo visto certo para vocês?</p>
+<div class="rise" style="display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;--i:7"><p class="pill">Lead qualificado · família</p><p class="pill gold">Reunião marcada com a especialista</p></div>
+<p class="mono" style="color:#8592a8;font-size:24px">Conversa ilustrativa</p>
+</div>
+<div style="flex:1;position:relative;height:560px">
+<svg aria-label="" width="40" height="540" viewBox="0 0 40 540" class="fadein" style="position:absolute;left:0px;top:10px;width:40px;height:540px;--i:3"><line x1="20" y1="10" x2="20" y2="530" stroke="#5fd4ff" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/><circle cx="20" cy="10" r="8" fill="#5fd4ff"><animateMotion dur="4s" repeatCount="indefinite" path="M0 0 V520"/></circle><circle cx="20" cy="22" r="6" fill="#d4b25a"/><circle cx="20" cy="134" r="6" fill="#d4b25a"/><circle cx="20" cy="246" r="6" fill="#d4b25a"/><circle cx="20" cy="358" r="6" fill="#d4b25a"/><circle cx="20" cy="470" r="6" fill="#d4b25a"/></svg>
+<div style="position:absolute;left:64px;top:0px;width:850px;display:flex;flex-direction:column;gap:40px">
+<div class="rise" style="display:flex;flex-direction:column;gap:2px;--i:3"><h3 style="font-size:28px">Resposta imediata</h3><p class="txt">A qualquer hora, no WhatsApp, com o conhecimento da equipe.</p></div>
+<div class="rise" style="display:flex;flex-direction:column;gap:2px;--i:4"><h3 style="font-size:28px">Qualificação automática</h3><p class="txt">Cada contato chega à equipe já classificado, com o porquê.</p></div>
+<div class="rise" style="display:flex;flex-direction:column;gap:2px;--i:5"><h3 style="font-size:28px">Especialista humana</h3><p class="txt">Consultoria habilitada na Espanha para vistos e cidadania.</p></div>
+<div class="rise" style="display:flex;flex-direction:column;gap:2px;--i:6"><h3 style="font-size:28px">Revisão jurídica</h3><p class="txt">Nada sai sem a revisão da nossa advogada.</p></div>
+<div class="rise" style="display:flex;flex-direction:column;gap:2px;--i:7"><h3 style="font-size:28px">Aprovação e chegada</h3><p class="txt">Acompanhamos até a vida estar montada no destino.</p></div>
+</div>
+</div>
+</div>
+<div class="footer"><p>A IA CUIDA DA VELOCIDADE · AS PESSOAS CUIDAM DO JULGAMENTO</p><p class="pg"></p></div>
+
+</section>
+
+<section id="pessoas" data-transition="fade">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Quem está por trás</p>
+<h2 class="rise" style="--i:1">Não vendemos um serviço <span class="em">que nunca usamos.</span></h2>
+</div>
+<div class="row" style="justify-content:center;gap:84px">
+<div class="rise" style="position:relative;width:465px;height:620px;border-radius:20px;overflow:hidden;border:1px solid #22395c;--i:2">
+<img src="img/thais.jpg" alt="Thaís Alves" style="position:absolute;left:0px;top:0px;width:465px;height:620px;object-fit:cover">
+<div style="position:absolute;left:0px;top:380px;width:465px;height:240px;box-sizing:border-box;padding:28px 28px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:linear-gradient(180deg, rgba(7,18,33,0) 0%, rgba(7,18,33,0.92) 45%, rgba(7,18,33,0.98) 100%)">
+<h3>Thaís Alves</h3><p class="mono" style="color:#d4b25a">OPERAÇÕES · IMIGRAÇÃO</p><p class="txt" style="color:#d6dcea">Imigrou para a Espanha. Habilitada em vistos e cidadania.</p>
+</div></div>
+<div class="rise" style="position:relative;width:465px;height:620px;border-radius:20px;overflow:hidden;border:1px solid #22395c;--i:3">
+<img src="img/joyce.jpg" alt="Joyce Alves" style="position:absolute;left:0px;top:0px;width:465px;height:620px;object-fit:cover">
+<div style="position:absolute;left:0px;top:380px;width:465px;height:240px;box-sizing:border-box;padding:28px 28px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:linear-gradient(180deg, rgba(7,18,33,0) 0%, rgba(7,18,33,0.92) 45%, rgba(7,18,33,0.98) 100%)">
+<h3>Joyce Alves</h3><p class="mono" style="color:#d4b25a">JURÍDICO</p><p class="txt" style="color:#d6dcea">Advogada internacional. Nada sai sem a sua revisão.</p>
+</div></div>
+<div class="rise" style="position:relative;width:465px;height:620px;border-radius:20px;overflow:hidden;border:1px solid #22395c;--i:4">
+<img src="img/lucas.jpg" alt="Lucas Alves" style="position:absolute;left:0px;top:0px;width:465px;height:620px;object-fit:cover">
+<div style="position:absolute;left:0px;top:380px;width:465px;height:240px;box-sizing:border-box;padding:28px 28px 24px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:linear-gradient(180deg, rgba(7,18,33,0) 0%, rgba(7,18,33,0.92) 45%, rgba(7,18,33,0.98) 100%)">
+<h3>Lucas Alves</h3><p class="mono" style="color:#d4b25a">ATLETAS · EDUCAÇÃO</p><p class="txt" style="color:#d6dcea">Futebol profissional em 5 países. Orientador acadêmico.</p>
+</div></div>
+</div>
+
+</section>
+
+<section id="marcas" data-transition="fade">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">O que fazemos</p>
+<h2 class="rise" style="--i:1">Quatro marcas, <span class="em">um só ecossistema.</span></h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+<div class="card rise" style="padding:28px 32px;gap:12px;border-top:4px solid #3db87a;--i:2">
+<div style="display:flex;flex-direction:row;align-items:center;gap:14px"><img src="img/vsf-logo.png" alt="Vivir Sin Fronteras" style="width:48px;height:34px;object-fit:contain"><h3>Vivir Sin Fronteras</h3><p class="mono" style="color:#6fd3a1">· IMIGRAÇÃO</p></div>
+<ul class="txt" style="padding-left:28px"><li>Cidadania espanhola: 2 anos de residência para brasileiros</li><li>Vistos: estudante, não lucrativa, nômade digital</li><li>Mudança: NIE, conta, moradia e diplomas</li></ul>
+</div>
+<div class="card rise" style="padding:28px 32px;gap:12px;border-top:4px solid #d4b25a;--i:3">
+<div style="display:flex;flex-direction:row;align-items:center;gap:14px"><svg aria-label="A·Connect" width="34" height="34" viewBox="0 0 40 40"><g fill="#d4b25a"><circle cx="20" cy="3" r="3.5"/><circle cx="20" cy="22" r="3"/></g><g stroke="#d4b25a" stroke-width="3.8" stroke-linecap="round"><line x1="20" y1="6" x2="4" y2="38"/><line x1="20" y1="6" x2="36" y2="38"/></g></svg><h3>A·Connect</h3><p class="mono" style="color:#d4b25a">· NEGÓCIOS</p></div>
+<ul class="txt" style="padding-left:28px"><li>Estudo de mercado e plano de entrada</li><li>Constituição através de parceiros: empresa, NIF, conta</li><li>Parceiros, distribuidores, investidores e sites com IA</li></ul>
+</div>
+<div class="card rise" style="padding:28px 32px;gap:12px;border-top:4px solid #4a7fc9;--i:4">
+<div style="display:flex;flex-direction:row;align-items:center;gap:14px"><svg aria-label="Study Abroad" width="34" height="34" viewBox="0 0 40 40"><g fill="none" stroke="#8fb4ea"><circle cx="20" cy="20" r="17" stroke-width="2.4"/><path d="M20 3C27 10 27 30 20 37C13 30 13 10 20 3Z" stroke-width="2"/><line x1="3" y1="20" x2="37" y2="20" stroke-width="1.6"/></g></svg><h3>Study Abroad</h3><p class="mono" style="color:#8fb4ea">· EDUCAÇÃO</p></div>
+<ul class="txt" style="padding-left:28px"><li>Universidades em 8 países, da Europa à América do Norte</li><li>Candidaturas UCAS, Studielink e bolsas esportivas</li><li>Visto de estudante com a VSF</li></ul>
+</div>
+<div class="card rise" style="padding:28px 32px;gap:12px;border-top:4px solid #f56f00;--i:5">
+<div style="display:flex;flex-direction:row;align-items:center;gap:14px"><svg aria-label="ProPath" width="52" height="31" viewBox="0 0 108 64"><path d="M4 6 L30 32 L4 58 L18 58 L44 32 L18 6 Z" fill="#a8521a"/><path d="M36 6 L62 32 L36 58 L50 58 L76 32 L50 6 Z" fill="#d6650c"/><path d="M68 6 L94 32 L68 58 L82 58 L108 32 L82 6 Z" fill="#f78a2e"/></svg><h3>ProPath</h3><p class="mono" style="color:#f7a25a">· ESPORTE</p></div>
+<ul class="txt" style="padding-left:28px"><li>Camps do Chelsea FC (Nike Sports Camps) e do Liverpool FC</li><li>Transferências e contratos com revisão jurídica</li><li>Academia Rierasport e pré-temporada na Europa</li></ul>
+</div>
+</div>
+<div class="footer"><p>ALVES LIMITED GROUP · AS MARCAS</p><p class="pg"></p></div>
+
+</section>
+
+<section id="jornada" data-transition="fade">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Como funciona</p>
+<h2 class="rise" style="--i:1;width:1600px">Uma família brasileira, <span class="em">do primeiro contato à cidadania.</span></h2>
+</div>
+<svg aria-label="" width="1664" height="56" viewBox="0 0 1664 56" class="fadein" style="--i:2"><line x1="40" y1="28" x2="1624" y2="28" stroke="#d4b25a" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8 10"/><circle cx="156" cy="28" r="10" fill="#5fd4ff"/><circle cx="493" cy="28" r="10" fill="#3db87a"/><circle cx="830" cy="28" r="10" fill="#3db87a"/><circle cx="1167" cy="28" r="10" fill="#4a7fc9"/><circle cx="1504" cy="28" r="10" fill="#d4b25a"/><circle cx="40" cy="28" r="7" fill="#f2d98c"><animateMotion dur="6s" repeatCount="indefinite" path="M0 0 H1584"/></circle></svg>
+<div class="row" style="gap:24px;align-items:stretch">
+<div class="card ai rise" style="flex:1;padding:26px;gap:10px;--i:3"><p class="mono" style="color:#5fd4ff">01 · IA 24/7</p><h3 style="font-size:28px">Primeiro contato</h3><p class="txt">A assistente de IA responde na hora, no WhatsApp.</p></div>
+<div class="card rise" style="flex:1;padding:26px;gap:10px;--i:4"><p class="mono" style="color:#6fd3a1">02 · VSF</p><h3 style="font-size:28px">Diagnóstico</h3><p class="txt">Uma especialista habilitada desenha a estratégia.</p></div>
+<div class="card rise" style="flex:1;padding:26px;gap:10px;--i:5"><p class="mono" style="color:#6fd3a1">03 · VSF</p><h3 style="font-size:28px">Visto e mudança</h3><p class="txt">Visto, NIE, conta bancária e moradia.</p></div>
+<div class="card rise" style="flex:1;padding:26px;gap:10px;--i:6"><p class="mono" style="color:#8fb4ea">04 · ESTUDOS</p><h3 style="font-size:28px">Os filhos</h3><p class="txt">Universidade na Espanha ou no resto da Europa.</p></div>
+<div class="card hot rise" style="flex:1;padding:26px;gap:10px;--i:7"><p class="mono" style="color:#d4b25a">05 · VSF</p><h3 style="font-size:28px">Cidadania</h3><p class="txt">Após 2 anos de residência legal, a nacionalidade espanhola.</p></div>
+</div>
+<div class="rise" style="display:flex;flex-direction:row;align-items:center;gap:28px;padding:26px 36px;border-radius:20px;background:#0f2138;border:1px solid #8a7234;--i:8">
+<p class="mono" style="color:#d4b25a;white-space:nowrap">E A EMPRESA?</p>
+<p class="txt" style="font-size:28px;color:#f2ead8">A·Connect constitui a empresa na Espanha e apresenta parceiros, distribuidores e investidores.</p>
+</div>
+<div class="footer"><p>EXEMPLO DE JORNADA · UM CLIENTE, VÁRIAS MARCAS</p><p class="pg"></p></div>
+
+</section>
+
+<section id="pouso" data-transition="fade">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Para empresas brasileiras</p>
+<h2 class="rise" style="--i:1">Pouso na Espanha, <span class="em">de ponta a ponta.</span></h2>
+</div>
+<p class="lead rise" style="--i:2;width:1500px">Um único parceiro para a empresa, os executivos e as suas famílias, do diagnóstico ao primeiro ano de operação.</p>
+<div class="row" style="gap:24px;align-items:stretch">
+<div class="card rise" style="flex:1;--i:3"><p class="num" style="font-size:72px">01</p><h3>Diagnóstico</h3><p class="txt">Mercado, custos, cidade e estrutura ideal, com análise acelerada por IA.</p></div>
+<div class="card rise" style="flex:1;--i:4"><p class="num" style="font-size:72px">02</p><h3>Empresa pronta</h3><p class="txt">Constituição através de parceiros: empresa, NIF, conta e contabilidade.</p></div>
+<div class="card rise" style="flex:1;--i:5"><p class="num" style="font-size:72px">03</p><h3>Vistos e mudança</h3><p class="txt">Visto e residência para executivos e famílias, pela VSF.</p></div>
+<div class="card hot glow rise" style="flex:1;--i:6"><p class="num" style="font-size:72px">04</p><h3>Primeiro ano</h3><p class="txt">Mentoria mensal e ferramentas de IA para operar desde o primeiro dia.</p></div>
+</div>
+<div class="footer"><p>SERVIÇO CONTRATADO PELA EMPRESA · PROPOSTA APÓS O DIAGNÓSTICO</p><p class="pg"></p></div>
+
+</section>
+
+<section id="icex" data-transition="fade">
+<div class="head">
+<p class="eyebrow rise" style="--i:0">Com o ICEX-Invest in Spain</p>
+<h2 class="rise" style="--i:1">Uma troca de oportunidades <span class="em">nos dois sentidos.</span></h2>
+</div>
+<div class="row" style="gap:32px;align-items:center">
+<div class="rise" style="width:300px;height:300px;border-radius:150px;border:2px solid #d4b25a;background:#0b1626;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;--i:2">
+<svg aria-label="Alves Limited Group" width="72" height="72" viewBox="100 105 195 190"><g fill="none" stroke="#d4b25a" stroke-width="7" stroke-linecap="round"><line x1="115" y1="117" x2="285" y2="117"/><line x1="115" y1="128" x2="285" y2="128"/><line x1="127" y1="122" x2="127" y2="283"/><line x1="138" y1="122" x2="138" y2="274"/><line x1="130" y1="274" x2="175" y2="274"/><line x1="130" y1="285" x2="175" y2="285"/><line x1="200" y1="122" x2="200" y2="285"/><line x1="211" y1="122" x2="211" y2="285"/><line x1="267" y1="122" x2="267" y2="257"/><line x1="278" y1="122" x2="278" y2="257"/><path d="M267 257 Q267 285 243 285 L222 285"/><path d="M278 257 Q278 274 243 274 L222 274"/></g></svg>
+<p class="mono" style="color:#f2ead8;text-align:center;width:240px">ALVES LIMITED GROUP</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px">
+<div class="rise" style="display:flex;flex-direction:column;gap:8px;--i:3"><p class="txt" style="color:#f2ead8"><b>Brasil → Espanha:</b> empresas que querem constituir, investir ou desenvolver projetos na Espanha.</p><svg aria-label="" width="900" height="24" viewBox="0 0 900 24"><line x1="0" y1="12" x2="880" y2="12" stroke="#d4b25a" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 8"/><path d="M872 4 L888 12 L872 20" fill="none" stroke="#d4b25a" stroke-width="2.5"/><circle cx="0" cy="12" r="7" fill="#f2d98c"><animateMotion dur="3s" repeatCount="indefinite" path="M0 0 H880"/></circle></svg></div>
+<div class="rise" style="display:flex;flex-direction:column;gap:8px;--i:4"><p class="txt" style="color:#f2ead8"><b>Espanha → Brasil:</b> empresas espanholas que querem exportar, buscar parceiros ou investir no Brasil.</p><svg aria-label="" width="900" height="24" viewBox="0 0 900 24"><line x1="0" y1="12" x2="880" y2="12" stroke="#d4b25a" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 8"/><path d="M872 4 L888 12 L872 20" fill="none" stroke="#d4b25a" stroke-width="2.5"/><circle cx="0" cy="12" r="7" fill="#f2d98c"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M0 0 H880"/></circle></svg></div>
+<div class="rise" style="display:flex;flex-direction:column;gap:8px;--i:5"><p class="txt" style="color:#f2ead8"><b>Do ICEX:</b> empresas e executivos que precisam de apoio prático para se instalar na Espanha.</p><svg aria-label="" width="900" height="24" viewBox="0 0 900 24"><line x1="20" y1="12" x2="900" y2="12" stroke="#5fd4ff" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 8"/><path d="M28 4 L12 12 L28 20" fill="none" stroke="#5fd4ff" stroke-width="2.5"/><circle cx="900" cy="12" r="7" fill="#5fd4ff"><animateMotion dur="3s" repeatCount="indefinite" path="M0 0 H-880"/></circle></svg></div>
+</div>
+<div class="rise" style="width:300px;height:300px;border-radius:150px;border:2px solid #5fd4ff;background:#0b1626;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;--i:6">
+<p style="font-family:'Cormorant Garamond', Georgia, serif;font-size:56px;font-weight:600;color:#f2ead8">ICEX</p>
+<p class="mono" style="color:#5fd4ff;text-align:center;width:240px">INVEST IN SPAIN</p>
+</div>
+</div>
+<div class="rise" style="display:flex;flex-direction:row;align-items:center;gap:28px;padding:26px 36px;border-radius:20px;background:#0f2138;border:1px solid #8a7234;--i:7">
+<p class="mono" style="color:#d4b25a;white-space:nowrap">PONTO DE CONTATO</p>
+<p class="txt" style="font-size:28px;color:#f2ead8">Lucas Alves · lucas@alveslimitedgroup.com · +34 662 000 361</p>
+</div>
+<div class="footer"><p>CONFORME A REUNIÃO DE 16 DE NOVEMBRO DE 2026</p><p class="pg"></p></div>
+
+</section>
+
+<section id="contato" data-transition="fade" style="padding:128px;justify-content:space-between">
+<iframe class="embed" style="position:absolute;left:1100px;top:20px;width:720px;height:720px;border:0" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&#x27;utf-8&#x27;&gt;&lt;/head&gt;&lt;body&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;canvas id=&quot;c&quot;&gt;&lt;/canvas&gt;&lt;style&gt;html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%}&lt;/style&gt;&lt;script&gt;
+const L=&quot;000000003ff3ffff8000e000000300000000000000400787ffff800340000000200000000000001cbf807fff00000001801ffc00d800000003fce7401fff000000060e7ffff0e00001fe0c3f33f81ffe000078001fffffffff003ffffffffffffffffffff0500000000000005ffffffffffffffffffff28000000000000003fffffff1440e00001f7ffffffffffffffe01e8ffffe03a0000001f0ffffffffffffc6000501fffe03f0000030e7fffffffffff01c001000fffff7f800007007ffffffffffe0180000007ffff7fc00005bfffffffffffffc100000005fffffc4000007fffffffffffffc000000000fffff6200001ffffffffffffff4000000001ffffff000000fbf3e7fffffffe4000000001fffff0000007c4f073fffffff8c000000001ffffe000000780dff3ffffff708000000001ffffc0000007025ff3ffffff108000000000ffffc0000003f825ffffffff1700000000003fff00000007fc43ffffffff8000000000003ffb00000007fffff7ffffff8000000000001fc10000001ffffdf3ffffff80000000000007800000001ffffdfa1fffff00000000000003808000003ffffeff0ffffc00000000000003cc6000003ffffe7f03e3e800000000000000f80000003fffff7e03c3e0000000000000001e0000003fffffb80380f000000000000000020000003fffffc00380f020000000000000023f00001ffffff801002000000000000000007f80001ffffff000808060000000000000003ff000051ffff000014300000000000000007ff000000fffe00000c70000000000000000fff000000fffc00000ce80000000000000007ffe00000fff800000668180000000000000ffffc00007ff00000020c1e00000000000007fffe00003ff0000001c00e00000000000007fffc00003ff0000000080080000000000003fff800003ff8000000006400000000000003fff800007ff980000003e600000000000000fff800007ff300000007f600000000000000fff000003fc30000000fff00000000000000fff000003fe30000003fff80000000000000ff8000003fc20000003fffc0000000000000ff8000001fc00000003fffc0000000000000ff0000001f800000001fffc0000000000000ff0000000f000000001e3f80000000000000f80000000000000000101f80000000000001fc0000000000000000000700200000000001f00000000000000000000000200000000001e00000000000000000000100400000000001c00000000000000000000001800000000001c00000000000000000000000000000000003800000000000000000000000000000000001800000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&quot;,NR=57,NC=144,S=2.5,D=Math.PI/180;
+const c=document.getElementById(&#x27;c&#x27;),x=c.getContext(&#x27;2d&#x27;),W=c.width=900,H=c.height=900,R=360,CX=450,CY=450;
+const B=[];for(const h of L){const v=parseInt(h,16);for(let k=3;k&gt;=0;k--)B.push(v&gt;&gt;k&amp;1)}
+function u(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+const P=[];for(let i=0;i&lt;NR;i++)for(let j=0;j&lt;NC;j++)if(B[i*NC+j])P.push(u(80-S*i,-180+S*j));
+const G=[];for(let la=-60;la&lt;=60;la+=30)for(let lo=-180;lo&lt;180;lo+=4)G.push(u(la,lo));for(let lo=-180;lo&lt;180;lo+=30)for(let la=-80;la&lt;=80;la+=4)G.push(u(la,lo));
+const C={sp:[-23.55,-46.63,&#x27;SÃO PAULO&#x27;],pl:[40.03,-6.09,&#x27;PLASENCIA&#x27;],li:[38.72,-9.14],md:[40.42,-3.7],lo:[51.51,-0.13,&#x27;LONDRES&#x27;],am:[52.37,4.9],pa:[48.86,2.35],ro:[41.9,12.5],ny:[40.71,-74],to:[43.65,-79.38,&#x27;TORONTO&#x27;]};
+const A=[&#x27;pl&#x27;,&#x27;li&#x27;,&#x27;md&#x27;,&#x27;lo&#x27;,&#x27;am&#x27;,&#x27;pa&#x27;,&#x27;ro&#x27;,&#x27;ny&#x27;,&#x27;to&#x27;].map((k,i)=&gt;({a:u(C.sp[0],C.sp[1]),b:u(C[k][0],C[k][1]),hot:k==&#x27;pl&#x27;,i}));
+let rot=0,tl=0;
+function pj(p){const cr=Math.cos(rot),sr=Math.sin(rot);let X=p[0]*cr-p[2]*sr,Z=p[0]*sr+p[2]*cr;const ct=Math.cos(tl),st=Math.sin(tl);const Y=p[1]*ct-Z*st;Z=p[1]*st+Z*ct;return[CX+X*R,CY-Y*R,Z]}
+function sl(a,b,t){const d=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(d),k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s,h=1+0.28*Math.sin(Math.PI*t)*d/Math.PI;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h]}
+const t0=performance.now();
+function f(){const t=(performance.now()-t0)/1000;rot=(-22+16*Math.sin(t*0.12))*D;tl=14*D;x.clearRect(0,0,W,H);
+let g=x.createRadialGradient(CX-80,CY-90,40,CX,CY,R*1.25);g.addColorStop(0,&#x27;rgba(60,110,190,0.35)&#x27;);g.addColorStop(0.75,&#x27;rgba(13,27,46,0.15)&#x27;);g.addColorStop(1,&#x27;rgba(13,27,46,0)&#x27;);x.fillStyle=g;x.beginPath();x.arc(CX,CY,R*1.25,0,7);x.fill();
+x.strokeStyle=&#x27;rgba(95,212,255,0.35)&#x27;;x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,R,0,7);x.stroke();
+x.fillStyle=&quot;rgba(95,212,255,0.08)&quot;;for(const p of G){const q=pj(p);if(q[2]&gt;0){x.fillRect(q[0]-1,q[1]-1,2,2)}}
+for(const p of P){const q=pj(p);if(q[2]&gt;0.02){const a=0.25+0.7*q[2];x.fillStyle=&#x27;rgba(150,190,255,&#x27;+a.toFixed(2)+&#x27;)&#x27;;const r=1.2+1.6*q[2];x.beginPath();x.arc(q[0],q[1],r,0,7);x.fill()}}
+for(const A1 of A){const pr=Math.min(1,Math.max(0,(t-0.4-A1.i*0.15)/1.6));if(pr&lt;=0)continue;const n=60,m=Math.floor(n*pr);x.lineWidth=A1.hot?3:1.8;x.strokeStyle=A1.hot?&#x27;rgba(212,178,90,0.95)&#x27;:&#x27;rgba(212,178,90,0.55)&#x27;;x.beginPath();let on=false;for(let s=0;s&lt;=m;s++){const q=pj(sl(A1.a,A1.b,s/n));if(q[2]&gt;-0.15){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true}else on=false}x.stroke();
+if(pr&gt;=1){const ph=(t*0.35+A1.i*0.11)%1,q=pj(sl(A1.a,A1.b,ph));if(q[2]&gt;-0.15){const gg=x.createRadialGradient(q[0],q[1],0,q[0],q[1],14);gg.addColorStop(0,&#x27;rgba(255,236,180,1)&#x27;);gg.addColorStop(1,&#x27;rgba(212,178,90,0)&#x27;);x.fillStyle=gg;x.beginPath();x.arc(q[0],q[1],14,0,7);x.fill()}}}
+x.font=&#x27;600 24px Arial&#x27;;for(const k in C){const q=pj(u(C[k][0],C[k][1]));if(q[2]&lt;=0)continue;const pu=5+2.5*Math.sin(t*3+q[0]);x.fillStyle=&#x27;rgba(212,178,90,0.25)&#x27;;x.beginPath();x.arc(q[0],q[1],pu+7,0,7);x.fill();x.fillStyle=&#x27;#f2d98c&#x27;;x.beginPath();x.arc(q[0],q[1],4.5,0,7);x.fill();if(C[k][2]){x.fillStyle=&#x27;#f2ead8&#x27;;const w=x.measureText(C[k][2]).width;const lx=k==&#x27;sp&#x27;?q[0]+16:q[0]-w-16;x.fillText(C[k][2],lx,q[1]+8)}}
+requestAnimationFrame(f)}
+f();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<div class="col" style="gap:32px;width:900px">
+<p class="eyebrow cy rise" style="--i:0">Próximo passo</p>
+<h2 class="rise" style="--i:1;font-size:88px">Vamos levar mais empresas brasileiras <span class="em">à Espanha, juntos.</span></h2>
+</div>
+<div class="row" style="gap:28px">
+<div class="card rise" style="flex:1;--i:2"><p class="mono" style="color:#d4b25a">CONTATO DIRETO</p><h3>Lucas Alves</h3><p class="txt">Cofundador · lucas@alveslimitedgroup.com</p><p class="txt">+34 662 000 361</p></div>
+<div class="card rise" style="flex:1;--i:3"><p class="mono" style="color:#d4b25a">O GRUPO</p><h3>alveslimitedgroup.com</h3><p class="txt">contact@alveslimitedgroup.com</p><p class="txt">WhatsApp +34 662 000 361</p></div>
+<div class="card rise" style="flex:1;--i:4"><p class="mono" style="color:#d4b25a">BASES</p><h3>Plasencia · São Paulo</h3><p class="txt">Espanha e Brasil</p><p class="txt">Atuação no Brasil, em Portugal e na Espanha</p></div>
+</div>
+
+</section>
+</div>
+<div id="bar"></div><div id="nav"><button id="prev" aria-label="Anterior">‹</button><span id="count"></span><button id="next" aria-label="Seguinte">›</button><button id="fs" aria-label="Ecrã inteiro">⛶</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transformOrigin='50% 50%';st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('count').textContent=(i+1)+' / '+S.length;document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1)});
+document.getElementById('next').onclick=()=>go(i+1);document.getElementById('prev').onclick=()=>go(i-1);
+document.getElementById('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(i+(d<0?1:-1));x0=null});
+fit();go((parseInt(location.hash.slice(1))||1)-1);
+</script></body></html>

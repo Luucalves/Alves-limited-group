@@ -1,0 +1,651 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Águas de Ipanema × Alves Limited Group · Proposta</title>
+<link rel="icon" href="/favicon-32x32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#0b1626;--panel:#0f2138;--line:#22395c;--gold:#d4b25a;--cyan:#5fd4ff;--cream:#f2ead8;--body:#b9c3d4;--mute:#8592a8;--green:#3db87a}
+html,body{margin:0;height:100%;background:#050c17;overflow:hidden}
+*{margin:0;box-sizing:border-box} ul{margin:0;padding:0;list-style:none}
+section{position:relative;padding:112px 128px 150px;background:linear-gradient(160deg,#071221 0%,#0d1b2e 62%,#11243d 100%);color:var(--cream);font-family:'Montserrat',Arial,sans-serif;display:flex;flex-direction:column;gap:24px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(95,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,212,255,.05) 1px,transparent 1px);background-size:80px 80px;pointer-events:none}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+.eyebrow.cy{color:var(--cyan)}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:118px;line-height:.98;font-weight:600}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;line-height:1.05;font-weight:600}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+h3{font-size:28px;line-height:1.2;font-weight:600}
+.lead{font-size:32px;line-height:1.45;font-weight:300;color:#c9d1e2}
+.txt{font-size:23px;line-height:1.45;color:var(--body)}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:2px}
+.card{background:#0f2138;border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.card.hot{border-color:var(--gold);box-shadow:0 0 40px rgba(212,178,90,.22)}
+.card.ai{border-color:#2f6f8f;box-shadow:0 0 40px rgba(95,212,255,.14)}
+.num{font-family:'Cormorant Garamond',Georgia,serif;font-size:96px;line-height:1;font-weight:600;color:var(--gold)}
+.tag{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.tag.g{color:var(--gold)}
+.row{display:flex;gap:32px}
+.col{display:flex;flex-direction:column;gap:16px}
+.footer{position:absolute;left:128px;right:128px;bottom:60px;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--mute)}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.fadein{animation:fadein 1.2s ease both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes fadein{from{opacity:0}}
+.glow{animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 20px rgba(212,178,90,.12)}to{box-shadow:0 0 56px rgba(212,178,90,.38)}}
+
+/* cover */
+#capa h1{max-width:980px}
+/* diagnosis */
+.stat{flex:1}
+.stat .num{font-size:84px}
+.blind li{display:flex;gap:18px;align-items:flex-start;font-size:25px;line-height:1.4;color:var(--cream)}
+.blind li b{color:var(--gold);font-family:'JetBrains Mono',monospace;font-weight:500;font-size:22px;padding-top:3px}
+/* who */
+.brand{flex:1;border-top:3px solid var(--c);padding-top:18px}
+.brand h3{font-size:26px}
+.person{display:flex;gap:18px;align-items:center}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.person p{font-size:20px;color:var(--body);line-height:1.35}
+.person strong{display:block;color:var(--cream);font-size:23px}
+/* engine diagram */
+.engine{position:relative;width:1664px;height:560px;margin-top:8px}
+.engine svg{position:absolute;inset:0}
+.node{position:absolute;width:400px;height:84px;border-radius:16px;background:#0f2138;border:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:0 22px;font-size:22px;line-height:1.25}
+.node i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--cyan);min-width:34px}
+.node.out{border-color:#4d4426}
+.node.out i{color:var(--gold)}
+.core{position:absolute;left:632px;top:120px;width:400px;height:320px;border-radius:28px;border:1px solid var(--cyan);background:radial-gradient(circle at 50% 40%,#123a5a 0%,#0c2236 70%);box-shadow:0 0 80px rgba(95,212,255,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:30px}
+.core .ring{width:96px;height:96px;border-radius:50%;border:2px solid var(--cyan);display:grid;place-items:center;animation:pulse 2.4s ease-in-out infinite}
+.core .ring span{width:40px;height:40px;border-radius:50%;background:var(--cyan);box-shadow:0 0 30px var(--cyan)}
+@keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 40px rgba(95,212,255,.5)}}
+.core h3{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600}
+.core p{font-size:20px;color:var(--body);line-height:1.35}
+/* chat */
+.phone{width:640px;height:850px;margin-top:-56px;border-radius:44px;background:#0a1220;border:1px solid #2a3b55;padding:26px 26px 0;display:flex;flex-direction:column;gap:14px;box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden}
+.phone .top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid #1d2c44}
+.phone .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1b2f4f,#0c1a2e);border:1px solid var(--gold);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold)}
+.phone .top b{font-size:22px}.phone .top small{display:block;font-size:17px;color:var(--green)}
+.msg{max-width:84%;padding:14px 20px;border-radius:22px;font-size:20px;line-height:1.38}
+.msg.u{align-self:flex-end;background:linear-gradient(135deg,#7a3cf0,#c13584);color:#fff;border-bottom-right-radius:6px}
+.msg.a{align-self:flex-start;background:#1a2638;color:#e9eef7;border-bottom-left-radius:6px}
+.msg.a::before{content:'IA · AJA';display:block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:2px;color:var(--cyan);margin-bottom:4px}
+.done{align-self:center;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--green);border:1px solid #2b6b4c;border-radius:30px;padding:8px 18px;background:#0d2a1e}
+.chk li{display:flex;gap:16px;font-size:24px;line-height:1.35;align-items:baseline}
+.chk li::before{content:'✓';color:var(--green);font-weight:600}
+.leadcard .k{display:flex;justify-content:space-between;font-size:21px;border-bottom:1px solid #1d2c44;padding:8px 0}
+.leadcard .k span:first-child{color:var(--mute)}
+/* agents */
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.agents .card{padding:34px 34px;min-height:300px}
+.agents .card .n{font-family:'JetBrains Mono',monospace;color:var(--cyan);font-size:20px;letter-spacing:2px}
+.agents .card h3{font-size:30px}
+.agents .card p{font-size:23px;line-height:1.42;color:var(--body)}
+/* bars */
+.bars{display:flex;flex-direction:column;gap:48px;justify-content:center}
+.bar{display:grid;grid-template-columns:240px 1fr 170px;align-items:center;gap:24px;font-size:27px}
+.bar .tr{height:22px;border-radius:12px;background:#0f2138;overflow:hidden}
+.bar .tr span{display:block;height:100%;width:var(--w);border-radius:12px;background:linear-gradient(90deg,#8a7234,var(--gold));transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.4s + var(--i)*150ms)}
+.bar.na .tr span{background:linear-gradient(90deg,#2f6f8f,var(--cyan))}
+@keyframes grow{from{transform:scaleX(0)}}
+.bar b{font-family:'Cormorant Garamond',serif;font-size:46px;color:var(--cream);text-align:right}
+/* doors */
+.door{flex:1;gap:20px;min-height:540px;padding:40px}
+.door .n{font-family:'Cormorant Garamond',serif;font-size:80px;line-height:.9;color:var(--gold)}
+.door h3{font-size:34px}
+.door p{font-size:25px;line-height:1.45;color:var(--body)}
+.door .where{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:1px;color:var(--cyan)}
+/* roadmap */
+.road{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:20px}
+.road::before{content:'';position:absolute;left:0;right:0;top:15px;height:2px;background:linear-gradient(90deg,var(--cyan),var(--gold));transform-origin:left;animation:grow 1.6s ease both}
+.step .dot{width:32px;height:32px;border-radius:50%;background:#0b1626;border:3px solid var(--cyan);margin-bottom:28px;position:relative}
+.step:last-child .dot{border-color:var(--gold)}
+.step .w{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.step h3{font-size:38px;margin:12px 0 16px}
+.step p{font-size:26px;line-height:1.45;color:var(--body)}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.why .card{min-height:440px;padding:38px;gap:16px}
+.why h3{font-size:31px}
+.why p{font-size:24px;line-height:1.45;color:var(--body)}
+.why .ic{font-size:54px}
+/* cta */
+.wa{display:inline-flex;align-items:center;gap:14px;background:#1f8f55;color:#fff;text-decoration:none;font-weight:600;font-size:26px;padding:20px 34px;border-radius:50px;width:max-content}
+
+/* player */
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px}
+#stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;opacity:0;pointer-events:none;transition:opacity .6s ease}
+#stage>section.on{opacity:1;pointer-events:auto}
+#stage>section:not(.on) *{animation:none!important}
+#stage>section:not(.on) .rise,#stage>section:not(.on) .fadein{opacity:0}
+#bar{position:fixed;left:0;bottom:0;height:3px;background:var(--gold);transition:width .4s}
+#nav{position:fixed;right:20px;bottom:16px;display:flex;gap:10px;align-items:center;font:14px 'JetBrains Mono',monospace;color:var(--mute)}
+#nav button{background:#0f2138;color:var(--cream);border:1px solid var(--line);border-radius:20px;width:40px;height:40px;font-size:18px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+/* print (PDF): ?print */
+body.print{overflow:visible;height:auto;background:#071221}
+body.print #stage{position:static;transform:none!important;width:1920px;height:auto}
+body.print #stage>section{position:relative;opacity:1;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body.print *,body.print *::before{animation:none!important;transition:none!important}
+body.print *{box-shadow:none!important}
+body.print #bar,body.print #nav{display:none}
+body.print #stage>section .rise,body.print #stage>section .fadein{opacity:1!important;transform:none!important}
+@page{size:1920px 1080px;margin:0}
+
+/* Águas de Ipanema */
+.shot{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45);background:#fff}
+.shot img{display:block;width:100%}
+.shot .bar3{height:34px;background:#0f1d33;display:flex;align-items:center;gap:9px;padding:0 14px;font:16px 'JetBrains Mono',monospace;color:#8fa3c4}
+.shot .bar3 i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.shot .bar3 i+i{background:#febc2e}.shot .bar3 i+i+i{background:#28c840;margin-right:10px}
+.find li{display:grid;grid-template-columns:52px 1fr;gap:6px 14px;padding:18px 0;border-top:1px solid var(--line)}
+.find li b{grid-row:span 2;font-family:'JetBrains Mono',monospace;font-size:24px;color:#ff6b6b;font-weight:500;padding-top:2px}
+.find li strong{font-size:25px;color:var(--cream);font-weight:600}
+.find li span{font-size:20px;line-height:1.4;color:var(--body)}
+.pin{position:absolute;width:30px;height:30px;border-radius:50%;border:3px solid #ff6b6b;animation:pulse 2s ease-in-out infinite}
+.cmp{flex:1;padding:44px;gap:18px}
+.cmp .k{display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-size:25px;border-bottom:1px solid #1d2c44;padding:14px 0}
+.cmp .k span:first-child{color:var(--mute);font-size:21px}
+.cmp.bad{border-color:#5a2a2e}.cmp.bad .tag{color:#ff8a8a}
+.cmp.good{border-color:var(--gold)}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.rules .card{min-height:330px;padding:34px;gap:14px}
+.rules .card h3{font-size:29px}.rules .card p{font-size:22px;line-height:1.45;color:var(--body)}
+.spf{display:flex;flex-direction:row;align-items:center;gap:40px;margin-top:14px;padding:30px 40px}
+.spf .from,.spf .to{white-space:nowrap;font-family:'Cormorant Garamond',serif;font-size:84px;line-height:1;font-weight:600}
+.spf .from{color:#ff8a8a;text-decoration:line-through;text-decoration-thickness:4px}
+.spf .to{color:var(--gold)}
+.mk{flex:1;padding:44px;gap:20px;min-height:560px}
+.chips{display:flex;flex-wrap:wrap;gap:16px}.chips span{border:1px solid var(--line);border-radius:40px;padding:12px 24px;font-size:23px;color:var(--cream);background:#0f2138}
+.mk h3{font-size:40px}.mk p,.mk li{font-size:28px;line-height:1.45;color:var(--body)}
+.mk li{display:flex;gap:14px}.mk li::before{content:'→';color:var(--gold)}
+.road4{grid-template-columns:repeat(4,1fr)}
+.road4 .step p{font-size:22px}
+.road4 .step h3{font-size:32px}
+.port{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:20px}
+.port .shot{height:440px}.port .shot img{height:406px;object-fit:cover;object-position:left top}
+.port h3{font-size:28px;margin-top:22px}.port p{font-size:21px;line-height:1.45;color:var(--body);margin-top:8px}
+.port .url{font-family:'JetBrains Mono',monospace;font-size:18px;letter-spacing:1px;color:var(--cyan);margin-top:10px}
+.msg.a::before{content:'IA · ÁGUAS DE IPANEMA'}
+.msg.u{background:linear-gradient(135deg,#1f6fd1,#2b8fe0)}
+.route path.arc{fill:none;stroke:var(--gold);stroke-width:3;stroke-dasharray:10 12;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-44}}
+.route circle.city{fill:var(--cream)}.route circle.halo{fill:none;stroke:var(--gold);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:halo 2.2s ease-out infinite}
+@keyframes halo{from{transform:scale(.6);opacity:1}to{transform:scale(2.6);opacity:0}}
+.route text{font-family:'JetBrains Mono',monospace;font-size:22px;letter-spacing:3px;fill:var(--cream)}
+.kpis{display:flex;gap:18px;flex-wrap:wrap}.kpis span{border:1px solid var(--line);border-radius:40px;padding:8px 22px;font-size:21px;color:var(--body);background:#0f2138}.kpis b{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--gold);margin-right:6px}
+.eco{display:grid;grid-template-columns:620px 1fr;gap:34px;margin-top:6px}
+.eco .hero .shot img{height:300px;object-fit:cover;object-position:left top}
+.eco .hero h3{font-size:28px;margin:18px 0 8px}
+.pts li{position:relative;padding-left:24px;font-size:19px;line-height:1.38;color:var(--body);margin-top:6px}
+.pts li::before{content:'';position:absolute;left:0;top:10px;width:9px;height:9px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.pts.big li{font-size:25px;padding-left:30px;margin-top:14px}.pts.big li::before{top:13px;width:11px;height:11px}
+.pts li b{color:var(--cream)}
+.brands4{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.brands4 .b{display:flex;flex-direction:column;gap:12px;background:#0f2138;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:16px;padding:16px}
+.brands4 .shot{border-radius:10px;height:118px}.brands4 .shot img{height:118px;object-fit:cover;object-position:left top}
+.brands4 h4{font-size:24px;font-weight:600;color:var(--cream)}
+.brands4 .pts li{font-size:18px;margin-top:4px}
+.phones{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:10px}
+.pcol{display:flex;flex-direction:column;align-items:center;gap:8px}
+.pcol h4{font-size:22px;font-weight:600;color:var(--cream);align-self:stretch;border-top:3px solid var(--c);padding-top:10px;margin-top:4px}
+.pcol .pts{align-self:stretch}.pcol .pts li{font-size:16px;margin-top:3px;line-height:1.32}
+.iphone{position:relative;width:var(--w);padding:9px;border-radius:44px;background:#04070c;box-shadow:0 0 0 2px #2c3548,0 0 0 5px #0d1420,0 30px 70px rgba(0,0,0,.6)}
+.iphone .island{position:absolute;left:50%;top:17px;width:30%;height:22px;margin-left:-15%;border-radius:20px;background:#000;z-index:2}
+.iphone .screen{height:var(--h);border-radius:35px;overflow:hidden;background:#fff}
+.iphone .screen img{display:block;width:100%;animation:scrollpage var(--d) cubic-bezier(.45,0,.55,1) var(--dl) infinite alternate}
+@keyframes scrollpage{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(calc(-100% + var(--h)))}}
+.iphone .purl{position:absolute;left:0;right:0;bottom:-30px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:1px;color:var(--cyan)}
+.pcol .iphone{margin-bottom:26px}
+.duo{position:relative;width:960px;height:760px;flex:none}
+.duo .shot{position:absolute;left:0;top:40px;width:820px}
+.duo .iphone{position:absolute;right:0;bottom:40px}
+.kpis.sm{flex-wrap:nowrap;gap:14px}.kpis.sm span{font-size:18px;padding:7px 18px;white-space:nowrap}.kpis.sm b{font-size:22px}
+.ag6{flex:1;grid-template-columns:repeat(3,1fr);gap:20px}
+.ag6 .card{min-height:0;padding:26px 26px;gap:8px}
+.ag6 .card h3{font-size:25px}.ag6 .card p{font-size:18px;line-height:1.42}
+.term{width:640px;flex:none;background:#050b14;border:1px solid #1f3a55;border-radius:18px;overflow:hidden;box-shadow:0 0 60px rgba(95,212,255,.12);display:flex;flex-direction:column}
+.term .th{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid #16293f;font:15px 'JetBrains Mono',monospace;letter-spacing:2px;color:#8fa3c4}
+.term .live{width:11px;height:11px;border-radius:50%;background:#3ddc97;box-shadow:0 0 12px #3ddc97;animation:blink 1.2s ease-in-out infinite}
+.term .sim{margin-left:auto;font-size:12px;color:#6f7d96;border:1px solid #23395c;border-radius:12px;padding:2px 8px}
+@keyframes blink{50%{opacity:.25}}
+.term .tb{padding:14px 20px;display:flex;flex-direction:column;gap:12px;font:16px/1.4 'JetBrains Mono',monospace}
+.term .ln{display:grid;grid-template-columns:58px 44px 1fr 24px;column-gap:10px;row-gap:2px;opacity:0;animation:logline .5s ease forwards;animation-delay:calc(.8s + var(--k)*1.1s)}
+.term .ln .tm{color:#6f7d96}.term .cy2{color:var(--cyan)}.term .ag2{grid-column:3;color:var(--gold);font-size:14px;letter-spacing:1px;text-transform:uppercase}
+.term .ln .tx{grid-column:3;color:#d6deeb;font-size:15px}.term .ok{grid-column:4;grid-row:1;color:#3ddc97}.term .wt{grid-column:4;grid-row:1;color:#febc2e}
+.term .cur .tm{color:var(--cyan);animation:blink 1s steps(1) infinite}
+@keyframes logline{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+body.print .term .ln{opacity:1!important}
+@keyframes reveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes strike{to{transform:scaleX(1)}}
+@keyframes typ{0%{opacity:0;max-height:0}15%{opacity:1;max-height:60px}80%{opacity:1;max-height:60px}100%{opacity:0;max-height:0;padding-top:0;padding-bottom:0;margin-top:-14px}}
+.stat4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat4 .card{min-height:230px}
+.pulse{flex:none;width:22px;height:22px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 0 0 rgba(255,107,107,.6);animation:pring 1.6s ease-out infinite}
+@keyframes pring{to{box-shadow:0 0 0 22px rgba(255,107,107,0)}}
+.find.seq li{opacity:0;animation:reveal .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(1.2s + var(--j)*.9s)}
+.find.seq li b{animation:redflash 1.2s ease 2;animation-delay:calc(1.2s + var(--j)*.9s)}
+@keyframes redflash{50%{color:#fff;text-shadow:0 0 18px #ff6b6b}}
+.scanwrap{position:relative}
+.laser{position:absolute;left:0;right:0;top:34px;height:3px;background:var(--cyan);box-shadow:0 0 18px 4px rgba(95,212,255,.55);animation:laser 3.4s ease-in-out infinite}
+@keyframes laser{0%{top:34px;opacity:0}8%{opacity:1}50%{top:calc(100% - 4px)}92%{opacity:1}100%{top:34px;opacity:0}}
+.pin2{position:absolute;width:34px;height:34px;border-radius:50%;border:3px solid #ff6b6b;opacity:0;animation:pinin .5s ease forwards,pulse 1.8s ease-in-out infinite;animation-delay:calc(1.2s + var(--j)*.9s),calc(1.7s + var(--j)*.9s)}
+.pin2 span{position:absolute;right:-14px;top:-14px;width:24px;height:24px;border-radius:50%;background:#ff6b6b;color:#fff;font:700 14px/24px 'JetBrains Mono',monospace;text-align:center}
+@keyframes pinin{from{opacity:0;transform:scale(2.2)}to{opacity:1;transform:none}}
+.dstat{display:flex;align-items:center;gap:14px;font:17px 'JetBrains Mono',monospace;letter-spacing:2px;color:#8fa3c4;background:#050b14;border:1px solid #1f3a55;border-radius:12px;padding:12px 18px}
+.dstat .live{width:11px;height:11px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 12px #ff6b6b;animation:blink 1.2s ease-in-out infinite}
+.dstat b{color:#ff8a8a}.dstat .sep{color:#3a4d6b}.dstat .ok2{color:#3ddc97;opacity:0;animation:appear .6s ease forwards;animation-delay:5s}
+.cmp .k{opacity:0;animation:reveal .6s ease both;animation-delay:calc(1s + var(--j)*.45s)}
+.cmp.good .k{animation-delay:calc(3.2s + var(--j)*.45s)}
+.cmp.bad .k span:last-child{position:relative}
+.cmp.bad .k span:last-child::after{content:'';position:absolute;left:-4px;right:-4px;top:55%;height:2px;background:#ff6b6b;transform:scaleX(0);transform-origin:left;animation:strike .5s ease forwards;animation-delay:calc(1.4s + var(--j)*.45s)}
+.cmp.good .k span:last-child::before{content:'✓ ';color:#3ddc97}
+.verdict{margin-top:auto;padding-top:16px;font:600 20px 'JetBrains Mono',monospace;letter-spacing:3px;opacity:0;animation:appear .6s ease forwards}
+.bad2{color:#ff8a8a;animation-delay:3s!important}.good2{color:#3ddc97;animation-delay:5.2s!important}
+.flow{width:150px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.flow span{width:34px;height:34px;border-right:4px solid var(--gold);border-top:4px solid var(--gold);transform:rotate(45deg);opacity:.2;animation:chev 1.4s ease-in-out infinite}
+.flow span:nth-child(2){animation-delay:.2s}.flow span:nth-child(3){animation-delay:.4s}
+@keyframes chev{50%{opacity:1}}
+.flow p{margin-top:14px;text-align:center;font:600 16px/1.4 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--gold)}
+.ruleseq .card{opacity:0;animation:reveal .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.8s + var(--j)*.5s)}
+.ruleseq .ck{font-style:normal;margin-left:8px;color:#3ddc97;opacity:0;animation:appear .4s ease forwards;animation-delay:calc(1.6s + var(--j)*.5s)}
+.flick{animation:flick 2.6s ease-in-out infinite}
+@keyframes flick{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 28px rgba(212,178,90,.7)}}
+.rota{display:block;border-radius:16px;border:1px solid var(--line)}
+.track{position:relative;height:18px;margin:16px 6px 6px}
+.track::before{content:'';position:absolute;left:0;right:0;top:8px;height:2px;background:#1d3150}
+.track .fill{position:absolute;left:0;top:8px;height:2px;width:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));transform-origin:left;animation:grow 2.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:.6s}
+.track span{position:absolute;top:0;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#0b1626;border:3px solid var(--cyan)}
+.track span.end{border-color:var(--gold)}
+.track .comet{position:absolute;top:3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;box-shadow:0 0 16px 6px rgba(95,212,255,.8),-30px 0 26px 2px rgba(95,212,255,.35);animation:comet 4.5s ease-in-out infinite;animation-delay:1s}
+@keyframes comet{0%{left:0;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.ph{padding:30px 28px 26px;gap:12px;min-height:600px;opacity:0;animation:reveal .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.8s + var(--p)*.6s)}
+.ph .wk{font:500 17px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cyan)}.ph .wk.g{color:var(--gold)}
+.ph h3{font-size:32px}
+.ph .dl li{position:relative;padding-left:28px;font-size:21px;line-height:1.38;color:var(--body);margin-top:6px;opacity:0;animation:appear .5s ease forwards;animation-delay:calc(1.6s + var(--p)*.6s + var(--j)*.3s)}
+.ph .dl li::before{content:'✓';position:absolute;left:0;color:#3ddc97;font-weight:700}
+.ph .ia{margin-top:8px;font:500 14px 'JetBrains Mono',monospace;letter-spacing:3px;color:#8fa3c4}.ph .ia.g{color:var(--gold)}
+.aic{display:flex;flex-wrap:wrap;gap:8px}
+.aic span{font:500 17px 'JetBrains Mono',monospace;color:var(--cyan);border:1px solid #2f6f8f;background:#0c2236;border-radius:20px;padding:6px 12px;box-shadow:0 0 0 rgba(95,212,255,0);animation:aion 2.8s ease-in-out infinite;animation-delay:calc(2.6s + var(--p)*.6s)}
+.aic.g span{color:var(--gold);border-color:#6b5a2a;background:#1d1a10}
+@keyframes aion{50%{box-shadow:0 0 22px rgba(95,212,255,.45)}}
+.ph .goal{margin-top:auto;padding-top:14px;border-top:1px solid #1d3150;font-size:21px;color:var(--cream)}
+.ph .goal b{font:600 14px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--gold);margin-right:8px}
+.typing{align-self:flex-start;display:flex;gap:6px;padding:14px 18px;border-radius:20px;background:#1a2638;overflow:hidden;animation:typ 1s ease 1.2s both}
+.typing i{width:9px;height:9px;border-radius:50%;background:#8fa3c4;animation:tdot 1s ease-in-out infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{50%{transform:translateY(-5px);background:var(--cyan)}}
+.take{padding:18px 22px;gap:6px;width:340px}.take p:last-child{font-size:21px;color:var(--cream);line-height:1.35}
+.glow2{box-shadow:0 0 0 0 rgba(31,143,85,.6);animation:waglow 2s ease-out infinite}
+@keyframes waglow{to{box-shadow:0 0 0 18px rgba(31,143,85,0)}}
+body.print .find.seq li,body.print .pin2,body.print .cmp .k,body.print .verdict,body.print .ruleseq .card,body.print .ruleseq .ck,body.print .ph,body.print .ph .dl li,body.print .dstat .ok2{opacity:1!important}
+body.print .cmp.bad .k span:last-child::after{transform:scaleX(1)}
+body.print .laser,body.print .track .comet,body.print .typing{display:none}
+.dial{position:absolute;right:120px;top:250px;width:440px;height:440px}
+.dial circle{fill:none}.dial .d0{stroke:#16293f;stroke-width:14}
+.dial .d1{stroke:url(#none);stroke:var(--gold);stroke-width:14;stroke-linecap:round;stroke-dasharray:1382;stroke-dashoffset:1382;transform:rotate(-90deg);transform-origin:center;animation:dial 3s cubic-bezier(.2,.7,.2,1) .6s forwards;filter:drop-shadow(0 0 14px rgba(212,178,90,.6))}
+.dial .d2{stroke:#2f6f8f;stroke-width:2;stroke-dasharray:4 14;transform-origin:center;animation:spin 30s linear infinite}
+.dial .dn{font:600 180px 'Cormorant Garamond',serif;fill:var(--cream);text-anchor:middle}
+.dial .dm{font:500 20px 'JetBrains Mono',monospace;letter-spacing:4px;fill:var(--cyan);text-anchor:middle}
+@keyframes dial{to{stroke-dashoffset:0}}@keyframes spin{to{transform:rotate(360deg)}}
+body.print .dial .d1{stroke-dashoffset:0}
+.globe{position:absolute;left:1010px;top:110px;width:860px;height:860px;border:0;background:transparent}
+.hud{position:absolute;left:1010px;top:110px;width:860px;height:860px;pointer-events:none}
+.hud span{position:absolute;border-radius:50%}
+.hud .r1{inset:18px;border:2px dashed rgba(95,212,255,.22);animation:spin 60s linear infinite}
+.hud .r2{inset:-14px;border:1px solid rgba(212,178,90,.18);border-top-color:rgba(212,178,90,.7);animation:spin 9s linear infinite}
+.hud .sweep{inset:46px;background:conic-gradient(from 0deg,rgba(95,212,255,.16),transparent 18%);animation:spin 6s linear infinite;-webkit-mask:radial-gradient(circle,transparent 60%,#000 61%);mask:radial-gradient(circle,transparent 60%,#000 61%)}
+.htag{position:absolute;display:flex;align-items:center;gap:10px;font:500 16px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cream);background:rgba(8,18,32,.82);border:1px solid #23395c;border-radius:30px;padding:10px 18px;backdrop-filter:blur(4px)}
+.htag.t1{left:1300px;top:150px}.htag.t2{left:1530px;top:520px}.htag.t3{left:1160px;top:880px}
+.htag i{width:10px;height:10px;border-radius:50%;animation:blink 1.4s ease-in-out infinite}
+.dotg{background:var(--gold);box-shadow:0 0 10px var(--gold)}.dotc{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.lockup{font:500 22px 'JetBrains Mono',monospace;letter-spacing:5px;color:var(--cream)}.lockup b{color:var(--gold);font-weight:500;margin:0 8px}
+body.print .hud .sweep{display:none}
+</style></head><body>
+<div id="stage">
+
+<!-- 1 · CAPA -->
+<section id="capa" style="justify-content:space-between;padding:110px 128px 128px">
+<div class="grid"></div>
+<div class="hud fadein" aria-hidden="true"><span class="r1"></span><span class="r2"></span><span class="sweep"></span></div>
+<iframe class="globe fadein" title="Globo com as rotas da Águas de Ipanema" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&#x27;utf-8&#x27;&gt;&lt;/head&gt;&lt;body&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;canvas id=&quot;c&quot;&gt;&lt;/canvas&gt;&lt;style&gt;html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%}&lt;/style&gt;&lt;script&gt;
+const L=&quot;000000003ff3ffff8000e000000300000000000000400787ffff800340000000200000000000001cbf807fff00000001801ffc00d800000003fce7401fff000000060e7ffff0e00001fe0c3f33f81ffe000078001fffffffff003ffffffffffffffffffff0500000000000005ffffffffffffffffffff28000000000000003fffffff1440e00001f7ffffffffffffffe01e8ffffe03a0000001f0ffffffffffffc6000501fffe03f0000030e7fffffffffff01c001000fffff7f800007007ffffffffffe0180000007ffff7fc00005bfffffffffffffc100000005fffffc4000007fffffffffffffc000000000fffff6200001ffffffffffffff4000000001ffffff000000fbf3e7fffffffe4000000001fffff0000007c4f073fffffff8c000000001ffffe000000780dff3ffffff708000000001ffffc0000007025ff3ffffff108000000000ffffc0000003f825ffffffff1700000000003fff00000007fc43ffffffff8000000000003ffb00000007fffff7ffffff8000000000001fc10000001ffffdf3ffffff80000000000007800000001ffffdfa1fffff00000000000003808000003ffffeff0ffffc00000000000003cc6000003ffffe7f03e3e800000000000000f80000003fffff7e03c3e0000000000000001e0000003fffffb80380f000000000000000020000003fffffc00380f020000000000000023f00001ffffff801002000000000000000007f80001ffffff000808060000000000000003ff000051ffff000014300000000000000007ff000000fffe00000c70000000000000000fff000000fffc00000ce80000000000000007ffe00000fff800000668180000000000000ffffc00007ff00000020c1e00000000000007fffe00003ff0000001c00e00000000000007fffc00003ff0000000080080000000000003fff800003ff8000000006400000000000003fff800007ff980000003e600000000000000fff800007ff300000007f600000000000000fff000003fc30000000fff00000000000000fff000003fe30000003fff80000000000000ff8000003fc20000003fffc0000000000000ff8000001fc00000003fffc0000000000000ff0000001f800000001fffc0000000000000ff0000000f000000001e3f80000000000000f80000000000000000101f80000000000001fc0000000000000000000700200000000001f00000000000000000000000200000000001e00000000000000000000100400000000001c00000000000000000000001800000000001c00000000000000000000000000000000003800000000000000000000000000000000001800000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&quot;,NR=57,NC=144,S=2.5,D=Math.PI/180;
+const c=document.getElementById(&#x27;c&#x27;),x=c.getContext(&#x27;2d&#x27;),W=c.width=900,H=c.height=900,R=360,CX=450,CY=450;
+const B=[];for(const h of L){const v=parseInt(h,16);for(let k=3;k&gt;=0;k--)B.push(v&gt;&gt;k&amp;1)}
+function u(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+const P=[];for(let i=0;i&lt;NR;i++)for(let j=0;j&lt;NC;j++)if(B[i*NC+j])P.push(u(80-S*i,-180+S*j));
+const G=[];for(let la=-60;la&lt;=60;la+=30)for(let lo=-180;lo&lt;180;lo+=4)G.push(u(la,lo));for(let lo=-180;lo&lt;180;lo+=30)for(let la=-80;la&lt;=80;la+=4)G.push(u(la,lo));
+const C={sp:[-22.98,-43.2,&#x27;IPANEMA&#x27;],li:[38.72,-9.14,&#x27;LISBOA&#x27;],po:[41.15,-8.61],md:[40.42,-3.7,&#x27;MADRI&#x27;],bc:[41.39,2.17],pa:[48.86,2.35],lo:[51.51,-0.13],mi:[25.76,-80.19,&#x27;MIAMI&#x27;],ny:[40.71,-74]};
+const A=[&#x27;li&#x27;,&#x27;po&#x27;,&#x27;md&#x27;,&#x27;bc&#x27;,&#x27;pa&#x27;,&#x27;lo&#x27;,&#x27;mi&#x27;,&#x27;ny&#x27;].map((k,i)=&gt;({a:u(C.sp[0],C.sp[1]),b:u(C[k][0],C[k][1]),hot:[&#x27;li&#x27;,&#x27;md&#x27;].includes(k),i}));
+let rot=0,tl=0;
+function pj(p){const cr=Math.cos(rot),sr=Math.sin(rot);let X=p[0]*cr-p[2]*sr,Z=p[0]*sr+p[2]*cr;const ct=Math.cos(tl),st=Math.sin(tl);const Y=p[1]*ct-Z*st;Z=p[1]*st+Z*ct;return[CX+X*R,CY-Y*R,Z]}
+function sl(a,b,t){const d=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(d),k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s,h=1+0.28*Math.sin(Math.PI*t)*d/Math.PI;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h]}
+const t0=performance.now()-(parent.location.search.includes(&#x27;print&#x27;)?30000:0);
+function f(){const t=(performance.now()-t0)/1000;rot=(-22+16*Math.sin(t*0.12))*D;tl=14*D;x.clearRect(0,0,W,H);
+let g=x.createRadialGradient(CX-80,CY-90,40,CX,CY,R*1.25);g.addColorStop(0,&#x27;rgba(60,110,190,0.35)&#x27;);g.addColorStop(0.75,&#x27;rgba(13,27,46,0.15)&#x27;);g.addColorStop(1,&#x27;rgba(13,27,46,0)&#x27;);x.fillStyle=g;x.beginPath();x.arc(CX,CY,R*1.25,0,7);x.fill();
+x.strokeStyle=&#x27;rgba(95,212,255,0.35)&#x27;;x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,R,0,7);x.stroke();
+x.fillStyle=&quot;rgba(95,212,255,0.08)&quot;;for(const p of G){const q=pj(p);if(q[2]&gt;0){x.fillRect(q[0]-1,q[1]-1,2,2)}}
+for(const p of P){const q=pj(p);if(q[2]&gt;0.02){const a=0.25+0.7*q[2];x.fillStyle=&#x27;rgba(150,190,255,&#x27;+a.toFixed(2)+&#x27;)&#x27;;const r=1.2+1.6*q[2];x.beginPath();x.arc(q[0],q[1],r,0,7);x.fill()}}
+for(const A1 of A){const pr=Math.min(1,Math.max(0,(t-0.4-A1.i*0.15)/1.6));if(pr&lt;=0)continue;const n=60,m=Math.floor(n*pr);x.lineWidth=A1.hot?3:1.8;x.strokeStyle=A1.hot?&#x27;rgba(212,178,90,0.95)&#x27;:&#x27;rgba(212,178,90,0.55)&#x27;;x.beginPath();let on=false;for(let s=0;s&lt;=m;s++){const q=pj(sl(A1.a,A1.b,s/n));if(q[2]&gt;-0.15){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true}else on=false}x.stroke();
+if(pr&gt;=1){const ph=(t*0.35+A1.i*0.11)%1,q=pj(sl(A1.a,A1.b,ph));if(q[2]&gt;-0.15){const gg=x.createRadialGradient(q[0],q[1],0,q[0],q[1],14);gg.addColorStop(0,&#x27;rgba(255,236,180,1)&#x27;);gg.addColorStop(1,&#x27;rgba(212,178,90,0)&#x27;);x.fillStyle=gg;x.beginPath();x.arc(q[0],q[1],14,0,7);x.fill()}}}
+x.font=&#x27;600 24px Arial&#x27;;for(const k in C){const q=pj(u(C[k][0],C[k][1]));if(q[2]&lt;=0)continue;const pu=5+2.5*Math.sin(t*3+q[0]);x.fillStyle=&#x27;rgba(212,178,90,0.25)&#x27;;x.beginPath();x.arc(q[0],q[1],pu+7,0,7);x.fill();x.fillStyle=&#x27;#f2d98c&#x27;;x.beginPath();x.arc(q[0],q[1],4.5,0,7);x.fill();if(C[k][2]){x.fillStyle=&#x27;#f2ead8&#x27;;const w=x.measureText(C[k][2]).width;const lx=(k==&#x27;sp&#x27;||k==&#x27;md&#x27;)?q[0]+16:q[0]-w-16;x.fillText(C[k][2],lx,q[1]+8)}}
+requestAnimationFrame(f)}
+f();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<div class="htag t1 rise" style="--i:6"><i class="dotg"></i>ROTA ATIVA · RIO → LISBOA · MADRI</div>
+<div class="htag t2 rise" style="--i:7"><i class="dotc"></i>⚡ 6 AGENTES DE IA · 24/7</div>
+<div class="htag t3 rise" style="--i:8"><i class="dotg"></i>€ LOJA EM EUROS · FASE 1</div>
+<div class="col" style="gap:18px;position:relative">
+  <p class="eyebrow rise">Proposta exclusiva · novembro de 2026</p>
+  <p class="lockup rise" style="--i:1">ÁGUAS DE IPANEMA <b>×</b> ALVES LIMITED GROUP</p>
+</div>
+<div class="col" style="gap:30px;position:relative;max-width:960px">
+  <h1 class="rise" style="--i:2;font-size:108px">A essência do Rio, <em>pronta para a Europa.</em></h1>
+  <p class="lead rise" style="--i:3;max-width:880px">Loja em euros, inteligência artificial que atende 24 horas e tudo preparado para Portugal e Espanha. Um plano em fases que começa em 4 semanas.</p>
+  <div class="kpis rise" style="--i:4"><span><b data-count="120" data-suffix="+">120+</b> países já visitaram o site</span><span><b>6</b> agentes de IA</span><span><b>4</b> fases</span></div>
+</div>
+<div class="row rise" style="--i:5;gap:80px;position:relative">
+  <div class="col" style="gap:4px"><p class="tag g">PARA</p><p style="font-size:26px">Kátia Silva · fundadora e CEO</p></div>
+  <div class="col" style="gap:4px"><p class="tag g">DE</p><p style="font-size:26px">Lucas Alves · Alves Limited Group</p></div>
+</div>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>01</span></div>
+</section>
+
+<!-- 2 · O QUE VIMOS -->
+<section id="vimos">
+<div class="grid"></div>
+<p class="eyebrow rise">O que vimos</p>
+<h2 class="rise" style="--i:1;max-width:1600px">120 países já bateram à porta. <em>A loja ainda não abriu.</em></h2>
+<div class="stat4" style="margin-top:34px">
+  <div class="card stat ai rise" style="--i:2"><p class="num" data-count="120" data-suffix="+">120+</p><p class="txt">países já visitaram o site, com vendas internacionais espontâneas</p></div>
+  <div class="card stat rise" style="--i:3"><p class="num" data-count="3" data-suffix=" anos">3 anos</p><p class="txt">de marca, e o primeiro quiosque em Ipanema em janeiro de 2026</p></div>
+  <div class="card stat rise" style="--i:4"><p class="num">EUA · UE</p><p class="txt">os primeiros mercados que a própria Kátia quer abrir</p></div>
+  <div class="card stat hot glow rise" style="--i:5"><p class="num" style="color:#ff8a8a">0</p><p class="txt">páginas com preço em euros, frete europeu ou área para distribuidores</p></div>
+</div>
+<p class="tag g rise" style="--i:6;margin-top:34px">LINHAS COM APELO NA EUROPA</p>
+<div class="chips rise" style="--i:7"><span>Water Lines</span><span>Natural Colonies</span><span>Skincare</span><span>Bodycare</span><span>Make Stick</span><span>Cangas e bolsas de praia</span><span>Leve o Rio com Você</span></div>
+<div class="card hot rise" style="--i:8;margin-top:28px;flex-direction:row;align-items:center;gap:24px;padding:24px 32px"><span class="pulse"></span><p class="txt" style="font-size:24px;color:var(--cream)">Cada visita de fora que não compra é venda deixada na mesa. <b style="color:var(--gold)">A Fase 1 deixa a loja pronta para esse cliente em 4 semanas.</b></p></div>
+<p class="txt rise" style="--i:9;margin-top:6px;font-size:17px">Fontes: Times Brasil (10/08/2026), Mercado &amp; Consumo (15/01/2026) e o site da marca, conferido em 23/11/2026.</p>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>02</span></div>
+</section>
+
+<!-- 3 · DIAGNÓSTICO -->
+<section id="diag" style="flex-direction:row;gap:64px;align-items:flex-start">
+<div class="grid"></div>
+<div class="col" style="flex:1;gap:22px;position:relative">
+  <p class="eyebrow cy rise">ALVES.AI · diagnóstico ao vivo</p>
+  <h2 class="rise" style="--i:1;font-size:62px">A versão em inglês <em>ainda fala português.</em></h2>
+  <ul class="find seq">
+    <li style="--j:0"><b>01</b><strong>Menu e ofertas em português</strong><span>Em /en e /es aparecem "Acessórios Águas", "Compre Por", "Pontos de Venda" e "ou 6x de R$ 11,50 sem juros".</span></li>
+    <li style="--j:1"><b>02</b><strong>Preço só em reais</strong><span>Pix e parcelamento brasileiro: quem está em Lisboa ou Madri não sabe quanto paga nem como.</span></li>
+    <li style="--j:2"><b>03</b><strong>Caracteres quebrados</strong><span>O símbolo "â–¡" aparece no topo das versões em inglês e em espanhol.</span></li>
+    <li style="--j:3"><b>04</b><strong>Política de frete genérica</strong><span>O texto fala em envio de um centro de distribuição fora do Brasil, com alfândega em Curitiba. Vale rever para refletir a operação real.</span></li>
+  </ul>
+</div>
+<div class="col rise" style="--i:2;width:880px;flex:none;gap:14px;margin-top:40px;position:relative">
+  <div class="shot scanwrap">
+    <div class="bar3"><i></i><i></i><i></i>aguasdeipanema.com.br/en</div>
+    <img src="img/aguas-en.jpg" alt="Versão em inglês do site da Águas de Ipanema, com menu em português">
+    <div class="laser"></div>
+    <div class="pin2" style="left:648px;top:178px;--j:0"><span>1</span></div>
+    <div class="pin2" style="left:734px;top:126px;--j:1"><span>1</span></div>
+    <div class="pin2" style="left:6px;top:30px;--j:2"><span>3</span></div>
+  </div>
+  <div class="dstat"><span class="live"></span><span>ESCANEANDO</span><span class="sep">·</span><span><b data-count="4">4</b> PROBLEMAS ENCONTRADOS</span><span class="sep">·</span><span class="ok2">PLANO PRONTO</span></div>
+</div>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>03</span></div>
+</section>
+
+<!-- 4 · CHECKOUT -->
+<section id="checkout">
+<div class="grid"></div>
+<p class="eyebrow rise">O momento da compra</p>
+<h2 class="rise" style="--i:1">O cliente europeu chega ao carrinho <em>e vai embora.</em></h2>
+<div class="row" style="margin-top:36px;gap:0;align-items:stretch">
+  <div class="card cmp bad rise" style="--i:2"><p class="tag">HOJE · VISITANTE EM LISBOA</p>
+    <div class="k" style="--j:0"><span>Preço</span><span>R$ 69,00</span></div>
+    <div class="k" style="--j:1"><span>Pagamento</span><span>ou 6x sem juros · 5% OFF no PIX</span></div>
+    <div class="k" style="--j:2"><span>Idioma</span><span>inglês misturado com português</span></div>
+    <div class="k" style="--j:3"><span>Entrega</span><span>"Frete grátis" pensado para o Brasil</span></div>
+    <p class="verdict bad2">✕ CARRINHO ABANDONADO</p>
+  </div>
+  <div class="flow rise" style="--i:3"><span></span><span></span><span></span><p>FASE 1<br>4 SEMANAS</p></div>
+  <div class="card cmp good glow rise" style="--i:4"><p class="tag g">DEPOIS DA FASE 1</p>
+    <div class="k" style="--j:0"><span>Preço</span><span>em euros, com IVA claro</span></div>
+    <div class="k" style="--j:1"><span>Pagamento</span><span>cartão · MB WAY · Multibanco · Bizum</span></div>
+    <div class="k" style="--j:2"><span>Idioma</span><span>PT-PT · ES · EN completos</span></div>
+    <div class="k" style="--j:3"><span>Entrega</span><span>prazo e custo para Portugal e Espanha</span></div>
+    <p class="verdict good2">✓ PRONTA PARA VENDER EM EUROS</p>
+  </div>
+</div>
+<p class="txt rise" style="--i:5;margin-top:24px">MB WAY e Multibanco fazem parte do dia a dia em Portugal; Bizum, na Espanha. O tráfego de 120 países já existe: a Fase 1 faz esse tráfego pagar.</p>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>04</span></div>
+</section>
+
+<!-- 5 · REGRAS DA UE -->
+<section id="regras">
+<div class="grid"></div>
+<p class="eyebrow rise">Vender cosméticos na União Europeia</p>
+<h2 class="rise" style="--i:1">A Europa tem regras próprias. <em>Quem não conhece, não vende.</em></h2>
+<div class="rules ruleseq" style="margin-top:34px">
+  <div class="card" style="--j:0"><p class="tag">01 <i class="ck">✓</i></p><h3>Pessoa Responsável</h3><p>Todo cosmético vendido na UE precisa de uma pessoa ou empresa responsável estabelecida lá (Regulamento CE 1223/2009).</p></div>
+  <div class="card" style="--j:1"><p class="tag">02 <i class="ck">✓</i></p><h3>Notificação CPNP</h3><p>Cada produto é notificado no portal europeu antes de ser posto à venda.</p></div>
+  <div class="card" style="--j:2"><p class="tag">03 <i class="ck">✓</i></p><h3>Dossiê e segurança</h3><p>Ficha de informação do produto com avaliação de segurança assinada por um especialista.</p></div>
+  <div class="card" style="--j:3"><p class="tag">04 <i class="ck">✓</i></p><h3>Rótulo local</h3><p>Informações obrigatórias no idioma de cada país: português de Portugal, espanhol.</p></div>
+</div>
+<div class="card spf hot rise" style="--i:7"><p class="from">FPS 99</p><p class="to flick">→ 50+</p><p class="txt" style="font-size:23px;max-width:1080px">Na UE, a proteção solar é indicada no rótulo até "50+" (Recomendação 2006/647/CE). A linha Make Stick FPS 99 precisa de um rótulo europeu próprio. <b style="color:var(--cyan)">O nosso copiloto regulatório de IA monta o checklist de cada produto; especialistas parceiros validam.</b></p></div>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>05</span></div>
+</section>
+
+<!-- 6 · PORTUGAL E ESPANHA -->
+<section id="mercados" style="flex-direction:row;gap:56px;align-items:center">
+<div class="grid"></div>
+<div class="col" style="flex:none;width:860px;gap:14px;position:relative">
+  <p class="eyebrow rise">Por onde começar</p>
+  <h2 class="rise" style="--i:1">Portugal para entrar. <em>Espanha para crescer.</em></h2>
+  <img class="rota rise" style="--i:2" src="img/rota.gif" width="860" alt="Rota animada do Rio de Janeiro para Lisboa, Porto, Madri e Barcelona">
+</div>
+<div class="col" style="flex:1;gap:26px;position:relative">
+  <div class="card mk hot rise" style="--i:3;min-height:0"><p class="tag g">PORTUGAL · PRIMEIRO</p><h3>Mesma língua, público pronto</h3><ul class="col" style="gap:12px">
+    <li>Os brasileiros são a maior comunidade estrangeira em Portugal (AIMA)</li>
+    <li>Lisboa, Cascais e Algarve: praia, turismo e lojas de conceito</li>
+    <li>Base para notificar os produtos e operar toda a UE</li></ul></div>
+  <div class="card mk rise" style="--i:4;min-height:0"><p class="tag">ESPANHA · EM SEGUIDA</p><h3>Escala e cultura de praia</h3><ul class="col" style="gap:12px">
+    <li>Madri, Barcelona, Valência e Málaga</li>
+    <li>Site em espanhol e Bizum no checkout</li>
+    <li>Nossa base em Plasencia acompanha de perto</li></ul></div>
+</div>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>06</span></div>
+</section>
+
+<!-- 7 · PLANO EM FASES -->
+<section id="roteiro" style="padding-top:96px;gap:18px">
+<div class="grid"></div>
+<p class="eyebrow cy rise">O plano · prontidão em fases</p>
+<h2 class="rise" style="--i:1;font-size:64px;max-width:1660px">Em 4 semanas, a loja pronta em euros. <em>Em 6 meses, tudo preparado para a Europa.</em></h2>
+<div class="track rise" style="--i:2"><div class="fill"></div><div class="comet"></div><span style="left:0"></span><span style="left:33.3%"></span><span style="left:66.6%"></span><span style="left:100%" class="end"></span></div>
+<div class="plan">
+  <div class="ph card ai" style="--p:0"><p class="wk">FASE 1 · SEMANAS 1–4</p><h3>Loja pronta para a Europa</h3>
+    <ul class="dl"><li style="--j:0">PT-PT, ES e EN completos, sem português misturado</li><li style="--j:1">Euros, MB WAY, Multibanco e Bizum</li><li style="--j:2">Frete, políticas e SEO para Portugal e Espanha</li></ul>
+    <p class="ia">FERRAMENTAS DE IA</p><div class="aic"><span>⚡ Vendedora IA</span><span>⚡ Fábrica de conteúdo</span></div>
+    <p class="goal"><b>ENTREGA</b> loja 100% em euros e 3 idiomas</p></div>
+  <div class="ph card ai" style="--p:1"><p class="wk">FASE 2 · MESES 2–3</p><h3>Ferramentas de IA e medição</h3>
+    <ul class="dl"><li style="--j:0">Google e Meta configurados para Lisboa, Porto, Madri e Barcelona</li><li style="--j:1">Recuperação de carrinho no idioma certo</li><li style="--j:2">Relatório semanal por país</li></ul>
+    <p class="ia">FERRAMENTAS DE IA</p><div class="aic"><span>⚡ Recuperação de carrinho</span><span>⚡ Painel da CEO</span></div>
+    <p class="goal"><b>ENTREGA</b> cada visita medida por país</p></div>
+  <div class="ph card ai" style="--p:2"><p class="wk">FASE 3 · MESES 3–6</p><h3>Documentação e conformidade UE</h3>
+    <ul class="dl"><li style="--j:0">Checklist regulatório e rótulos (FPS 50+)</li><li style="--j:1">Área B2B para distribuidores e lojas</li><li style="--j:2">Contato com parceiros jurídicos e contábeis</li></ul>
+    <p class="ia">FERRAMENTAS DE IA</p><div class="aic"><span>⚡ Copiloto regulatório</span><span>⚡ Radar de distribuidores</span></div>
+    <p class="goal"><b>ENTREGA</b> dossiê de cada produto pronto</p></div>
+  <div class="ph card hot" style="--p:3"><p class="wk g">FASE 4 · CONTÍNUO</p><h3>Monitoramento</h3>
+    <ul class="dl"><li style="--j:0">Loja e ferramentas monitoradas todos os dias</li><li style="--j:1">SEO e conteúdo atualizados em 3 idiomas</li><li style="--j:2">Os 6 agentes de IA operando juntos</li></ul>
+    <p class="ia g">OPERAÇÃO COMPLETA</p><div class="aic g"><span>⚡ 6 agentes de IA</span></div>
+    <p class="goal"><b>ENTREGA</b> plataformas 100% todos os meses</p></div>
+</div>
+<div class="footer"><span>NOSSO PAPEL: LOJA, PLATAFORMAS E FERRAMENTAS 100% · A ESTRATÉGIA COMERCIAL É DA MARCA</span><span>07</span></div>
+</section>
+
+<!-- 8 · DEMO -->
+<section id="demo" style="flex-direction:row;gap:80px;align-items:flex-start">
+<div class="grid"></div>
+<div class="col" style="flex:1;gap:24px;position:relative">
+  <p class="eyebrow cy rise">Prévia · Vendedora IA</p>
+  <h2 class="rise" style="--i:1">22h40 em Lisboa. <em>A equipe dormindo. A loja vendendo.</em></h2>
+  <p class="lead rise" style="--i:2;font-size:27px">Atende no site e no WhatsApp, em português de Portugal, espanhol ou inglês, com o catálogo e as regras da loja.</p>
+  <ul class="chk col rise" style="--i:3;gap:12px;margin-top:6px">
+    <li>Respondeu na hora, no tom da marca</li>
+    <li>Recomendou o tom certo do produto</li>
+    <li>Informou pagamento local e prazo antes de pagar</li>
+    <li>Fechou a venda em euros e registrou a cliente</li>
+    <li>Passa para a equipe quando o assunto pede uma pessoa</li>
+  </ul>
+  <div class="card ai leadcard rise" style="animation-delay:6.8s;gap:2px;max-width:760px">
+    <p class="tag" style="margin-bottom:6px">CLIENTE NOVA · PORTUGAL</p>
+    <div class="k"><span>Cidade</span><span>Lisboa</span></div>
+    <div class="k"><span>Produto</span><span>Stick Multifuncional · tom 30</span></div>
+    <div class="k" style="border:0"><span>Pagamento</span><span>MB WAY · em euros</span></div>
+  </div>
+</div>
+<div class="phone rise" style="--i:2;margin-top:0">
+  <div class="top"><div class="av">Á</div><div><b>Águas de Ipanema</b><small>● IA ativa · 22:40 Lisboa</small></div></div>
+  <div class="msg u rise" style="animation-delay:.6s">Olá! Estou em Lisboa. Enviam o stick com cor para Portugal?</div>
+  <div class="typing"><i></i><i></i><i></i></div>
+  <div class="msg a rise" style="animation-delay:2.2s">Olá! Enviamos, sim. O Stick Multifuncional tem 6 tons. Diga-me o seu tom de pele e recomendo o ideal.</div>
+  <div class="msg u rise" style="animation-delay:3.6s">Pele morena clara. E posso pagar com MB WAY?</div>
+  <div class="msg a rise" style="animation-delay:4.9s">O tom 30 é o mais indicado. Pode pagar com MB WAY ou cartão, e o prazo de entrega aparece antes de confirmar. Deixei-o no carrinho.</div>
+  <p class="done rise" style="animation-delay:6.2s">✓ Venda concluída em euros · ✓ Cliente no CRM</p>
+</div>
+<div class="footer"><span>CONVERSA ILUSTRATIVA · PREÇOS E PRAZOS SÃO DEFINIDOS NA FASE 1</span><span>08</span></div>
+</section>
+
+<!-- 9 · QUEM SOMOS -->
+<section id="quem">
+<div class="grid"></div>
+<p class="eyebrow rise">Quem somos</p>
+<h2 class="rise" style="--i:1">Alves Limited Group. <em>A ponte entre o Brasil e a Europa.</em></h2>
+<p class="lead rise" style="--i:2;max-width:1500px;font-size:29px">Brasileiros que viveram a imigração, o estudo e o esporte no exterior. Bases em Plasencia (Espanha) e São Paulo, com parceiros em Lisboa.</p>
+<div class="row rise" style="--i:3;gap:0;margin-top:6px">
+  <div style="flex:1"><p class="num" style="font-size:80px" data-count="4">4</p><p class="txt">marcas ativas</p></div>
+  <div style="flex:1"><p class="num" style="font-size:80px" data-count="10" data-suffix="+">10+</p><p class="txt">países atendidos</p></div>
+  <div style="flex:1"><p class="num" style="font-size:80px" data-count="200" data-suffix="+">200+</p><p class="txt">pessoas atendidas</p></div>
+  <div style="flex:1"><p class="num" style="font-size:80px" data-count="8" data-suffix=" anos">8 anos</p><p class="txt">de experiência somada</p></div>
+</div>
+<div class="row" style="margin-top:4px">
+  <div class="brand rise" style="--i:4;--c:#c9a84c"><h3>A·Connect</h3><p class="txt" style="font-size:20px">Internacionalização, sites e IA para empresas</p></div>
+  <div class="brand rise" style="--i:5;--c:#3db87a"><h3>Vivir Sin Fronteras</h3><p class="txt" style="font-size:20px">Vistos, residência e cidadania na Espanha</p></div>
+  <div class="brand rise" style="--i:6;--c:#4a7fc9"><h3>Study Abroad</h3><p class="txt" style="font-size:20px">Universidades em 8 países, da Europa à América do Norte</p></div>
+  <div class="brand rise" style="--i:7;--c:#f56f00"><h3>ProPath</h3><p class="txt" style="font-size:20px">Atletas e camps do Chelsea FC e do Liverpool FC</p></div>
+</div>
+<div class="row rise" style="--i:8;gap:64px;margin-top:44px">
+  <div class="person"><img src="../../apresentacao/img/thais.jpg" alt=""><p><strong>Thaís Alves</strong>Operações · imigração</p></div>
+  <div class="person"><img src="../../apresentacao/img/joyce.jpg" alt=""><p><strong>Joyce Alves</strong>Jurídico · advogada internacional</p></div>
+  <div class="person"><img src="../../apresentacao/img/lucas.jpg" alt=""><p><strong>Lucas Alves</strong>Cofundador · seu contato</p></div>
+</div>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>09</span></div>
+</section>
+
+<!-- 10 · PORTFÓLIO · ECOSSISTEMA -->
+<section id="portfolio" style="padding-top:84px;gap:14px">
+<div class="grid"></div>
+<p class="eyebrow rise">Portfólio · o ecossistema</p>
+<h2 class="rise" style="--i:1;font-size:60px">Não mostramos promessas. <em>Mostramos o que está no ar.</em></h2>
+<div class="kpis rise" style="--i:2"><span><b>5</b> sites</span><span><b>3</b> idiomas · PT · ES · EN</span><span><b>26</b> páginas no ar</span><span><b>100%</b> pensado para o celular</span></div>
+<div class="phones"><div class="pcol rise" style="--i:3;--c:#d4b25a"><div class="iphone" style="--w:214px;--h:452px"><div class="island"></div><div class="screen"><img src="img/m-grupo.jpg" alt="Site do Alves Limited Group" style="--d:26s;--dl:-0s"></div><p class="purl">alveslimitedgroup.com</p></div><h4>Alves Limited Group</h4><ul class="pts"><li>Porta de entrada para as 4 marcas</li><li>PT, ES e EN, guias que ranqueiam no Google</li><li>Cookies conforme o RGPD</li></ul></div><div class="pcol rise" style="--i:4;--c:#C8102E"><div class="iphone" style="--w:214px;--h:452px"><div class="island"></div><div class="screen"><img src="img/m-vsf.jpg" alt="Site da Vivir Sin Fronteras" style="--d:28s;--dl:-9s"></div><p class="purl">/vsf</p></div><h4>Vivir Sin Fronteras</h4><ul class="pts"><li>Cidadania, vistos, Regularização 2026, CAP</li><li>Apoio da Xunta de Galicia, cofinanciado pela UE</li><li>Diagnóstico grátis e WhatsApp</li></ul></div><div class="pcol rise" style="--i:5;--c:#f56f00"><div class="iphone" style="--w:214px;--h:452px"><div class="island"></div><div class="screen"><img src="img/m-propath.jpg" alt="Site da ProPath" style="--d:30s;--dl:-4s"></div><p class="purl">/propath</p></div><h4>ProPath</h4><ul class="pts"><li>Agente oficial Nike Sports Camps UK 2027</li><li>Camps do Chelsea FC e do Liverpool FC</li><li>Pré-temporada e gestão de atletas</li></ul></div><div class="pcol rise" style="--i:6;--c:#4a7fc9"><div class="iphone" style="--w:214px;--h:452px"><div class="island"></div><div class="screen"><img src="img/m-estudar.jpg" alt="Site do Study Abroad" style="--d:26s;--dl:-14s"></div><p class="purl">/estudar</p></div><h4>Study Abroad</h4><ul class="pts"><li>Universidades na Europa, Reino Unido e EUA</li><li>1 a 6 candidaturas, do curso ao visto</li><li>Versão em português europeu</li></ul></div><div class="pcol rise" style="--i:7;--c:#c9a84c"><div class="iphone" style="--w:214px;--h:452px"><div class="island"></div><div class="screen"><img src="img/m-connect.jpg" alt="Site da A·Connect" style="--d:24s;--dl:-7s"></div><p class="purl">/connect</p></div><h4>A·Connect</h4><ul class="pts"><li>Internacionalização Brasil ↔ Portugal e Espanha</li><li>Sites com SEO, AEO, GEO e IA</li><li>Parceiros, patrocinadores e investidores</li></ul></div></div>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>10</span></div>
+</section>
+
+<!-- 11 · PORTFÓLIO · CHAMA INTELIGENTE -->
+<section id="chama" style="flex-direction:row;gap:56px;align-items:center">
+<div class="grid"></div>
+<div class="duo rise">
+  <div class="shot"><div class="bar3"><i></i><i></i><i></i>chamainteligente.com</div><img src="img/chama.jpg" alt="Site da Chama Inteligente no computador"></div>
+  <div class="iphone" style="--w:270px;--h:584px"><div class="island"></div><div class="screen"><img src="img/m-chama.jpg" alt="Site da Chama Inteligente no celular" style="--d:22s;--dl:-0s"></div><p class="purl">chamainteligente.com</p></div>
+</div>
+<div class="col" style="flex:1;gap:22px;position:relative">
+  <p class="eyebrow rise">Portfólio · parceira em Lisboa</p>
+  <h2 class="rise" style="--i:1;font-size:62px">Quando o projeto pede código, <em>a engenharia está em Lisboa.</em></h2>
+  <ul class="pts big rise" style="--i:2">
+    <li><b>Conceito e site</b> desenhados com a nossa participação, do posicionamento ao texto</li>
+    <li><b>Software sob medida</b>: "o seu próprio departamento de engenharia", com IA</li>
+    <li><b>Prova no mundo real</b>: uma fábrica de 88 pessoas em Toronto funciona com software deles</li>
+    <li><b>Formação em IA</b> para equipas e lideranças</li>
+  </ul>
+  <div class="card hot rise" style="--i:3;padding:26px 30px"><p class="tag g">PARA A ÁGUAS DE IPANEMA</p><p class="txt" style="font-size:23px;color:var(--cream)">Assistente de IA treinado no catálogo, integrações da loja em euros e automações de pós-venda, feitos por quem está do lado de cá do oceano.</p></div>
+</div>
+<div class="footer"><span>ÁGUAS DE IPANEMA × ALVES LIMITED GROUP</span><span>11</span></div>
+</section>
+
+<!-- 12 · MOTOR DE IA -->
+<section id="motor" style="padding-top:90px">
+<div class="grid"></div>
+<p class="eyebrow cy rise">Nossa expertise · IA e automação</p>
+<h2 class="rise" style="--i:1">Uma operação europeia <em>que não dorme.</em></h2>
+<div class="engine fadein" style="--i:2;flex:none">
+  <svg viewBox="0 0 1664 560" width="1664" height="560">
+    <defs><linearGradient id="gi2" x1="0" x2="1"><stop offset="0" stop-color="#5fd4ff" stop-opacity=".15"/><stop offset="1" stop-color="#5fd4ff" stop-opacity=".75"/></linearGradient>
+    <linearGradient id="go2" x1="0" x2="1"><stop offset="0" stop-color="#d4b25a" stop-opacity=".75"/><stop offset="1" stop-color="#d4b25a" stop-opacity=".2"/></linearGradient></defs>
+    <g fill="none" stroke-width="2"><path id="ai0" d="M400 42 C520 42,520 280,632 280" stroke="url(#gi2)"/><path id="ai1" d="M400 161 C520 161,520 280,632 280" stroke="url(#gi2)"/><path id="ai2" d="M400 280 C520 280,520 280,632 280" stroke="url(#gi2)"/><path id="ai3" d="M400 399 C520 399,520 280,632 280" stroke="url(#gi2)"/><path id="ai4" d="M400 518 C520 518,520 280,632 280" stroke="url(#gi2)"/><path id="ao0" d="M1032 280 C1144 280,1144 42,1264 42" stroke="url(#go2)"/><path id="ao1" d="M1032 280 C1144 280,1144 161,1264 161" stroke="url(#go2)"/><path id="ao2" d="M1032 280 C1144 280,1144 280,1264 280" stroke="url(#go2)"/><path id="ao3" d="M1032 280 C1144 280,1144 399,1264 399" stroke="url(#go2)"/><path id="ao4" d="M1032 280 C1144 280,1144 518,1264 518" stroke="url(#go2)"/></g>
+    <g fill="#5fd4ff"><circle r="5"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-0.00s"><mpath href="#ai0"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-1.00s"><mpath href="#ai0"/></animateMotion></circle><circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-0.37s"><mpath href="#ai1"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-1.37s"><mpath href="#ai1"/></animateMotion></circle><circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.74s"><mpath href="#ai2"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-1.74s"><mpath href="#ai2"/></animateMotion></circle><circle r="5"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-1.11s"><mpath href="#ai3"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-2.11s"><mpath href="#ai3"/></animateMotion></circle><circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-1.48s"><mpath href="#ai4"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-2.48s"><mpath href="#ai4"/></animateMotion></circle></g><g fill="#f2d98c"><circle r="5"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-0.20s"><mpath href="#ao0"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-1.20s"><mpath href="#ao0"/></animateMotion></circle><circle r="5"><animateMotion dur="2.3000000000000003s" repeatCount="indefinite" begin="-0.61s"><mpath href="#ao1"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.3000000000000003s" repeatCount="indefinite" begin="-1.61s"><mpath href="#ao1"/></animateMotion></circle><circle r="5"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-1.02s"><mpath href="#ao2"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-2.02s"><mpath href="#ao2"/></animateMotion></circle><circle r="5"><animateMotion dur="2.3000000000000003s" repeatCount="indefinite" begin="-1.43s"><mpath href="#ao3"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.3000000000000003s" repeatCount="indefinite" begin="-2.43s"><mpath href="#ao3"/></animateMotion></circle><circle r="5"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-1.84s"><mpath href="#ao4"/></animateMotion></circle><circle r="3" opacity=".6"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-2.84s"><mpath href="#ao4"/></animateMotion></circle></g>
+  </svg>
+  <div class="node rise" style="--i:3;left:0;top:0px"><i>WEB</i>Loja em PT-PT, ES e EN</div><div class="node rise" style="--i:4;left:0;top:119px"><i>WA</i>WhatsApp e Instagram, 24/7</div><div class="node rise" style="--i:5;left:0;top:238px"><i>ADS</i>Google e Meta em Lisboa e Madri</div><div class="node rise" style="--i:6;left:0;top:357px"><i>B2B</i>Pedidos de distribuidores e lojas</div><div class="node rise" style="--i:7;left:0;top:476px"><i>UE</i>Catálogo, rótulos e regras da UE</div>
+  <div class="core rise" style="--i:8"><div class="ring"><span></span></div><h3>Cérebro Águas</h3><p>IA treinada no catálogo, no tom carioca da marca e nas regras de cada país</p></div>
+  <div class="node out rise" style="--i:9;left:1264px;top:0px"><i>01</i>Venda em euros, a qualquer hora</div><div class="node out rise" style="--i:10;left:1264px;top:119px"><i>02</i>Distribuidor qualificado e reunião marcada</div><div class="node out rise" style="--i:11;left:1264px;top:238px"><i>03</i>Carrinho abandonado recuperado</div><div class="node out rise" style="--i:12;left:1264px;top:357px"><i>04</i>Conteúdo e SEO em 3 idiomas, toda semana</div><div class="node out rise" style="--i:13;left:1264px;top:476px"><i>05</i>Painel: vendas e custo por país</div>
+</div>
+<div class="kpis sm rise" style="--i:14;margin-top:8px"><span><b>⚡</b> IA em produção nas nossas marcas</span><span><b>⌖</b> Plasencia + parceiros em Lisboa</span><span><b>§</b> Advogada internacional</span><span><b>1</b> só contato, do site ao distribuidor</span></div>
+<div class="footer"><span>A IA CUIDA DA VELOCIDADE · A SUA EQUIPE CUIDA DO QUE É HUMANO</span><span>12</span></div>
+</section>
+
+<!-- 13 · AGENTES + LOG -->
+<section id="agentes" style="padding-top:96px">
+<div class="grid"></div>
+<p class="eyebrow cy rise">O que entra em operação</p>
+<h2 class="rise" style="--i:1;font-size:64px">Seis agentes de IA. <em>Uma operação europeia inteira.</em></h2>
+<div class="row" style="gap:34px;margin-top:22px;align-items:stretch">
+  <div class="agents ag6"><div class="card ai ag rise" style="--i:2"><p class="n">01</p><h3>Vendedora IA</h3><p>Atende no site e no WhatsApp em 3 idiomas, recomenda tom e textura e fecha a venda em euros.</p></div><div class="card ai ag rise" style="--i:3"><p class="n">02</p><h3>Radar de distribuidores</h3><p>Ferramenta que mapeia perfumarias, concept stores e lojas de praia por país, para a equipe priorizar.</p></div><div class="card ai ag rise" style="--i:4"><p class="n">03</p><h3>Recuperação de carrinho</h3><p>Volta ao cliente no idioma e no canal certos, com o produto que ele deixou.</p></div><div class="card ai ag rise" style="--i:5"><p class="n">04</p><h3>Fábrica de conteúdo</h3><p>Produto, blog e e-mail em PT-PT, ES e EN, prontos para o Google e para o ChatGPT.</p></div><div class="card ai ag rise" style="--i:6"><p class="n">05</p><h3>Copiloto regulatório</h3><p>Checklist da UE por produto: rótulo, CPNP, FPS 50+. Validado por especialistas.</p></div><div class="card ai ag rise" style="--i:7"><p class="n">06</p><h3>Painel da CEO</h3><p>Vendas por país, custo por cliente e retorno dos anúncios. Resumo diário no WhatsApp.</p></div></div>
+  <div class="term rise" style="--i:4">
+    <div class="th"><span class="live"></span>OPERAÇÃO · ÁGUAS DE IPANEMA · EUROPA<span class="sim">SIMULAÇÃO</span></div>
+    <div class="tb"><div class="ln" style="--k:0"><span class="tm">22:41</span><span class="cy2">LIS</span><span class="ag2">vendedora</span><span class="tx">Stick com cor, tom 30 · pago com MB WAY</span><span class="ok">✓</span></div><div class="ln" style="--k:1"><span class="tm">22:43</span><span class="cy2">MAD</span><span class="ag2">distribuidores</span><span class="tx">perfumaria pede catálogo · score 86 · reunião qua 10h</span><span class="ok">✓</span></div><div class="ln" style="--k:2"><span class="tm">22:47</span><span class="cy2">BCN</span><span class="ag2">carrinho</span><span class="tx">lembrete em espanhol · compra concluída</span><span class="ok">✓</span></div><div class="ln" style="--k:3"><span class="tm">23:02</span><span class="cy2">OPO</span><span class="ag2">conteúdo</span><span class="tx">artigo “protetor com cor para a praia” publicado em PT-PT</span><span class="ok">✓</span></div><div class="ln" style="--k:4"><span class="tm">23:10</span><span class="cy2">UE</span><span class="ag2">regulatório</span><span class="tx">rótulo ES do Make Stick: “FPS 50+” · enviado para validação</span><span class="wt">…</span></div><div class="ln" style="--k:5"><span class="tm">23:58</span><span class="cy2">LIS</span><span class="ag2">vendedora</span><span class="tx">kit Doce Balanço · pago com cartão</span><span class="ok">✓</span></div><div class="ln" style="--k:6"><span class="tm">07:00</span><span class="cy2">CEO</span><span class="ag2">painel</span><span class="tx">resumo do dia enviado no WhatsApp da Kátia</span><span class="ok">✓</span></div><div class="ln cur" style="--k:7"><span class="tm">_</span></div></div>
+  </div>
+</div>
+<div class="footer"><span>INTEGRADO À LOJA, AO WHATSAPP E ÀS FERRAMENTAS QUE A MARCA JÁ USA</span><span>13</span></div>
+</section>
+
+<!-- 14 · PRÓXIMO PASSO -->
+<section id="contato" style="justify-content:space-between;padding:128px">
+<div class="grid"></div>
+<p class="eyebrow rise" style="position:relative">Próximo passo</p>
+<div class="col" style="gap:30px;position:relative">
+  <h2 class="rise" style="--i:1;font-size:96px;max-width:1180px">30 minutos. <em>A loja da Águas de Ipanema em euros, ao vivo.</em></h2>
+  <p class="lead rise" style="--i:2;max-width:1080px">Na conversa, mostramos como ficaria a loja para Portugal e Espanha e o mapa regulatório dos seus produtos, e definimos juntos o escopo da Fase 1.</p>
+  <div class="row rise" style="--i:3;gap:18px"><div class="card ai take"><p class="tag">VOCÊ LEVA</p><p>Prévia da loja para Portugal, em euros</p></div><div class="card ai take"><p class="tag">VOCÊ LEVA</p><p>O mapa regulatório dos seus produtos</p></div><div class="card ai take"><p class="tag">VOCÊ LEVA</p><p>Escopo e prazo da Fase 1</p></div></div>
+  <a class="wa glow2 rise" style="--i:4" href="https://wa.me/351930637401?text=Ol%C3%A1%20Lucas%2C%20vi%20a%20proposta%20para%20a%20%C3%81guas%20de%20Ipanema%20e%20quero%20conversar." target="_blank" rel="noopener">Falar no WhatsApp →</a>
+</div>
+<div class="row rise" style="--i:4;gap:120px;position:relative">
+  <div class="col" style="gap:6px"><p class="tag g">CONTATO DIRETO</p><p style="font-size:30px;font-weight:600">Lucas Alves</p><p class="txt">Cofundador · lucas@alveslimitedgroup.com</p><p class="txt">+351 930 637 401</p></div>
+  <div class="col" style="gap:6px"><p class="tag g">ONDE NOS ENCONTRAR</p><p style="font-size:30px;font-weight:600">alveslimitedgroup.com</p><p class="txt">linkedin.com/company/alves-limited-group</p><p class="txt">Plasencia · São Paulo</p></div>
+</div>
+<svg class="dial fadein" viewBox="0 0 520 520" aria-hidden="true"><circle cx="260" cy="260" r="220" class="d0"/><circle cx="260" cy="260" r="220" class="d1"/><circle cx="260" cy="260" r="180" class="d2"/><text x="260" y="262" class="dn">30</text><text x="260" y="340" class="dm">MINUTOS</text></svg>
+<div class="footer" style="bottom:56px"><span>PREPARADO EXCLUSIVAMENTE PARA A ÁGUAS DE IPANEMA</span><span>14</span></div>
+</section>
+
+</div>
+<div id="bar"></div><div id="nav"><button id="prev" aria-label="Anterior">‹</button><span id="count"></span><button id="next" aria-label="Seguinte">›</button><button id="fs" aria-label="Tela cheia">⛶</button></div>
+<script>
+const P=location.search.includes('print');if(P)document.body.classList.add('print');
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+function fit(){if(P)return;const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('count').textContent=(i+1)+' / '+S.length;document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')document.getElementById('fs').click()});
+document.getElementById('next').onclick=()=>go(i+1);document.getElementById('prev').onclick=()=>go(i-1);
+document.getElementById('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(i+(d<0?1:-1));x0=null});
+fit();if(!P)go((parseInt(location.hash.slice(1))||1)-1);
+</script><script>
+(function(){var P=location.search.indexOf('print')>-1;
+function run(s){s.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,suf=el.dataset.suffix||'';
+if(P){el.textContent=to+suf;return}el.textContent='0'+suf;var n=0,N=45;setTimeout(function(){var h=setInterval(function(){n++;var e=1-Math.pow(1-n/N,3);el.textContent=Math.round(to*e)+suf;if(n>=N)clearInterval(h)},33)},600)})}
+var S=document.querySelectorAll('#stage>section');
+if(P){S.forEach(run);return}
+var o=new MutationObserver(function(ms){ms.forEach(function(m){if(m.target.classList.contains('on'))run(m.target)})});
+S.forEach(function(s){o.observe(s,{attributes:true,attributeFilter:['class']});if(s.classList.contains('on'))run(s)})})();
+</script></body></html>

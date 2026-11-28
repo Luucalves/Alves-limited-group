@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) + Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    /* Nothing is stored until the visitor consents. */
+    gtag('consent','default',{
+      'ad_storage':'denied',
+      'ad_user_data':'denied',
+      'ad_personalization':'denied',
+      'analytics_storage':'denied',
+      'wait_for_update':500
+    });
+    /* Re-apply a previously saved choice before the tag fires. */
+    try{
+      var alc=JSON.parse(localStorage.getItem('al_consent')||'null');
+      if(alc&&alc.v===1){
+        gtag('consent','update',{
+          'ad_storage':alc.ad?'granted':'denied',
+          'ad_user_data':alc.ad?'granted':'denied',
+          'ad_personalization':alc.ad?'granted':'denied',
+          'analytics_storage':alc.analytics?'granted':'denied'
+        });
+      }
+    }catch(e){}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFYDNNH47N"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-WFYDNNH47N');
+  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Visto de Estudante para a Espanha: Requisitos, Prazos e Documentos</title>
+<meta name="description" content="Visto de estudante para a Espanha: os 4 passos, prazos reais, comprovação financeira e o erro de tradução que reprova processos. Por quem já passou por isso.">
+<link rel="canonical" href="https://alveslimitedgroup.com/visto-de-estudante-espanha">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vivir Sin Fronteras · Alves Limited">
+<meta property="og:title" content="Visto de Estudante para a Espanha: Requisitos, Prazos e Documentos">
+<meta property="og:description" content="54% dos vistos de longa duração que a Espanha concede a brasileiros são de estudo. Veja os 4 passos, os prazos reais e o erro de tradução que reprova processos.">
+<meta property="og:url" content="https://alveslimitedgroup.com/visto-de-estudante-espanha">
+<meta property="og:image" content="https://alveslimitedgroup.com/og-image.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://alveslimitedgroup.com/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Visto de Estudante para a Espanha: Requisitos, Prazos e Documentos",
+  "description": "Guia do visto de estudante espanhol para brasileiros: os 4 passos, prazos reais, documentos que travam o processo e o erro de tradução mais comum.",
+  "inLanguage": "pt-BR",
+  "author": {
+    "@type": "Organization",
+    "name": "Vivir Sin Fronteras",
+    "url": "https://alveslimitedgroup.com/vsf"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Alves Limited",
+    "url": "https://alveslimitedgroup.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://alveslimitedgroup.com/alves-mark-navy.png"
+    }
+  },
+  "mainEntityOfPage": "https://alveslimitedgroup.com/visto-de-estudante-espanha"
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Com visto de estudante na Espanha é possível trabalhar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, em determinados casos. Certas autorizações de estudo permitem trabalhar legalmente, dentro das condições estabelecidas pela legislação espanhola. Não é automático e não vale para toda autorização — por isso a escolha do curso e o tipo de autorização solicitada são decisivos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto tempo demora o visto de estudante para a Espanha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O visto solicitado no consulado espanhol no Brasil leva aproximadamente 2 meses. É o procedimento mais rápido entre os caminhos de residência na Espanha."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A tradução dos documentos pode ser feita por tradutor juramentado brasileiro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Os documentos destinados à Espanha precisam ser apostilados e traduzidos por tradutor juramentado habilitado na Espanha. Traduções feitas por tradutor juramentado brasileiro são uma das causas mais frequentes de atraso e recusa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto tempo leva a homologação de diploma na Espanha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A homologação de diploma leva aproximadamente 2 anos. É um processo separado do visto e deve ser iniciado com antecedência, pois é o prazo mais longo de todo o planejamento."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais são os passos do visto de estudante solicitado no Brasil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "São quatro, nesta ordem: 1) solicitação do visto no consulado espanhol; 2) empadronamiento, o registro no município onde vai morar; 3) obtenção do número de NIE; 4) emissão do TIE, o cartão físico de identificação de estrangeiro."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --gold:#c9a84c; --gold-dark:#a07830; --gold-tx:#8b6414;
+    --cream:#f0e9d6; --cream-2:#e8e0cc; --surface:#e2d9c4;
+    --navy:#0d1b2e; --navy-2:#132540;
+    --text:#0d1b2e; --muted:rgba(13,27,46,.86); --muted-2:rgba(13,27,46,.66);
+    --border:rgba(201,168,76,.35);
+    --serif:'Cormorant Garamond',Georgia,serif;
+    --sans:'Montserrat',system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--text);
+    font-family:var(--sans);font-weight:400;line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ---------- nav ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;background:rgba(240,233,214,.96);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--border);
+    padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .nav-logo svg{width:34px;height:34px;flex:none}
+  .nav-name{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--navy);line-height:1;letter-spacing:.06em}
+  .nav-sub{font-size:8px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-tx);margin-top:3px}
+  .nav-cta{
+    font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    background:var(--navy);color:var(--cream);text-decoration:none;
+    padding:11px 20px;border-radius:2px;white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--navy-2)}
+
+  /* ---------- layout ---------- */
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px}
+  header.hero{padding:56px 0 8px}
+  .crumb{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-tx);font-weight:600;margin:0 0 20px}
+  .crumb a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(139,100,20,.35)}
+  h1{
+    font-family:var(--serif);font-weight:700;font-size:clamp(34px,5.6vw,52px);
+    line-height:1.08;letter-spacing:-.012em;margin:0 0 20px;text-wrap:balance;
+  }
+  h1 em{font-style:normal;color:var(--gold-tx)}
+  .standfirst{font-size:19px;line-height:1.7;color:var(--muted);margin:0 0 26px}
+  .byline{
+    display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;
+    padding:18px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+    font-size:13px;color:var(--muted-2);margin-bottom:40px;
+  }
+  .byline b{color:var(--text);font-weight:600}
+
+  article{padding-bottom:20px}
+  h2{
+    font-family:var(--serif);font-weight:700;font-size:clamp(26px,3.6vw,34px);
+    line-height:1.15;margin:52px 0 16px;letter-spacing:-.008em;text-wrap:balance;
+  }
+  h3{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.25;margin:32px 0 10px}
+  p{margin:0 0 20px;font-size:17px}
+  p strong{font-weight:600}
+  a{color:var(--gold-tx)}
+
+  /* ---------- destaque ---------- */
+  .keypoint{
+    background:var(--surface);border-left:3px solid var(--gold);
+    padding:24px 26px;margin:32px 0;border-radius:2px;
+  }
+  .keypoint .kl{
+    font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--gold-tx);font-weight:600;display:block;margin-bottom:10px;
+  }
+  .keypoint p{margin:0;font-size:17px}
+  .keypoint p+p{margin-top:14px}
+
+  .stat{
+    text-align:center;padding:34px 24px;margin:36px 0;
+    background:var(--navy);color:var(--cream);border-radius:2px;
+  }
+  .stat .n{font-family:var(--serif);font-size:64px;font-weight:700;line-height:1;color:var(--gold)}
+  .stat .l{font-size:15px;line-height:1.6;color:rgba(240,233,214,.9);margin-top:12px;max-width:34ch;margin-inline:auto}
+
+  /* ---------- passos ---------- */
+  ol.steps{list-style:none;counter-reset:st;margin:28px 0 36px;padding:0}
+  ol.steps li{
+    counter-increment:st;position:relative;
+    padding:20px 0 20px 54px;border-bottom:1px solid var(--border);
+  }
+  ol.steps li::before{
+    content:counter(st,decimal-leading-zero);position:absolute;left:0;top:20px;
+    font-family:var(--serif);font-style:italic;
+    font-size:26px;color:var(--gold-dark);line-height:1.25;
+  }
+  ol.steps h3{margin:0 0 6px;font-size:21px}
+  ol.steps p{margin:0;font-size:16px;color:var(--muted)}
+
+  /* ---------- tabela ---------- */
+  .tablewrap{overflow-x:auto;margin:28px 0 36px;-webkit-overflow-scrolling:touch}
+  table{width:100%;border-collapse:collapse;font-size:16px;min-width:420px}
+  caption{
+    caption-side:bottom;text-align:left;font-size:13px;color:var(--muted-2);
+    padding-top:14px;line-height:1.6;
+  }
+  th{
+    text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--gold-tx);font-weight:600;padding:0 14px 12px 0;border-bottom:2px solid var(--gold);
+  }
+  td{padding:14px 14px 14px 0;border-bottom:1px solid var(--border);vertical-align:top}
+  td:last-child,th:last-child{padding-right:0}
+  .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  .hi{background:rgba(201,168,76,.14)}
+  .hi td{font-weight:600}
+
+  /* ---------- listas ---------- */
+  ul.plain{list-style:none;margin:20px 0 32px;padding:0}
+  ul.plain li{
+    position:relative;padding:13px 0 13px 26px;
+    border-bottom:1px solid var(--border);font-size:16.5px;line-height:1.75;
+  }
+  ul.plain li::before{
+    content:"—";position:absolute;left:0;top:13px;
+    color:var(--gold-dark);font-weight:600;line-height:1.75;
+  }
+  ul.plain li:last-child{border-bottom:0}
+  ul.plain b{font-weight:600}
+
+  /* ---------- faq ---------- */
+  .faq{margin:28px 0 40px}
+  .faq details{border-bottom:1px solid var(--border);padding:4px 0}
+  .faq summary{
+    font-family:var(--serif);font-size:20px;font-weight:600;cursor:pointer;
+    padding:16px 32px 16px 0;position:relative;list-style:none;line-height:1.35;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"+";position:absolute;right:4px;top:15px;font-size:24px;
+    color:var(--gold-dark);font-family:var(--sans);font-weight:300;
+  }
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{font-size:16.5px;margin:0 0 18px;color:var(--muted)}
+  .faq summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  /* ---------- cta ---------- */
+  .cta{
+    background:var(--navy);color:var(--cream);padding:44px 32px;
+    border-radius:2px;margin:52px 0 0;text-align:center;
+  }
+  .cta h2{color:#f4eede;margin:0 0 14px;font-size:clamp(25px,3.4vw,32px)}
+  .cta p{color:rgba(240,233,214,.9);font-size:17px;max-width:46ch;margin:0 auto 26px}
+  .cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{
+    display:inline-block;text-decoration:none;font-size:12px;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;padding:15px 28px;border-radius:2px;
+  }
+  .btn-primary{background:var(--gold);color:#151005}
+  .btn-primary:hover{background:#d9b85c}
+  .btn-ghost{border:1px solid rgba(240,233,214,.45);color:var(--cream)}
+  .btn-ghost:hover{background:rgba(240,233,214,.1)}
+
+  /* ---------- rodapé ---------- */
+  footer{
+    margin-top:64px;border-top:1px solid var(--border);
+    background:var(--cream-2);padding:40px 24px 32px;
+  }
+  .fwrap{max-width:760px;margin:0 auto}
+  .fwrap p{font-size:13.5px;color:var(--muted-2);margin:0 0 10px}
+  .fwrap a{color:var(--gold-tx)}
+  .flinks{display:flex;gap:8px 22px;flex-wrap:wrap;margin:0 0 20px;font-size:13px}
+  .rev{
+    font-size:12.5px;color:var(--muted-2);border-top:1px solid var(--border);
+    padding-top:16px;margin-top:6px;line-height:1.7;
+  }
+
+  @media (max-width:560px){
+    nav{padding:12px 18px}
+    .nav-cta{padding:10px 14px;font-size:10px;letter-spacing:.1em}
+    .wrap{padding:0 18px}
+    header.hero{padding:36px 0 4px}
+    .stat .n{font-size:52px}
+    .cta{padding:34px 22px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="/pt" aria-label="Alves Limited — página inicial">
+    <svg viewBox="100 105 195 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <line x1="115" y1="117" x2="285" y2="117" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="115" y1="128" x2="285" y2="128" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="127" y1="122" x2="127" y2="283" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="138" y1="122" x2="138" y2="274" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="130" y1="274" x2="175" y2="274" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="130" y1="285" x2="175" y2="285" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="200" y1="122" x2="200" y2="285" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="211" y1="122" x2="211" y2="285" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="267" y1="122" x2="267" y2="257" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <line x1="278" y1="122" x2="278" y2="257" stroke="#c9a84c" stroke-width="7" stroke-linecap="round"/>
+      <path d="M267 257 Q267 285 243 285 L222 285" stroke="#c9a84c" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M278 257 Q278 274 243 274 L222 274" stroke="#c9a84c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    </svg>
+    <span>
+      <span class="nav-name">Alves</span>
+      <span class="nav-sub" style="display:block">Limited</span>
+    </span>
+  </a>
+  <a class="nav-cta" href="https://wa.me/34662000361?text=Ol%C3%A1%2C%20li%20a%20p%C3%A1gina%20sobre%20visto%20de%20estudante%20para%20a%20Espanha%20e%20gostaria%20de%20falar%20com%20um%20especialista.">Falar com especialista</a>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <p class="crumb"><a href="/pt">Alves Limited</a> · <a href="/vsf">Vivir Sin Fronteras</a> · Visto de estudante</p>
+
+    <h1>Visto de estudante para a Espanha: <em>o que realmente trava o processo</em></h1>
+
+    <p class="standfirst">Mais da metade dos vistos de longa duração que a Espanha concede a brasileiros são para estudo. Ainda assim, a maioria dos processos atrasa pelos mesmos três motivos — e nenhum deles tem a ver com o mérito do candidato.</p>
+
+    <div class="byline">
+      <span>Por <b>Vivir Sin Fronteras</b>, marca do grupo Alves Limited</span>
+      <span>·</span>
+      <span>Plasencia, Espanha · São Paulo, Brasil</span>
+    </div>
+  </header>
+
+  <article>
+
+    <p>Quem planeja estudar na Espanha costuma gastar meses escolhendo a universidade e o curso, e só depois descobre que o visto tem exigências próprias — com prazos, formatos de documento e detalhes de tradução que não perdoam erro.</p>
+
+    <p>Esta página reúne o que vemos na prática: a ordem real dos passos, os prazos que costumam se cumprir, os documentos que mais reprovam processos e o mal-entendido mais comum sobre trabalhar durante os estudos.</p>
+
+    <div class="stat">
+      <div class="n">54%</div>
+      <div class="l">de todos os vistos de longa duração concedidos pela Espanha a brasileiros em 2025 foram vistos de estudo</div>
+    </div>
+
+    <h2>O mito que atrapalha mais gente</h2>
+
+    <div class="keypoint">
+      <span class="kl">Corrigindo um erro comum</span>
+      <p><strong>Muita gente acredita que estudar na Espanha significa não poder trabalhar. Isso não é exato.</strong></p>
+      <p>Determinadas autorizações de estudo <strong>permitem trabalhar legalmente</strong>, dentro das condições estabelecidas pela legislação espanhola. O que não existe é automatismo: depende do tipo de autorização solicitada e das condições do caso.</p>
+      <p>Por isso a escolha do curso e o entendimento da autorização correta são decisivos — e não um detalhe administrativo para resolver depois.</p>
+    </div>
+
+    <p>É o ponto em que mais vemos gente tomar uma decisão pior por informação incompleta: recusar uma oportunidade de estudo por acreditar que ficaria dois anos sem qualquer possibilidade de renda.</p>
+
+    <h2>Os quatro passos, na ordem</h2>
+
+    <p>Quando o pedido parte do Brasil, a sequência é esta. A ordem importa: cada etapa depende do documento gerado pela anterior.</p>
+
+    <ol class="steps">
+      <li>
+        <div>
+          <h3>Solicitação do visto no consulado espanhol</h3>
+          <p>Feita ainda no Brasil, no consulado da sua jurisdição. É aqui que entram a comprovação financeira e a comprovação de hospedagem.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Empadronamiento</h3>
+          <p>O registro no município onde você vai morar, já na Espanha. É o documento que prova onde você reside e destrava as etapas seguintes.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>Número de NIE</h3>
+          <p>O número de identificação de estrangeiro. É a sua identidade fiscal e administrativa no país — sem ele não se abre conta, não se assina contrato, não se formaliza matrícula.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>TIE — o cartão físico</h3>
+          <p>A Tarjeta de Identidad de Extranjero. É o documento que você efetivamente carrega e apresenta.</p>
+        </div>
+      </li>
+    </ol>
+
+    <h2>Os prazos reais</h2>
+
+    <p>Estes são os prazos que observamos na prática. Variam por consulado, por época do ano e pelo volume de processos — mas servem para planejar.</p>
+
+    <div class="tablewrap">
+      <table>
+        <caption>Prazos observados pela Vivir Sin Fronteras em processos de clientes. Não são prazos oficiais garantidos.</caption>
+        <thead>
+          <tr><th scope="col">Procedimento</th><th scope="col">Prazo aproximado</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hi"><td>Visto no consulado, no país de origem</td><td class="num">≈ 2 meses</td></tr>
+          <tr><td>Homologação de diploma</td><td class="num">≈ 2 anos</td></tr>
+          <tr><td>Solicitação de cidadania a partir do país de origem</td><td class="num">2 a 4 anos</td></tr>
+          <tr><td>Solicitação de cidadania já na Espanha</td><td class="num">1 a 3 anos</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="keypoint">
+      <span class="kl">O prazo que pega todo mundo</span>
+      <p><strong>A homologação de diploma leva cerca de dois anos.</strong> É o prazo mais longo de toda a lista e o menos comentado.</p>
+      <p>Se o plano envolve validar um diploma brasileiro na Espanha — para seguir estudando ou para exercer profissão regulamentada — esse processo precisa começar muito antes da mudança, não depois.</p>
+    </div>
+
+    <h2>Os três documentos que mais reprovam</h2>
+
+    <ul class="plain">
+      <li><b>Apostilamento e tradução.</b> Todo documento destinado à Espanha precisa ser apostilado e traduzido por tradutor juramentado <b>habilitado na Espanha</b>. Não basta tradutor juramentado brasileiro — e é aqui que a maioria erra.</li>
+      <li><b>Comprovação de renda.</b> Precisa demonstrar meios de subsistência no formato e no período que o consulado exige. Extrato solto costuma não bastar.</li>
+      <li><b>Estadia e hospedagem.</b> É preciso comprovar onde você vai morar, com documento aceito pelo consulado. Reserva provisória frequentemente não é suficiente.</li>
+    </ul>
+
+    <div class="keypoint">
+      <span class="kl">O detalhe que custa meses</span>
+      <p>A tradução juramentada precisa ser feita por profissional <strong>habilitado na Espanha</strong>, não no Brasil.</p>
+      <p>É um erro caro por ser invisível: a pessoa contrata tradutor juramentado no Brasil, paga, apostila, monta a pasta inteira — e só descobre o problema quando o processo volta. Aí são semanas perdidas e o custo da tradução de novo.</p>
+    </div>
+
+    <h2>Os dois erros mais comuns de todos</h2>
+
+    <p>Depois de acompanhar centenas de processos, os dois tropeços que mais aparecem não têm nada de sofisticado:</p>
+
+    <ul class="plain">
+      <li><b>Preenchimento do formulário errado.</b> Há mais de um formulário, e o correto depende da finalidade e do tipo de autorização. Preencher o errado significa recomeçar.</li>
+      <li><b>Pagamento de taxa incorreto.</b> Valor errado, taxa errada ou comprovante fora do padrão aceito. O processo não avança e o dinheiro não volta automaticamente.</li>
+    </ul>
+
+    <p>São erros banais com custo real — e são exatamente os que uma revisão antes do protocolo elimina.</p>
+
+    <h2>Os números de 2025</h2>
+
+    <p>Vale entender para onde o fluxo de brasileiros realmente vai. A Espanha expediu <strong>3.708 vistos de longa duração para brasileiros em 2025</strong>:</p>
+
+    <div class="tablewrap">
+      <table>
+        <caption>Fonte: Observatório Permanente de Imigração, governo espanhol — vistos de longa duração expedidos a brasileiros, 2025. H = homens, M = mulheres.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Finalidade</th>
+            <th scope="col">Total</th>
+            <th scope="col">H</th>
+            <th scope="col">M</th>
+            <th scope="col">%</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="hi"><td>Estudos</td><td class="num">2.003</td><td class="num">759</td><td class="num">1.244</td><td class="num">54,0%</td></tr>
+          <tr><td>Residência e trabalho</td><td class="num">1.004</td><td class="num">682</td><td class="num">322</td><td class="num">27,1%</td></tr>
+          <tr><td>Motivos familiares</td><td class="num">457</td><td class="num">167</td><td class="num">290</td><td class="num">12,3%</td></tr>
+          <tr><td>Residência</td><td class="num">228</td><td class="num">104</td><td class="num">124</td><td class="num">6,1%</td></tr>
+          <tr><td>Outros</td><td class="num">16</td><td class="num">8</td><td class="num">8</td><td class="num">0,4%</td></tr>
+          <tr><td><b>Total</b></td><td class="num"><b>3.708</b></td><td class="num"><b>1.720</b></td><td class="num"><b>1.988</b></td><td class="num"><b>100%</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Três leituras que importam para quem está planejando:</p>
+
+    <ul class="plain">
+      <li><b>Mais da metade é estudo.</b> O visto de estudante não é uma via secundária — é o principal caminho de entrada legal de brasileiros na Espanha.</li>
+      <li><b>Mais mulheres que homens.</b> 1.988 contra 1.720 no total. Em estudos a diferença é grande: 1.244 mulheres contra 759 homens. Em residência e trabalho, inverte-se — mais que o dobro de homens.</li>
+      <li><b>O total real é maior.</b> São vistos <em>expedidos</em>, não pessoas que entraram. Quem entra como turista e se regulariza já dentro da Espanha não aparece nesse número.</li>
+    </ul>
+
+    <p>Em 2024 foram 3.902 vistos, o que representa uma queda de cerca de 5% em 2025.</p>
+
+    <h2>Perguntas frequentes</h2>
+
+    <div class="faq">
+      <details>
+        <summary>Com visto de estudante é possível trabalhar na Espanha?</summary>
+        <p>Sim, em determinados casos. Certas autorizações de estudo permitem trabalhar legalmente, dentro das condições estabelecidas pela legislação espanhola. Não é automático e não vale para toda autorização — a escolha do curso e o tipo de autorização solicitada são decisivos.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo demora o visto de estudante?</summary>
+        <p>O visto solicitado no consulado espanhol no Brasil leva aproximadamente 2 meses. É o procedimento mais rápido entre os caminhos de residência na Espanha.</p>
+      </details>
+      <details>
+        <summary>Posso usar tradutor juramentado brasileiro?</summary>
+        <p>Não. Os documentos destinados à Espanha precisam ser apostilados e traduzidos por tradutor juramentado habilitado na Espanha. Tradução feita no Brasil é uma das causas mais frequentes de atraso e recusa.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo leva a homologação de diploma?</summary>
+        <p>Aproximadamente 2 anos. É um processo separado do visto e precisa começar com bastante antecedência — é o prazo mais longo de todo o planejamento.</p>
+      </details>
+      <details>
+        <summary>E se eu já estiver na Espanha?</summary>
+        <p>Existem caminhos de regularização a partir de dentro do país, com requisitos e prazos próprios. A solicitação de cidadania já na Espanha, por exemplo, leva de 1 a 3 anos, contra 2 a 4 anos quando feita a partir do país de origem.</p>
+      </details>
+    </div>
+
+    <h2>Quem escreveu isto</h2>
+
+    <p>A <a href="/vsf">Vivir Sin Fronteras</a> é a marca de imigração e mobilidade acadêmica do grupo <a href="/pt">Alves Limited</a>, com base em Plasencia, na Espanha, e em São Paulo.</p>
+
+    <p>A Thaís Alves, cofundadora responsável pela operação, deixou o Brasil e passou por cada etapa deste processo — documentação, burocracia, adaptação, moradia e saúde — antes de ter licença oficial espanhola para consultoria de vistos e cidadania. A dificuldade que ela mais cita da própria experiência não foi o mérito de nenhum requisito: foi <strong>não entender os termos jurídicos e o procedimento</strong>.</p>
+
+    <p>É por isso que esta página existe em português claro, e não no vocabulário do formulário.</p>
+
+    <div class="cta">
+      <h2>Quer saber qual caminho serve ao seu caso?</h2>
+      <p>Uma conversa de 30 minutos para entender o seu objetivo, o prazo possível e os documentos que você já tem.</p>
+      <div class="cta-btns">
+        <a class="btn btn-primary" href="https://wa.me/34662000361?text=Ol%C3%A1%2C%20li%20a%20p%C3%A1gina%20sobre%20visto%20de%20estudante%20para%20a%20Espanha%20e%20gostaria%20de%20falar%20com%20um%20especialista.">Falar no WhatsApp</a>
+        <a class="btn btn-ghost" href="mailto:contact@alveslimitedgroup.com?subject=Visto%20de%20estudante%20para%20a%20Espanha">Enviar e-mail</a>
+      </div>
+    </div>
+
+  </article>
+</div>
+
+<footer>
+  <div class="fwrap">
+    <div class="flinks">
+      <a href="/pt">Alves Limited</a>
+      <a href="/vsf">Vivir Sin Fronteras</a>
+      <a href="/propath">ProPath</a>
+      <a href="/connect">A·Connect</a>
+      <a href="/privacidade">Política de privacidade</a>
+    </div>
+    <p>contact@alveslimitedgroup.com · +34 662 000 361</p>
+    <p>Plasencia, Espanha · São Paulo, Brasil</p>
+    <p class="rev">Esta página tem caráter informativo e não substitui orientação jurídica sobre o seu caso concreto. Prazos e requisitos podem mudar conforme a legislação espanhola e o consulado responsável. Última revisão: setembro de 2026.</p>
+  </div>
+</footer>
+
+<!-- Cookie consent (GDPR / ePrivacy) -->
+<style>
+#alcc{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#0d1117;color:#e6e8ea;
+ border-top:1px solid rgba(255,255,255,.14);padding:20px 22px;display:none;
+ box-shadow:0 -10px 34px rgba(0,0,0,.4);--alcc-accent:#b8860b}
+#alcc.alcc-show{display:block}
+#alcc .alcc-in{max-width:1100px;margin:0 auto;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+#alcc p{font-size:13px;line-height:1.6;margin:0;flex:1 1 400px;color:#c8ccd2;font-weight:300}
+#alcc .alcc-btns{display:flex;gap:10px;flex-wrap:wrap}
+#alcc button{font-family:inherit;font-size:12.5px;font-weight:500;padding:11px 20px;border-radius:3px;
+ cursor:pointer;border:1px solid rgba(255,255,255,.28);background:transparent;color:#fff;letter-spacing:.02em}
+#alcc button:hover{border-color:rgba(255,255,255,.6)}
+#alcc button.alcc-yes{background:var(--alcc-accent);border-color:var(--alcc-accent);color:#0d1117;font-weight:600}
+#alcc .alcc-prefs{flex:1 1 100%;display:none;gap:22px;padding-top:15px;margin-top:6px;
+ border-top:1px solid rgba(255,255,255,.1);flex-wrap:wrap;align-items:center}
+#alcc .alcc-prefs.alcc-show{display:flex}
+#alcc label{font-size:12.5px;display:flex;gap:8px;align-items:center;color:#c8ccd2;cursor:pointer}
+#alcc input[type=checkbox]{accent-color:var(--alcc-accent);width:15px;height:15px;cursor:pointer}
+.alcc-reopen{cursor:pointer;text-decoration:underline;opacity:.7;font-size:12px}
+@media(max-width:640px){#alcc .alcc-btns{width:100%}#alcc button{flex:1 1 auto}}
+</style>
+<div id="alcc" role="dialog" aria-live="polite" aria-label="Cookies">
+  <div class="alcc-in">
+    <p id="alcc-txt"></p>
+    <div class="alcc-btns">
+      <button type="button" class="alcc-yes" id="alcc-all"></button>
+      <button type="button" id="alcc-none"></button>
+      <button type="button" id="alcc-cust"></button>
+    </div>
+    <div class="alcc-prefs" id="alcc-prefs">
+      <label><input type="checkbox" id="alcc-an"><span id="alcc-an-l"></span></label>
+      <label><input type="checkbox" id="alcc-ad"><span id="alcc-ad-l"></span></label>
+      <button type="button" id="alcc-save"></button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  /* Privacy policy URL for each banner language. */
+  var PRIVACY_URLS={en:'/privacy',pt:'/privacidade',es:'/privacidad'};
+
+  var TX={
+    en:{txt:"We use cookies to understand how our site is used and to measure our advertising. Analytics and advertising cookies are only set if you accept. You can change your choice at any time.",
+        all:"Accept all",none:"Reject all",cust:"Customise",save:"Save choices",
+        an:"Analytics",ad:"Advertising",re:"Cookie settings",pp:"Privacy policy"},
+    pt:{txt:"Utilizamos cookies para perceber como o site é utilizado e para medir a nossa publicidade. Os cookies de análise e de publicidade só são ativados se os aceitares. Podes alterar a tua escolha a qualquer momento.",
+        all:"Aceitar tudo",none:"Rejeitar tudo",cust:"Personalizar",save:"Guardar escolhas",
+        an:"Análise",ad:"Publicidade",re:"Definições de cookies",pp:"Política de privacidade"},
+    es:{txt:"Utilizamos cookies para entender cómo se usa el sitio y para medir nuestra publicidad. Las cookies de análisis y publicidad solo se activan si las aceptas. Puedes cambiar tu elección en cualquier momento.",
+        all:"Aceptar todo",none:"Rechazar todo",cust:"Personalizar",save:"Guardar opciones",
+        an:"Análisis",ad:"Publicidad",re:"Configuración de cookies",pp:"Política de privacidad"}
+  };
+
+  var $=function(id){return document.getElementById(id);};
+  function lang(){var h=(document.documentElement.lang||'en').slice(0,2);return TX[h]?h:'en';}
+  function read(){try{var c=JSON.parse(localStorage.getItem('al_consent')||'null');return (c&&c.v===1)?c:null;}catch(e){return null;}}
+
+  function drop(){
+    /* Withdrawing consent must also remove cookies already set. */
+    document.cookie.split(';').forEach(function(c){
+      var n=c.split('=')[0].trim();
+      if(!/^_ga|^_gid|^_gcl/.test(n))return;
+      ['/',location.pathname].forEach(function(p){
+        document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path='+p;
+        document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path='+p+';domain='+location.hostname;
+        document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path='+p+';domain=.'+location.hostname;
+      });
+    });
+  }
+
+  function apply(an,ad){
+    try{localStorage.setItem('al_consent',JSON.stringify({v:1,analytics:!!an,ad:!!ad,ts:Date.now()}));}catch(e){}
+    if(!an&&!ad)drop();
+    if(typeof gtag==='function'){
+      gtag('consent','update',{
+        'analytics_storage':an?'granted':'denied',
+        'ad_storage':ad?'granted':'denied',
+        'ad_user_data':ad?'granted':'denied',
+        'ad_personalization':ad?'granted':'denied'
+      });
+    }
+    $('alcc').classList.remove('alcc-show');
+  }
+
+  function paint(){
+    var t=TX[lang()];
+    var link=' <a href="'+PRIVACY_URLS[lang()]+'" style="color:inherit">'+t.pp+'</a>.';
+    $('alcc-txt').innerHTML=t.txt+link;
+    $('alcc-all').textContent=t.all; $('alcc-none').textContent=t.none;
+    $('alcc-cust').textContent=t.cust; $('alcc-save').textContent=t.save;
+    $('alcc-an-l').textContent=t.an;  $('alcc-ad-l').textContent=t.ad;
+    var r=document.querySelector('.alcc-reopen'); if(r)r.textContent=t.re;
+  }
+
+  function open(){
+    var c=read();
+    $('alcc-an').checked=c?!!c.analytics:false;
+    $('alcc-ad').checked=c?!!c.ad:false;
+    paint();
+    $('alcc').classList.add('alcc-show');
+  }
+
+  document.addEventListener('DOMContentLoaded',function(){
+    /* "Cookie settings" link in the footer, so the choice can always be changed. */
+    var fs=document.querySelectorAll('footer'),f=fs[fs.length-1];
+    if(f){
+      var a=document.createElement('a');
+      a.className='alcc-reopen'; a.href='javascript:void(0)';
+      a.style.cssText='display:block;margin-top:14px;color:inherit';
+      a.onclick=function(){$('alcc-prefs').classList.add('alcc-show');open();};
+      f.appendChild(a);
+    }
+    paint();
+    if(!read())$('alcc').classList.add('alcc-show');
+
+    $('alcc-all').onclick=function(){apply(true,true);};
+    $('alcc-none').onclick=function(){apply(false,false);};
+    $('alcc-cust').onclick=function(){$('alcc-prefs').classList.toggle('alcc-show');};
+    $('alcc-save').onclick=function(){apply($('alcc-an').checked,$('alcc-ad').checked);};
+
+    /* Keep the banner in sync with the site's language switcher. */
+    if(typeof window.setLang==='function'){
+      var orig=window.setLang;
+      window.setLang=function(l){orig.apply(this,arguments);paint();};
+    }
+  });
+})();
+</script>
+</body>
+</html>

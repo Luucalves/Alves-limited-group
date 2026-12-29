@@ -8,6 +8,152 @@
     Permissions-Policy = "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
     Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://*.google.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://*.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
 
+# ── ProPath, camps, preseason and Mekai pages moved to Vivir Sin Fronteras ─
+# Forced 301s cover the clean URL, the trailing-slash URL, and the .html file.
+[[redirects]]
+  from = "/propath"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/propath/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/propath.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/summer-camps-england"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/summer-camps-england/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/summer-camps-england.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/acampamento-futebol-inglaterra"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/acampamento-futebol-inglaterra/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/acampamento-futebol-inglaterra.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/campamento-futbol-inglaterra"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/campamento-futbol-inglaterra/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/campamento-futbol-inglaterra.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pre-season-europe"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pre-season-europe/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pre-season-europe.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pre-temporada-europa"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pre-temporada-europa/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pre-temporada-europa.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pretemporada-europa"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pretemporada-europa/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pretemporada-europa.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mekai-mody"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mekai-mody/"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mekai-mody.html"
+  to = "https://www.vivirsinfronteras.com/"
+  status = 301
+  force = true
+
 # ── URLs limpas para as versões traduzidas ────────────────────────────────
 [[redirects]]
   from = "/pt"
@@ -57,36 +203,6 @@
 [[redirects]]
   from = "/solicitud-ucas"
   to = "/solicitud-ucas.html"
-  status = 200
-
-[[redirects]]
-  from = "/pre-season-europe"
-  to = "/pre-season-europe.html"
-  status = 200
-
-[[redirects]]
-  from = "/pre-temporada-europa"
-  to = "/pre-temporada-europa.html"
-  status = 200
-
-[[redirects]]
-  from = "/pretemporada-europa"
-  to = "/pretemporada-europa.html"
-  status = 200
-
-[[redirects]]
-  from = "/summer-camps-england"
-  to = "/summer-camps-england.html"
-  status = 200
-
-[[redirects]]
-  from = "/acampamento-futebol-inglaterra"
-  to = "/acampamento-futebol-inglaterra.html"
-  status = 200
-
-[[redirects]]
-  from = "/campamento-futbol-inglaterra"
-  to = "/campamento-futbol-inglaterra.html"
   status = 200
 
 [[redirects]]

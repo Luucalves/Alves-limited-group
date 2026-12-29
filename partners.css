@@ -1,0 +1,109 @@
+/* Shared Partners strip. Scoped so page, form, and footer styles stay intact. */
+section.alg-partners {
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 28px max(5vw, 20px) 24px;
+  overflow-x: clip;
+  color: inherit;
+  background: transparent;
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+section.alg-partners *,
+section.alg-partners *::before,
+section.alg-partners *::after {
+  box-sizing: border-box;
+}
+
+section.alg-partners .alg-partners-heading {
+  margin: 0 0 14px;
+  padding: 0;
+  max-width: none;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  text-wrap: wrap;
+  color: inherit;
+  opacity: 0.78;
+}
+
+section.alg-partners .alg-partners-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+section.alg-partners .alg-partners-list > li {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+}
+
+section.alg-partners .alg-partners-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 100%;
+  min-height: 44px;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+section.alg-partners .alg-partners-link img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  max-width: 40px;
+  flex: none;
+  object-fit: contain;
+}
+
+section.alg-partners .alg-partners-link span {
+  min-width: 0;
+}
+
+section.alg-partners .alg-partners-link:hover span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+section.alg-partners .alg-partners-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  section.alg-partners {
+    padding: 22px max(5vw, 16px) 20px;
+  }
+
+  section.alg-partners .alg-partners-link {
+    font-size: 15px;
+  }
+}
+
+.menu-inner section.alg-partners {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+@media print {
+  section.alg-partners {
+    break-inside: avoid;
+  }
+}

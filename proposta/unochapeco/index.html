@@ -108,6 +108,11 @@ body.print .ft{opacity:1}
 .pp img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--cy);box-shadow:0 0 40px rgba(95,212,255,.45)}
 .pp b{font-size:34px;font-weight:600;display:block}
 .pp span{font:400 21px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--mute)}
+.pp a.li{display:flex;align-items:center;gap:26px;color:inherit;text-decoration:none;pointer-events:auto}
+.pp a.li:hover img,.pp a.li:focus-visible img{filter:brightness(1.08);box-shadow:0 0 48px rgba(242,199,107,.55)}
+.pp a.li:hover b,.pp a.li:focus-visible b{color:var(--gold)}
+.pp a.li:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+
 /* list rows */
 .rowl{display:block;font-weight:800;letter-spacing:-.04em;line-height:1.02}
 .ulist{position:absolute;top:360px;font-size:34px;line-height:1.45;font-weight:300;color:rgba(255,255,255,.85)}
@@ -334,9 +339,9 @@ body.print .lab{opacity:1}
   <h1 class="h h1 sp" style="margin-top:28px">Estou<br>no <span class="ac">Brasil.</span></h1>
   <div class="sub r" style="--d:2.2s;margin-top:34px">Vamos nos encontrar em Chapecó.</div>
  </div>
- <div class="pp r" style="--d:2.8s;left:130px"><img src="../../apresentacao/img/lucas.jpg"><div><b>Lucas Alves</b><span>CO-FUNDADOR · CONTATO</span></div></div>
- <div class="pp r" style="--d:3.1s;left:690px"><img src="../../apresentacao/img/thais.jpg"><div><b>Thaís Alves</b><span>OPERAÇÕES · IMIGRAÇÃO</span></div></div>
- <div class="pp r" style="--d:3.4s;left:1250px"><img src="../../apresentacao/img/joyce.jpg"><div><b>Joyce Alves</b><span>JURÍDICO INTERNACIONAL</span></div></div>
+ <div class="pp r" style="--d:2.8s;left:130px"><a class="li" href="https://www.linkedin.com/in/lucas-alves-147a8091/" target="_blank" rel="noopener noreferrer" aria-label="Lucas Alves no LinkedIn"><img src="../../apresentacao/img/lucas.jpg" alt=""><div><b>Lucas Alves</b><span>CO-FUNDADOR · CONTATO</span></div></a></div>
+ <div class="pp r" style="--d:3.1s;left:690px"><a class="li" href="https://www.linkedin.com/in/thais-alves-572011370/" target="_blank" rel="noopener noreferrer" aria-label="Thaís Alves no LinkedIn"><img src="../../apresentacao/img/thais.jpg" alt=""><div><b>Thaís Alves</b><span>OPERAÇÕES · IMIGRAÇÃO</span></div></a></div>
+ <div class="pp r" style="--d:3.4s;left:1250px"><a class="li" href="https://www.linkedin.com/in/joycealvesinternational/" target="_blank" rel="noopener noreferrer" aria-label="Joyce Alves no LinkedIn"><img src="../../apresentacao/img/joyce.jpg" alt=""><div><b>Joyce Alves</b><span>JURÍDICO INTERNACIONAL</span></div></a></div>
  <div class="abs mono r" style="--d:3.8s;left:130px;bottom:100px;font-size:26px;color:var(--cy)">lucas@alveslimitedgroup.com · +351 930 637 401</div>
 </section>
 </div>
@@ -447,11 +452,11 @@ function go(n,snap){n=Math.max(0,Math.min(S.length-1,n));if(n===idx)return;idx=n
  document.getElementById('count').textContent=(n+1)+' / '+S.length;document.getElementById('bar').style.width=((n+1)/S.length*100)+'%';history.replaceState(null,'','#'+(n+1))}
 function fit(){if(PRINT)return;var k=Math.min(innerWidth/W,innerHeight/H);st.style.transform='translate(-50%,-50%) scale('+k+')'}
 addEventListener('resize',fit);
-addEventListener('keydown',function(e){if(['ArrowRight','PageDown',' ','ArrowDown'].indexOf(e.key)>=0){e.preventDefault();go(idx+1)}if(['ArrowLeft','PageUp','ArrowUp'].indexOf(e.key)>=0)go(idx-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')document.getElementById('fs').click()});
+addEventListener('keydown',function(e){if(e.target.closest&&e.target.closest('a,button,input,textarea,select'))return;if(['ArrowRight','PageDown',' ','ArrowDown'].indexOf(e.key)>=0){e.preventDefault();go(idx+1)}if(['ArrowLeft','PageUp','ArrowUp'].indexOf(e.key)>=0)go(idx-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')document.getElementById('fs').click()});
 addEventListener('hashchange',function(){go((parseInt(location.hash.slice(1))||1)-1)});
 document.getElementById('next').onclick=function(e){e.stopPropagation();go(idx+1)};document.getElementById('prev').onclick=function(e){e.stopPropagation();go(idx-1)};
 document.getElementById('fs').onclick=function(e){e.stopPropagation();document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()};
-document.addEventListener('click',function(e){if(PRINT||e.target.closest('#nav'))return;go(idx+(e.clientX<innerWidth*.18?-1:1))});
+document.addEventListener('click',function(e){if(PRINT||e.target.closest('#nav')||e.target.closest('a'))return;go(idx+(e.clientX<innerWidth*.18?-1:1))});
 var x0=null;addEventListener('touchstart',function(e){x0=e.touches[0].clientX});addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(idx+(d<0?1:-1));x0=null});
 fit();
 if(PRINT){

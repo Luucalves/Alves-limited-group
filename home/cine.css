@@ -12,7 +12,7 @@ html.cine,html.cine body{background:#050d18}
 
 .stage{position:relative;background:#050d18}
 html.cine .stage{background:#050d18}
-html.cine .sc-role,html.cine #people,html.cine footer.sc{background:var(--cream);color:var(--ink)}
+html.cine .sc-role,html.cine #people,html.cine .alg-partners,html.cine footer.sc{background:var(--cream);color:var(--ink)}
 html.cine #top,html.cine #contact{background:var(--navy)}
 html.cine #contact>.in{padding-top:0}
 @media(min-width:1001px){html.cine #enquiry>.in{padding-top:calc(var(--head) + 12px)}}

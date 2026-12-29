@@ -30,7 +30,8 @@ const scenes=[
   document.getElementById('enquiry'),
   document.getElementById('people'),
   document.getElementById('contact'),
-  document.getElementById('vsf')
+  document.getElementById('vsf'),
+  document.querySelector('.alg-partners')
 ].filter(Boolean);
 
 const preserveLayout=(sc,inn)=>{

@@ -1,13 +1,13 @@
 {
 const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,small=matchMedia('(max-width:1000px)');
 const fly=q('.fly');let prog=0;
-const onScroll=()=>{const r=fly.getBoundingClientRect();prog=Math.max(0,Math.min(1,-r.top/r.height));q('nav').classList.toggle('on',r.bottom<78)};
+const onScroll=()=>{const r=fly.getBoundingClientRect();prog=Math.max(0,Math.min(1,-r.top/Math.max(1,r.height)));if(!document.documentElement.classList.contains('cine'))q('nav').classList.toggle('on',r.bottom<78)};
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 const seen=(el,fn,o)=>new IntersectionObserver(e=>e.forEach(x=>fn(x.isIntersecting,x.target)),o).observe(el);
 
 /* services: all closed; the panel under the pointer opens and its automation starts, and it closes when the pointer leaves */
 const arts=qa('.rows article'),open=a=>arts.forEach(x=>{x.classList.toggle('on',x==a);x.querySelector('button').setAttribute('aria-expanded',x==a)});
-arts.forEach(a=>{const b=a.querySelector('button');a.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse'&&!small.matches)open(a)});b.addEventListener('focus',()=>open(a));b.addEventListener('click',()=>open(a));seen(a,v=>a.classList.toggle('seen',v),{threshold:.3})});open(null);q('.rows').addEventListener('pointerleave',e=>{if(e.pointerType=='mouse')open(null)});
+arts.forEach(a=>{const b=a.querySelector('button');a.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse'&&!small.matches)open(a)});b.addEventListener('focus',()=>open(a));b.addEventListener('click',()=>open(a));seen(a,v=>a.classList.toggle('seen',v),{threshold:0,rootMargin:'0px 0px -8% 0px'})});open(null);q('.rows').addEventListener('pointerleave',e=>{if(e.pointerType=='mouse')open(null)});
 
 /* the middle: strands gather at the emblem; the ones in use light up with the verb they belong to */
 const map=q('.map'),cv2=q('.map canvas'),cx=cv2.getContext('2d'),fig=q('.map figure'),sides=qa('.map ul').map(u=>[...u.children]),verbs=qa('.verbs li');

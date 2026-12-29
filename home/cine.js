@@ -48,10 +48,12 @@ const preserveLayout=(sc,inn)=>{
   inn.style.background=cs.background;
   inn.style.color=cs.color;
   inn.style.minHeight=cs.minHeight;
-  if(sc.id!=='top' && sc.id!=='enquiry'){
+  if(sc.id!=='top'){
     const need=headerH()+12;
-    const cur=parseFloat(cs.paddingTop)||0;
-    if(cur<need)inn.style.paddingTop=need+'px';
+    const cur=parseFloat(inn.style.paddingTop||cs.paddingTop)||0;
+    if(sc.id==='enquiry' && innerWidth<=1000){
+      /* Phone enquiry keeps a compact heading so the mockup and step fit one screen. */
+    }else if(cur<need)inn.style.paddingTop=need+'px';
   }
   sc.style.display='block';
   sc.style.padding='0';

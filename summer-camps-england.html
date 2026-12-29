@@ -278,7 +278,6 @@ label{font:600 12px var(--disp);letter-spacing:.2em;text-transform:uppercase;col
 input,select,textarea{background:var(--bk2);border:1.5px solid var(--gr);color:#fff;font:400 16px var(--body);padding:13px 14px;border-radius:0;width:100%;transition:border-color .2s,box-shadow .2s}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--o);box-shadow:0 0 0 3px rgba(245,111,0,.2)}
 textarea{min-height:110px;resize:vertical}
-.phone-row{display:flex;gap:8px}.phone-row select{width:112px;flex:none}
 .consent{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;font:400 13.5px var(--body);text-transform:none;letter-spacing:0;color:var(--mut)}
 .consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--o);flex:none}
 .contact form .btn{grid-column:1/-1;justify-self:start;margin-top:4px}
@@ -556,17 +555,12 @@ h1.disp em{font-style:normal;color:var(--o)}
         <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 7 9-7"/></svg><div><small>Email</small><a href="mailto:contact@alveslimitedgroup.com">contact@alveslimitedgroup.com</a></div></li>
       </ul>
       <div class="formwrap">
-      <form method='POST' name='summer-camp-uk' onsubmit='alInlineSubmit(event)' data-netlify="true" netlify-honeypot="bot-field"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <input type="hidden" name="form-name" value="summer-camp-uk">
+      <form data-netlify="true" netlify-honeypot="bot-field" method="POST" name="propath-contact" onsubmit="alInlineSubmit(event)"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="form-name" value="propath-contact">
         <h3>Get in <em>touch</em></h3>
-        <div class="fld full"><label for="fn">Parent / guardian name</label><input id="fn" name="name" type="text" autocomplete="name" required></div>
+        <div class="fld full"><label for="fn">Full name</label><input id="fn" name="name" type="text" autocomplete="name" required></div>
         <div class="fld full"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
-        <div class="fld full"><label for="ph">Phone / WhatsApp</label><div class="phone-row"><select id="pc" name="phone_code" aria-label="Country code"><option value="+351" selected>+351</option><option value="+34">+34</option><option value="+44">+44</option><option value="+55">+55</option><option value="+33">+33</option><option value="+39">+39</option><option value="+31">+31</option><option value="+49">+49</option><option value="+1">+1</option><option value="+32">+32</option><option value="+41">+41</option></select><input id="ph" name="phone" type="tel" autocomplete="tel-national"></div></div>
-        <div class="fld"><label for="cn">Child's name</label><input id="cn" name="child_name" type="text" required></div>
-        <div class="fld"><label for="ca">Child's age (9–17)</label><input id="ca" name="child_age" type="number" min="9" max="17" inputmode="numeric" required></div>
-        <div class="fld"><label for="cp">Camp</label><select id="cp" name="camp" required><option value="">Select...</option><option value="Chelsea FC">Nike Football Camps with Chelsea FC</option><option value="Liverpool FC">Liverpool FC Football Camp</option><option value="Other sport">Other sport (Nike Sports Camps UK)</option><option value="Not sure">Not sure yet</option></select></div>
-        <div class="fld"><label for="lv">Playing level</label><select id="lv" name="level"><option value="">Select...</option><option value="Development">Development (boys 10–12)</option><option value="Advanced">Advanced (boys 13–17)</option><option value="Performance">Performance (boys 15–17)</option><option value="Goalkeeper">Goalkeeper</option><option value="Not sure">Not sure yet</option></select></div>
-        <div class="fld full"><label for="wk">Preferred week(s)</label><input id="wk" name="week" type="text" placeholder="e.g. mid-July, 1 or 2 weeks"></div>
+        <div class="fld full"><label for="ph">Phone / WhatsApp</label><input id="ph" name="phone" type="tel" autocomplete="tel"></div>
         <div class="fld full"><label for="sj">Subject</label><select id="sj" name="subject"><option value="Summer Camps 2027" selected>Summer Camps 2027</option></select></div>
         <label class="consent"><input type="checkbox" name="consent" value="yes" required> <span>I agree that Alves Limited may store the details I provide and contact me about this enquiry. <a href="/privacy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Privacy policy</a></span></label>
         <button class="btn" type="submit">Send message →</button>

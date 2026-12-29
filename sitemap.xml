@@ -7,13 +7,15 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/pt"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/"/>
-    <changefreq>weekly</changefreq><priority>1.0</priority>
+    <lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
   </url>
   <url>
     <loc>https://alveslimitedgroup.com/pt</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/pt"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/"/>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq><priority>1.0</priority>
   </url>
   <url>
@@ -21,6 +23,8 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/pt"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/"/>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq><priority>1.0</priority>
   </url>
   <url><loc>https://alveslimitedgroup.com/vsf</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>

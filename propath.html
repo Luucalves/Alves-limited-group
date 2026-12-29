@@ -517,6 +517,7 @@ footer small{font:600 13px var(--disp);letter-spacing:.16em;text-transform:upper
 @media(max-width:600px){.wa-float{bottom:18px;right:18px}.wa-btn{width:50px;height:50px}#pp-modal>div{padding:32px 20px!important}}
 
   </style>
+<script src="phone-codes.js" defer></script>
 </head>
 <body id="top">
 
@@ -1049,7 +1050,7 @@ footer small{font:600 13px var(--disp);letter-spacing:.16em;text-transform:upper
         <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small data-t="k_hours">Hours</small><b data-t="k_hours_v">Mon–Fri · 9h–18h (Spain)</b></div></li>
       </ul>
       <div class="formwrap">
-      <form method='POST' name='propath-profile' onsubmit='alInlineSubmit(event)' data-netlify="true" netlify-honeypot="bot-field"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <form data-netlify="true" netlify-honeypot="bot-field" method="POST" name="propath-profile" onsubmit="alInlineSubmit(event)"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <input type="hidden" name="form-name" value="propath-profile">
         <h3 data-t="f_h3">Get in <em>touch</em></h3>
         <div class="fld"><label for="fn" data-t="f_name">Full name</label><input id="fn" name="name" type="text" autocomplete="name" required></div>
@@ -1209,7 +1210,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     <button onclick="document.getElementById('pp-modal').style.display='none'" style="position:absolute;top:16px;right:20px;background:none;border:none;color:rgba(255,255,255,0.5);font-size:22px;cursor:pointer;">×</button>
     <div style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#f56f00;margin-bottom:8px;" id="pp-modal-label">Join ProPath</div>
     <h3 style="font-family:'Barlow',sans-serif;font-size:22px;font-weight:700;color:#fff;margin-bottom:24px;" id="pp-modal-title">Get in touch</h3>
-    <form method='POST' name='propath-contact' onsubmit='handlePPForm(event)' data-netlify="true" netlify-honeypot="bot-field"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <form data-netlify="true" netlify-honeypot="bot-field" method='POST' name='propath-contact' onsubmit='handlePPForm(event)'><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <input type="hidden" name="form-name" value="propath-contact">
       <div style="margin-bottom:16px;">
         <input type="text" name="name" required placeholder="Full name" id="pp-name" style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(245,111,0,0.25);border-radius:3px;padding:13px 16px;color:#fff;font-family:'Barlow',sans-serif;font-size:14px;outline:none;">
@@ -1315,12 +1316,22 @@ function handlePPForm(e) {
   const num = document.getElementById('pp-phone').value;
   const data = new FormData(form);
   data.set('phone', code + ' ' + num);
-  const errMsg = { en:'Could not send. Please try again or email contact@alveslimitedgroup.com.', pt:'Não foi possível enviar. Tente novamente ou escreva para contact@alveslimitedgroup.com.', es:'No se pudo enviar. Inténtalo de nuevo o escribe a contact@alveslimitedgroup.com.' };
-  /* Never claim success on failure - the lead would be lost silently. */
-  const fail = () => { alert(errMsg[(document.documentElement.lang||'en').slice(0,2)] || errMsg.en); };
   fetch('/', { method: 'POST', headers: {'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(data).toString() })
-    .then(res => { if (!res.ok) return fail(); form.style.display='none'; document.getElementById('pp-success').style.display='block'; })
-    .catch(fail);
+    .then(res => {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      form.style.display='none'; document.getElementById('pp-success').style.display='block';
+    })
+    .catch(() => {
+      /* Never claim success on failure - the lead would be lost silently. */
+      const lang = (document.documentElement.lang || 'en').slice(0, 2);
+      const err = { en:"Something went wrong and your message was not sent. Please try again, or write to contact@alveslimitedgroup.com.",
+                    pt:"Algo correu mal e a sua mensagem não foi enviada. Tente novamente ou escreva para contact@alveslimitedgroup.com.",
+                    es:"Algo salió mal y tu mensaje no se envió. Inténtalo de nuevo o escribe a contact@alveslimitedgroup.com." };
+      let note = form.querySelector('.pp-err');
+      if (!note) { note = document.createElement('p'); note.className = 'pp-err'; form.appendChild(note); }
+      note.style.cssText = 'margin-top:14px;padding:12px 14px;border-radius:4px;font-size:13px;line-height:1.6;background:rgba(220,70,70,.12);color:#e06666;border:1px solid rgba(220,70,70,.35);';
+      note.textContent = err[lang] || err.en;
+    });
 }
 function handleFormSubmit(e) {
   e.preventDefault();

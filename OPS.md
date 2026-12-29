@@ -42,21 +42,22 @@ Stop and ask Lucas, a human, before any of these:
 
 ## How the site is built
 
-This is a static site. There is no build step. The repository root is the publish directory (`netlify.toml`: `publish = "."`). There is no GitHub Actions workflow in this repo.
+This is a static site. There is no build step. Publish the repository root. `netlify.toml` sets security headers and clean-URL rewrites. There is no GitHub Actions workflow in this repo.
 
 ## How to deploy and preview
 
 The live site is hosted on Netlify as the site `alveslimited` (`https://alveslimited.netlify.app/`). Response headers show `server: Netlify`.
 
-**Production today.** The public site is serving files that are newer than this GitHub repo. The repo was imported on 28 November 2026. The live homepage, `/pt`, `/es`, and the `/home/` assets are a later A·Connect site that is missing from this repo. The live sitemap `lastmod` is 29 December 2026. GitHub shows no Netlify commit status on `main`. Treat a merge to `main` as unpublished until the public URL shows the change.
+**Source of truth.** This GitHub repository is the single source of truth for the site. Production must only be published from `main`. After the 29 December 2026 sync, `main` holds the production snapshot of Netlify deploy `6b3308c29c0834b7e9dd520a`, plus `OPS.md` and `AGENTS.md`.
+
+**Mac-folder deploys.** Deploys from `/Users/lucasalves/Desktop/02 Alves Limited/Website builds/` must stop. If a change exists only in that folder, push it to this repo first, then publish from `main`.
 
 **Private preview.** When this repo is connected to that Netlify site with Deploy Previews on, a pull request gets a preview at `https://deploy-preview-<pr-number>--alveslimited.netlify.app`. Until that Git connection is confirmed, wait for a real preview URL before calling the work ready. A draft preview can also be made with `netlify deploy` after Netlify login. This environment is logged out of Netlify and has no Netlify token.
 
-**Ship.** After the PM bot says yes, publish the change to the Netlify site and check the public URL. Connecting Git, changing site settings, or using a production deploy needs Lucas, because that is a hosting account change. Publishing the current `main` would replace the live homepage, so sync production into git first.
+**Ship.** After the PM bot says yes, merge to `main`, publish production from `main` only, and check the public URL. Connecting Git, changing site settings, or using a production deploy needs Lucas, because that is a hosting account change.
 
 Local check: serve the repo root as static files and open the changed pages.
 
 ## Known issues (do not fix in unrelated work)
 
 - Contact and lead forms are reported as not working. Leave that for a dedicated issue.
-- This repo is behind the live site. Syncing production into git is a separate task.

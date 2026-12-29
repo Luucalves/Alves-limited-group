@@ -497,6 +497,10 @@
     .faq-item{border-radius:12px;}
     .fcard{background:#FFFFFF;border-radius:20px;border-top:6px solid #232C6B;}
     .abt-img{width:100%;max-width:440px;margin-left:auto;margin-right:auto;aspect-ratio:1/1;object-fit:cover;border-radius:24px;display:block;margin-bottom:20px;}
+    a.li-thais{display:block;max-width:440px;margin-left:auto;margin-right:auto;border-radius:24px;text-decoration:none}
+    a.li-thais .abt-img{margin-bottom:20px}
+    a.li-thais:hover .abt-img,a.li-thais:focus-visible .abt-img{filter:brightness(1.08)}
+    a.li-thais:focus-visible{outline:2px solid #232C6B;outline-offset:4px}
     .eu{background:#F6F7FB;padding:56px clamp(20px,5vw,80px) 0;border-top:none;}
     .eu-card{background:#FFFFFF;border-radius:20px;padding:32px;max-width:1200px;margin:0 auto;}
     footer{background:#F6F7FB;border-top:none;}
@@ -744,7 +748,7 @@
         <div style="margin-top:28px;"><a href="#" onclick="openVSFBooking();return false;" class="bg" data-t="agendar">Schedule free consultation →</a></div>
       </div>
       <div>
-        <img class="abt-img" src="/media/vsf/consultora.jpg" alt="Vivir Sin Fronteras consultant" width="900" height="900" loading="lazy">
+        <a class="li-thais" id="thais-li" href="https://www.linkedin.com/in/thais-alves-572011370/" target="_blank" rel="noopener noreferrer" aria-label="Thaís Alves on LinkedIn"><img class="abt-img" src="/media/vsf/consultora.jpg" alt="" width="900" height="900" loading="lazy"></a>
       <div class="vals">
           <div class="val"><div class="vali">⚖️</div><div class="valt" data-t="v1t">Ethics</div><p class="vald" data-t="v1d">Full transparency at every stage of your immigration process.</p></div>
           <div class="val"><div class="vali">🎯</div><div class="valt" data-t="v2t">Precision</div><p class="vald" data-t="v2d">Rigorous document analysis to avoid delays and rejections.</p></div>
@@ -967,6 +971,8 @@ function setLang(l){
     else{el.innerHTML=t[k];}
   });
   document.documentElement.lang=l==='pt'?'pt-BR':l==='es'?'es':'en';
+  var thaisLi=document.getElementById('thais-li');
+  if(thaisLi)thaisLi.setAttribute('aria-label',l==='pt'?'Thaís Alves no LinkedIn':l==='es'?'Thaís Alves en LinkedIn':'Thaís Alves on LinkedIn');
   try{localStorage.setItem('al_lang',l);}catch(e){}
   updateVsfEmailLink();
 }

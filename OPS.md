@@ -1,6 +1,6 @@
 # OPS
 
-Standing instructions for every engineer run on the Alves Limited Group website.
+Standing instructions for every engineer run on the Alves Limited Group website. Design work from Claude Code follows [CLAUDE.md](CLAUDE.md).
 
 ## Who we are
 
@@ -48,13 +48,13 @@ This is a static site. There is no build step. Publish the repository root. `net
 
 The live site is hosted on Netlify as the site `alveslimited` (`https://alveslimited.netlify.app/`). Response headers show `server: Netlify`.
 
-**Source of truth.** This GitHub repository is the single source of truth for the site. Production must only be published from `main`. After the 29 December 2026 sync, `main` holds the production snapshot of Netlify deploy `6b3308c29c0834b7e9dd520a`, plus `OPS.md` and `AGENTS.md`.
+**Source of truth.** This GitHub repository is the single source of truth for the site. Production must only be published from `main`. Design work comes from Claude through PRs; see [CLAUDE.md](CLAUDE.md).
 
-**Mac-folder deploys.** Deploys from `/Users/lucasalves/Desktop/02 Alves Limited/Website builds/` must stop. If a change exists only in that folder, push it to this repo first, then publish from `main`.
+**Mac-folder deploys.** Deploys from `/Users/lucasalves/Desktop/02 Alves Limited/Website builds/` and the old `alves-site-deploy-*` folders must stop. If a change exists only in those folders, push it to this repo first.
 
-**Private preview.** When this repo is connected to that Netlify site with Deploy Previews on, a pull request gets a preview at `https://deploy-preview-<pr-number>--alveslimited.netlify.app`. Until that Git connection is confirmed, wait for a real preview URL before calling the work ready. A draft preview can also be made with `netlify deploy` after Netlify login. This environment is logged out of Netlify and has no Netlify token.
+**Netlify link.** As of 29 December 2026, Netlify project `alveslimited` is linked to this repo. There is no build step and the publish directory is `.`. Every pull request gets a Deploy Preview at `https://deploy-preview-<pr-number>--alveslimited.netlify.app`. Merging to `main` auto-deploys production. Do not deploy to production with `netlify deploy`, drag-and-drop, or the CLI.
 
-**Ship.** After the PM bot says yes, merge to `main`, publish production from `main` only, and check the public URL. Connecting Git, changing site settings, or using a production deploy needs Lucas, because that is a hosting account change.
+**Ship.** After the PM bot says yes, merge to `main`. Netlify then publishes production from `main`. Check the public URL. Changing site settings or the Git link needs Lucas, because that is a hosting account change.
 
 Local check: serve the repo root as static files and open the changed pages.
 

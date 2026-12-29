@@ -80,6 +80,8 @@ section:not(.on) *{animation:none!important}
 .pp a.li:hover b,.pp a.li:focus-visible b,.who a.li-nm:hover,.who a.li-nm:focus-visible{color:var(--gold)}
 .pp a.li:focus-visible,.who a.li:focus-visible,.who a.li-ph:focus-visible,.who a.li-nm:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 .who a.li-ph{display:block;line-height:0}.who a.li-nm{color:inherit;text-decoration:none}
+.gridbg,.map,.lines,.full,.rings,.dotsclip,.mscan{pointer-events:none}
+.team,.who,.team2{z-index:4}
 /* markets */
 .corehub{width:0;height:0}.corehub .orb{position:absolute;left:-60px;top:-60px}.corehub b{position:absolute;left:-100px;width:200px;top:82px;text-align:center;font:800 20px 'Montserrat';letter-spacing:5px;color:var(--cy)}
 .mk{width:360px;margin-left:-180px;margin-top:-50px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;animation:popin .7s cubic-bezier(.2,1.4,.4,1) both;animation-delay:var(--d)}
@@ -160,7 +162,7 @@ section:not(.on) *{animation:none!important}
 .calf{position:relative;margin-top:26px;padding-top:20px;border-top:1px solid #2a3470;display:flex;align-items:center;gap:14px;font:500 18px 'JetBrains Mono';color:var(--mu);height:62px}
 .calf .spin{position:relative;inset:auto;width:24px;height:24px;border-width:3px;opacity:0;animation:spin .6s linear infinite,gone 4s both;animation-delay:0s;border-top-color:var(--cy)}.calf span{position:absolute;left:0;top:20px;animation:gone 4s both;opacity:0;padding-left:38px}
 .calf i{font-style:normal;color:var(--gr);font-weight:800;animation:rise .5s both;animation-delay:5.2s}
-.who{display:flex;gap:26px;align-items:center}.who img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--cy)}.who div{display:flex;flex-direction:column;gap:5px;font:400 19px 'JetBrains Mono';color:#aab4d0}.who b{font:900 32px 'Montserrat';color:var(--cr)}.who a{color:var(--go);text-decoration:none}
+.who{display:flex;gap:26px;align-items:center}.who img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--cy)}.who div{display:flex;flex-direction:column;gap:5px;font:400 19px 'JetBrains Mono';color:#aab4d0}.who b{font:900 32px 'Montserrat';color:var(--cr)}.who a{color:var(--go);text-decoration:none}.who a.li-nm,.who a.li-ph{color:inherit}
 .team2{display:flex;gap:40px}
 /* player */
 #bar{position:fixed;left:0;bottom:0;height:3px;background:var(--cy);transition:width .4s;z-index:9}

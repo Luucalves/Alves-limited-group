@@ -1,3 +1,5 @@
 # Agent instructions
 
-Read [OPS.md](OPS.md) before any change. It covers who Alves Limited Group is, what done looks like, when to ask Lucas, and how this site is previewed and deployed.
+Read [OPS.md](OPS.md) before any change. Design work from Claude Code follows [CLAUDE.md](CLAUDE.md).
+
+Netlify project `alveslimited` is linked to this repo. Pull requests get a Deploy Preview. Merging to `main` auto-deploys production. Design work comes from Claude through PRs.

@@ -521,6 +521,7 @@
     }
 
     </style>
+<script src="phone-codes.js" defer></script>
 </head>
 <body>
   
@@ -887,7 +888,7 @@
       </div>
       <div class="fcard">
         <div class="ftit" data-t="form_title">Send a message</div>
-        <form method='POST' name='vsf-contact' onsubmit='alInlineSubmit(event)' data-netlify="true" netlify-honeypot="bot-field"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <form data-netlify="true" netlify-honeypot="bot-field" method='POST' name='vsf-contact' onsubmit='alInlineSubmit(event)'><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <input type="hidden" name="form-name" value="vsf-contact">
         <div class="frow">
           <div class="fg"><label class="flb" data-t="fn">Name</label><input class="fi" type="text" name="name" required data-t="fn_ph" placeholder="Your name"></div>
@@ -1078,7 +1079,7 @@ function handleFormSubmit(e) {
     <div style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#C8102E;margin-bottom:6px;" id="vsf-bk-label">Vivir Sin Fronteras</div>
     <h3 style="font-family:'Outfit',sans-serif;font-size:21px;font-weight:700;color:#fff;margin-bottom:6px;" id="vsf-bk-title">Agendar consulta gratuita</h3>
     <p style="font-size:12px;color:rgba(255,255,255,0.5);margin-bottom:24px;" id="vsf-bk-sub">Preencha abaixo e entraremos em contacto para confirmar o horário.</p>
-    <form method='POST' name='vsf-booking' onsubmit='handleVSFBooking(event)' data-netlify="true" netlify-honeypot="bot-field"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <form data-netlify="true" netlify-honeypot="bot-field" method='POST' name='vsf-booking' onsubmit='handleVSFBooking(event)'><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <input type="hidden" name="form-name" value="vsf-booking">
       <div style="margin-bottom:14px;">
         <input type="text" name="name" required placeholder="Nome completo" id="vsf-bk-name"

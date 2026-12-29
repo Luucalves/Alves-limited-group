@@ -1,2 +1,105 @@
-[build]
-  publish = "."
+# ── Cabeçalhos de segurança ───────────────────────────────────────────────
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=(), payment=(), usb=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://*.google.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://*.google.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+
+# ── URLs limpas para as versões traduzidas ────────────────────────────────
+[[redirects]]
+  from = "/pt"
+  to = "/pt.html"
+  status = 200
+
+[[redirects]]
+  from = "/es"
+  to = "/es.html"
+  status = 200
+
+[[redirects]]
+  from = "/visto-de-estudante-espanha"
+  to = "/visto-estudante-espanha.html"
+  status = 200
+
+[[redirects]]
+  from = "/cartao"
+  to = "/cartao.html"
+  status = 200
+
+[[redirects]]
+  from = "/menu"
+  to = "/menu.html"
+  status = 200
+
+[[redirects]]
+  from = "/study-abroad"
+  to = "/study-abroad.html"
+  status = 200
+
+[[redirects]]
+  from = "/estudar-no-estrangeiro"
+  to = "/estudar-no-estrangeiro.html"
+  status = 200
+
+[[redirects]]
+  from = "/estudiar-en-el-extranjero"
+  to = "/estudiar-en-el-extranjero.html"
+  status = 200
+
+[[redirects]]
+  from = "/candidatura-ucas"
+  to = "/candidatura-ucas.html"
+  status = 200
+
+[[redirects]]
+  from = "/solicitud-ucas"
+  to = "/solicitud-ucas.html"
+  status = 200
+
+[[redirects]]
+  from = "/pre-season-europe"
+  to = "/pre-season-europe.html"
+  status = 200
+
+[[redirects]]
+  from = "/pre-temporada-europa"
+  to = "/pre-temporada-europa.html"
+  status = 200
+
+[[redirects]]
+  from = "/pretemporada-europa"
+  to = "/pretemporada-europa.html"
+  status = 200
+
+[[redirects]]
+  from = "/summer-camps-england"
+  to = "/summer-camps-england.html"
+  status = 200
+
+[[redirects]]
+  from = "/acampamento-futebol-inglaterra"
+  to = "/acampamento-futebol-inglaterra.html"
+  status = 200
+
+[[redirects]]
+  from = "/campamento-futbol-inglaterra"
+  to = "/campamento-futbol-inglaterra.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacidade"
+  to = "/privacidade.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacidad"
+  to = "/privacidad.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 200

@@ -1,0 +1,847 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Unochapecó × Alves Limited Group · A Viagem</title>
+<link rel="icon" href="/favicon-32x32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#0b1626;--panel:#0f2138;--line:#22395c;--gold:#d4b25a;--cyan:#5fd4ff;--cream:#f2ead8;--body:#b9c3d4;--mute:#8592a8;--green:#3db87a}
+html,body{margin:0;height:100%;background:#050c17;overflow:hidden}
+*{margin:0;box-sizing:border-box} ul{margin:0;padding:0;list-style:none}
+section{position:relative;padding:112px 128px 150px;background:linear-gradient(160deg,#071221 0%,#0d1b2e 62%,#11243d 100%);color:var(--cream);font-family:'Montserrat',Arial,sans-serif;display:flex;flex-direction:column;gap:24px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(95,212,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(95,212,255,.05) 1px,transparent 1px);background-size:80px 80px;pointer-events:none}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:24px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+.eyebrow.cy{color:var(--cyan)}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:118px;line-height:.98;font-weight:600}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;line-height:1.05;font-weight:600}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+h3{font-size:28px;line-height:1.2;font-weight:600}
+.lead{font-size:32px;line-height:1.45;font-weight:300;color:#c9d1e2}
+.txt{font-size:23px;line-height:1.45;color:var(--body)}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:2px}
+.card{background:#0f2138;border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.card.hot{border-color:var(--gold);box-shadow:0 0 40px rgba(212,178,90,.22)}
+.card.ai{border-color:#2f6f8f;box-shadow:0 0 40px rgba(95,212,255,.14)}
+.num{font-family:'Cormorant Garamond',Georgia,serif;font-size:96px;line-height:1;font-weight:600;color:var(--gold)}
+.tag{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.tag.g{color:var(--gold)}
+.row{display:flex;gap:32px}
+.col{display:flex;flex-direction:column;gap:16px}
+.footer{position:absolute;left:128px;right:128px;bottom:60px;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--mute)}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.fadein{animation:fadein 1.2s ease both;animation-delay:calc(var(--i,0)*130ms)}
+@keyframes fadein{from{opacity:0}}
+.glow{animation:glow 3s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 20px rgba(212,178,90,.12)}to{box-shadow:0 0 56px rgba(212,178,90,.38)}}
+
+/* cover */
+#capa h1{max-width:980px}
+/* diagnosis */
+.stat{flex:1}
+.stat .num{font-size:84px}
+.blind li{display:flex;gap:18px;align-items:flex-start;font-size:25px;line-height:1.4;color:var(--cream)}
+.blind li b{color:var(--gold);font-family:'JetBrains Mono',monospace;font-weight:500;font-size:22px;padding-top:3px}
+/* who */
+.brand{flex:1;border-top:3px solid var(--c);padding-top:18px}
+.brand h3{font-size:26px}
+.person{display:flex;gap:18px;align-items:center}
+.person img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.person p{font-size:20px;color:var(--body);line-height:1.35}
+.person strong{display:block;color:var(--cream);font-size:23px}
+/* engine diagram */
+.engine{position:relative;width:1664px;height:560px;margin-top:8px}
+.engine svg{position:absolute;inset:0}
+.node{position:absolute;width:400px;height:84px;border-radius:16px;background:#0f2138;border:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:0 22px;font-size:22px;line-height:1.25}
+.node i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--cyan);min-width:34px}
+.node.out{border-color:#4d4426}
+.node.out i{color:var(--gold)}
+.core{position:absolute;left:632px;top:120px;width:400px;height:320px;border-radius:28px;border:1px solid var(--cyan);background:radial-gradient(circle at 50% 40%,#123a5a 0%,#0c2236 70%);box-shadow:0 0 80px rgba(95,212,255,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:30px}
+.core .ring{width:96px;height:96px;border-radius:50%;border:2px solid var(--cyan);display:grid;place-items:center;animation:pulse 2.4s ease-in-out infinite}
+.core .ring span{width:40px;height:40px;border-radius:50%;background:var(--cyan);box-shadow:0 0 30px var(--cyan)}
+@keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 40px rgba(95,212,255,.5)}}
+.core h3{font-family:'Cormorant Garamond',serif;font-size:44px;font-weight:600}
+.core p{font-size:20px;color:var(--body);line-height:1.35}
+/* chat */
+.phone{width:640px;height:850px;margin-top:-56px;border-radius:44px;background:#0a1220;border:1px solid #2a3b55;padding:26px 26px 0;display:flex;flex-direction:column;gap:14px;box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden}
+.phone .top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid #1d2c44}
+.phone .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#1b2f4f,#0c1a2e);border:1px solid var(--gold);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold)}
+.phone .top b{font-size:22px}.phone .top small{display:block;font-size:17px;color:var(--green)}
+.msg{max-width:84%;padding:14px 20px;border-radius:22px;font-size:20px;line-height:1.38}
+.msg.u{align-self:flex-end;background:linear-gradient(135deg,#7a3cf0,#c13584);color:#fff;border-bottom-right-radius:6px}
+.msg.a{align-self:flex-start;background:#1a2638;color:#e9eef7;border-bottom-left-radius:6px}
+.msg.a::before{content:'IA · AJA';display:block;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:2px;color:var(--cyan);margin-bottom:4px}
+.done{align-self:center;font-family:'JetBrains Mono',monospace;font-size:18px;color:var(--green);border:1px solid #2b6b4c;border-radius:30px;padding:8px 18px;background:#0d2a1e}
+.chk li{display:flex;gap:16px;font-size:24px;line-height:1.35;align-items:baseline}
+.chk li::before{content:'✓';color:var(--green);font-weight:600}
+.leadcard .k{display:flex;justify-content:space-between;font-size:21px;border-bottom:1px solid #1d2c44;padding:8px 0}
+.leadcard .k span:first-child{color:var(--mute)}
+/* agents */
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.agents .card{padding:34px 34px;min-height:300px}
+.agents .card .n{font-family:'JetBrains Mono',monospace;color:var(--cyan);font-size:20px;letter-spacing:2px}
+.agents .card h3{font-size:30px}
+.agents .card p{font-size:23px;line-height:1.42;color:var(--body)}
+/* bars */
+.bars{display:flex;flex-direction:column;gap:48px;justify-content:center}
+.bar{display:grid;grid-template-columns:240px 1fr 170px;align-items:center;gap:24px;font-size:27px}
+.bar .tr{height:22px;border-radius:12px;background:#0f2138;overflow:hidden}
+.bar .tr span{display:block;height:100%;width:var(--w);border-radius:12px;background:linear-gradient(90deg,#8a7234,var(--gold));transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.4s + var(--i)*150ms)}
+.bar.na .tr span{background:linear-gradient(90deg,#2f6f8f,var(--cyan))}
+@keyframes grow{from{transform:scaleX(0)}}
+.bar b{font-family:'Cormorant Garamond',serif;font-size:46px;color:var(--cream);text-align:right}
+/* doors */
+.door{flex:1;gap:20px;min-height:540px;padding:40px}
+.door .n{font-family:'Cormorant Garamond',serif;font-size:80px;line-height:.9;color:var(--gold)}
+.door h3{font-size:34px}
+.door p{font-size:25px;line-height:1.45;color:var(--body)}
+.door .where{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:1px;color:var(--cyan)}
+/* roadmap */
+.road{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:20px}
+.road::before{content:'';position:absolute;left:0;right:0;top:15px;height:2px;background:linear-gradient(90deg,var(--cyan),var(--gold));transform-origin:left;animation:grow 1.6s ease both}
+.step .dot{width:32px;height:32px;border-radius:50%;background:#0b1626;border:3px solid var(--cyan);margin-bottom:28px;position:relative}
+.step:last-child .dot{border-color:var(--gold)}
+.step .w{font-family:'JetBrains Mono',monospace;font-size:20px;letter-spacing:2px;color:var(--cyan)}
+.step h3{font-size:38px;margin:12px 0 16px}
+.step p{font-size:26px;line-height:1.45;color:var(--body)}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.why .card{min-height:440px;padding:38px;gap:16px}
+.why h3{font-size:31px}
+.why p{font-size:24px;line-height:1.45;color:var(--body)}
+.why .ic{font-size:54px}
+/* cta */
+.wa{display:inline-flex;align-items:center;gap:14px;background:#1f8f55;color:#fff;text-decoration:none;font-weight:600;font-size:26px;padding:20px 34px;border-radius:50px;width:max-content}
+
+/* player */
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px}
+#stage>section{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;opacity:0;pointer-events:none;transition:opacity .6s ease}
+#stage>section.on{opacity:1;pointer-events:auto}
+#stage>section:not(.on) *{animation:none!important}
+#stage>section:not(.on) .rise,#stage>section:not(.on) .fadein{opacity:0}
+#bar{position:fixed;left:0;bottom:0;height:3px;background:var(--gold);transition:width .4s}
+#nav{position:fixed;right:20px;bottom:16px;display:flex;gap:10px;align-items:center;font:14px 'JetBrains Mono',monospace;color:var(--mute)}
+#nav button{background:#0f2138;color:var(--cream);border:1px solid var(--line);border-radius:20px;width:40px;height:40px;font-size:18px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+/* print (PDF): ?print */
+body.print{overflow:visible;height:auto;background:#071221}
+body.print #stage{position:static;transform:none!important;width:1920px;height:auto}
+body.print #stage>section{position:relative;opacity:1;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body.print *,body.print *::before{animation:none!important;transition:none!important}
+body.print *{box-shadow:none!important}
+body.print #bar,body.print #nav{display:none}
+body.print #stage>section .rise,body.print #stage>section .fadein{opacity:1!important;transform:none!important}
+@page{size:1920px 1080px;margin:0}
+
+/* Águas de Ipanema */
+.shot{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45);background:#fff}
+.shot img{display:block;width:100%}
+.shot .bar3{height:34px;background:#0f1d33;display:flex;align-items:center;gap:9px;padding:0 14px;font:16px 'JetBrains Mono',monospace;color:#8fa3c4}
+.shot .bar3 i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.shot .bar3 i+i{background:#febc2e}.shot .bar3 i+i+i{background:#28c840;margin-right:10px}
+.find li{display:grid;grid-template-columns:52px 1fr;gap:6px 14px;padding:18px 0;border-top:1px solid var(--line)}
+.find li b{grid-row:span 2;font-family:'JetBrains Mono',monospace;font-size:24px;color:#ff6b6b;font-weight:500;padding-top:2px}
+.find li strong{font-size:25px;color:var(--cream);font-weight:600}
+.find li span{font-size:20px;line-height:1.4;color:var(--body)}
+.pin{position:absolute;width:30px;height:30px;border-radius:50%;border:3px solid #ff6b6b;animation:pulse 2s ease-in-out infinite}
+.cmp{flex:1;padding:44px;gap:18px}
+.cmp .k{display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-size:25px;border-bottom:1px solid #1d2c44;padding:14px 0}
+.cmp .k span:first-child{color:var(--mute);font-size:21px}
+.cmp.bad{border-color:#5a2a2e}.cmp.bad .tag{color:#ff8a8a}
+.cmp.good{border-color:var(--gold)}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.rules .card{min-height:330px;padding:34px;gap:14px}
+.rules .card h3{font-size:29px}.rules .card p{font-size:22px;line-height:1.45;color:var(--body)}
+.spf{display:flex;flex-direction:row;align-items:center;gap:40px;margin-top:14px;padding:30px 40px}
+.spf .from,.spf .to{white-space:nowrap;font-family:'Cormorant Garamond',serif;font-size:84px;line-height:1;font-weight:600}
+.spf .from{color:#ff8a8a;text-decoration:line-through;text-decoration-thickness:4px}
+.spf .to{color:var(--gold)}
+.mk{flex:1;padding:44px;gap:20px;min-height:560px}
+.chips{display:flex;flex-wrap:wrap;gap:16px}.chips span{border:1px solid var(--line);border-radius:40px;padding:12px 24px;font-size:23px;color:var(--cream);background:#0f2138}
+.mk h3{font-size:40px}.mk p,.mk li{font-size:28px;line-height:1.45;color:var(--body)}
+.mk li{display:flex;gap:14px}.mk li::before{content:'→';color:var(--gold)}
+.road4{grid-template-columns:repeat(4,1fr)}
+.road4 .step p{font-size:22px}
+.road4 .step h3{font-size:32px}
+.port{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:20px}
+.port .shot{height:440px}.port .shot img{height:406px;object-fit:cover;object-position:left top}
+.port h3{font-size:28px;margin-top:22px}.port p{font-size:21px;line-height:1.45;color:var(--body);margin-top:8px}
+.port .url{font-family:'JetBrains Mono',monospace;font-size:18px;letter-spacing:1px;color:var(--cyan);margin-top:10px}
+.msg.a::before{content:'IA · TIMBAÚBA EXPORT'}
+.msg.u{background:linear-gradient(135deg,#1f6fd1,#2b8fe0)}
+.route path.arc{fill:none;stroke:var(--gold);stroke-width:3;stroke-dasharray:10 12;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-44}}
+.route circle.city{fill:var(--cream)}.route circle.halo{fill:none;stroke:var(--gold);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:halo 2.2s ease-out infinite}
+@keyframes halo{from{transform:scale(.6);opacity:1}to{transform:scale(2.6);opacity:0}}
+.route text{font-family:'JetBrains Mono',monospace;font-size:22px;letter-spacing:3px;fill:var(--cream)}
+.kpis{display:flex;gap:18px;flex-wrap:wrap}.kpis span{border:1px solid var(--line);border-radius:40px;padding:8px 22px;font-size:21px;color:var(--body);background:#0f2138}.kpis b{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--gold);margin-right:6px}
+.eco{display:grid;grid-template-columns:620px 1fr;gap:34px;margin-top:6px}
+.eco .hero .shot img{height:300px;object-fit:cover;object-position:left top}
+.eco .hero h3{font-size:28px;margin:18px 0 8px}
+.pts li{position:relative;padding-left:24px;font-size:19px;line-height:1.38;color:var(--body);margin-top:6px}
+.pts li::before{content:'';position:absolute;left:0;top:10px;width:9px;height:9px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.pts.big li{font-size:25px;padding-left:30px;margin-top:14px}.pts.big li::before{top:13px;width:11px;height:11px}
+.pts li b{color:var(--cream)}
+.brands4{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.brands4 .b{display:flex;flex-direction:column;gap:12px;background:#0f2138;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:16px;padding:16px}
+.brands4 .shot{border-radius:10px;height:118px}.brands4 .shot img{height:118px;object-fit:cover;object-position:left top}
+.brands4 h4{font-size:24px;font-weight:600;color:var(--cream)}
+.brands4 .pts li{font-size:18px;margin-top:4px}
+.phones{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;margin-top:10px}
+.pcol{display:flex;flex-direction:column;align-items:center;gap:8px}
+.pcol h4{font-size:22px;font-weight:600;color:var(--cream);align-self:stretch;border-top:3px solid var(--c);padding-top:10px;margin-top:4px}
+.pcol .pts{align-self:stretch}.pcol .pts li{font-size:16px;margin-top:3px;line-height:1.32}
+.iphone{position:relative;width:var(--w);padding:9px;border-radius:44px;background:#04070c;box-shadow:0 0 0 2px #2c3548,0 0 0 5px #0d1420,0 30px 70px rgba(0,0,0,.6)}
+.iphone .island{position:absolute;left:50%;top:17px;width:30%;height:22px;margin-left:-15%;border-radius:20px;background:#000;z-index:2}
+.iphone .screen{height:var(--h);border-radius:35px;overflow:hidden;background:#fff}
+.iphone .screen img{display:block;width:100%;animation:scrollpage var(--d) cubic-bezier(.45,0,.55,1) var(--dl) infinite alternate}
+@keyframes scrollpage{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(calc(-100% + var(--h)))}}
+.iphone .purl{position:absolute;left:0;right:0;bottom:-30px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:14px;letter-spacing:1px;color:var(--cyan)}
+.pcol .iphone{margin-bottom:26px}
+.duo{position:relative;width:960px;height:760px;flex:none}
+.duo .shot{position:absolute;left:0;top:40px;width:820px}
+.duo .iphone{position:absolute;right:0;bottom:40px}
+.kpis.sm{flex-wrap:nowrap;gap:14px}.kpis.sm span{font-size:18px;padding:7px 18px;white-space:nowrap}.kpis.sm b{font-size:22px}
+.ag6{flex:1;grid-template-columns:repeat(3,1fr);gap:20px}
+.ag6 .card{min-height:0;padding:26px 26px;gap:8px}
+.ag6 .card h3{font-size:25px}.ag6 .card p{font-size:18px;line-height:1.42}
+.term{width:640px;flex:none;background:#050b14;border:1px solid #1f3a55;border-radius:18px;overflow:hidden;box-shadow:0 0 60px rgba(95,212,255,.12);display:flex;flex-direction:column}
+.term .th{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid #16293f;font:15px 'JetBrains Mono',monospace;letter-spacing:2px;color:#8fa3c4}
+.term .live{width:11px;height:11px;border-radius:50%;background:#3ddc97;box-shadow:0 0 12px #3ddc97;animation:blink 1.2s ease-in-out infinite}
+.term .sim{margin-left:auto;font-size:12px;color:#6f7d96;border:1px solid #23395c;border-radius:12px;padding:2px 8px}
+@keyframes blink{50%{opacity:.25}}
+.term .tb{padding:14px 20px;display:flex;flex-direction:column;gap:12px;font:16px/1.4 'JetBrains Mono',monospace}
+.term .ln{display:grid;grid-template-columns:58px 44px 1fr 24px;column-gap:10px;row-gap:2px;opacity:0;animation:logline .5s ease forwards;animation-delay:calc(.8s + var(--k)*1.1s)}
+.term .ln .tm{color:#6f7d96}.term .cy2{color:var(--cyan)}.term .ag2{grid-column:3;color:var(--gold);font-size:14px;letter-spacing:1px;text-transform:uppercase}
+.term .ln .tx{grid-column:3;color:#d6deeb;font-size:15px}.term .ok{grid-column:4;grid-row:1;color:#3ddc97}.term .wt{grid-column:4;grid-row:1;color:#febc2e}
+.term .cur .tm{color:var(--cyan);animation:blink 1s steps(1) infinite}
+@keyframes logline{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+body.print .term .ln{opacity:1!important}
+@keyframes reveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes strike{to{transform:scaleX(1)}}
+@keyframes typ{0%{opacity:0;max-height:0}15%{opacity:1;max-height:60px}80%{opacity:1;max-height:60px}100%{opacity:0;max-height:0;padding-top:0;padding-bottom:0;margin-top:-14px}}
+.stat4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat4 .card{min-height:230px}
+.pulse{flex:none;width:22px;height:22px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 0 0 rgba(255,107,107,.6);animation:pring 1.6s ease-out infinite}
+@keyframes pring{to{box-shadow:0 0 0 22px rgba(255,107,107,0)}}
+.find.seq li{opacity:0;animation:reveal .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(1.2s + var(--j)*.9s)}
+.find.seq li b{animation:redflash 1.2s ease 2;animation-delay:calc(1.2s + var(--j)*.9s)}
+@keyframes redflash{50%{color:#fff;text-shadow:0 0 18px #ff6b6b}}
+.scanwrap{position:relative}
+.laser{position:absolute;left:0;right:0;top:34px;height:3px;background:var(--cyan);box-shadow:0 0 18px 4px rgba(95,212,255,.55);animation:laser 3.4s ease-in-out infinite}
+@keyframes laser{0%{top:34px;opacity:0}8%{opacity:1}50%{top:calc(100% - 4px)}92%{opacity:1}100%{top:34px;opacity:0}}
+.pin2{position:absolute;width:34px;height:34px;border-radius:50%;border:3px solid #ff6b6b;opacity:0;animation:pinin .5s ease forwards,pulse 1.8s ease-in-out infinite;animation-delay:calc(1.2s + var(--j)*.9s),calc(1.7s + var(--j)*.9s)}
+.pin2 span{position:absolute;right:-14px;top:-14px;width:24px;height:24px;border-radius:50%;background:#ff6b6b;color:#fff;font:700 14px/24px 'JetBrains Mono',monospace;text-align:center}
+@keyframes pinin{from{opacity:0;transform:scale(2.2)}to{opacity:1;transform:none}}
+.dstat{display:flex;align-items:center;gap:14px;font:17px 'JetBrains Mono',monospace;letter-spacing:2px;color:#8fa3c4;background:#050b14;border:1px solid #1f3a55;border-radius:12px;padding:12px 18px}
+.dstat .live{width:11px;height:11px;border-radius:50%;background:#ff6b6b;box-shadow:0 0 12px #ff6b6b;animation:blink 1.2s ease-in-out infinite}
+.dstat b{color:#ff8a8a}.dstat .sep{color:#3a4d6b}.dstat .ok2{color:#3ddc97;opacity:0;animation:appear .6s ease forwards;animation-delay:5s}
+.cmp .k{opacity:0;animation:reveal .6s ease both;animation-delay:calc(1s + var(--j)*.45s)}
+.cmp.good .k{animation-delay:calc(3.2s + var(--j)*.45s)}
+.cmp.bad .k span:last-child{position:relative}
+.cmp.bad .k span:last-child::after{content:'';position:absolute;left:-4px;right:-4px;top:55%;height:2px;background:#ff6b6b;transform:scaleX(0);transform-origin:left;animation:strike .5s ease forwards;animation-delay:calc(1.4s + var(--j)*.45s)}
+.cmp.good .k span:last-child::before{content:'✓ ';color:#3ddc97}
+.verdict{margin-top:auto;padding-top:16px;font:600 20px 'JetBrains Mono',monospace;letter-spacing:3px;opacity:0;animation:appear .6s ease forwards}
+.bad2{color:#ff8a8a;animation-delay:3s!important}.good2{color:#3ddc97;animation-delay:5.2s!important}
+.flow{width:150px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.flow span{width:34px;height:34px;border-right:4px solid var(--gold);border-top:4px solid var(--gold);transform:rotate(45deg);opacity:.2;animation:chev 1.4s ease-in-out infinite}
+.flow span:nth-child(2){animation-delay:.2s}.flow span:nth-child(3){animation-delay:.4s}
+@keyframes chev{50%{opacity:1}}
+.flow p{margin-top:14px;text-align:center;font:600 16px/1.4 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--gold)}
+.ruleseq .card{opacity:0;animation:reveal .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.8s + var(--j)*.5s)}
+.ruleseq .ck{font-style:normal;margin-left:8px;color:#3ddc97;opacity:0;animation:appear .4s ease forwards;animation-delay:calc(1.6s + var(--j)*.5s)}
+.flick{animation:flick 2.6s ease-in-out infinite}
+@keyframes flick{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 28px rgba(212,178,90,.7)}}
+.rota{display:block;border-radius:16px;border:1px solid var(--line)}
+.track{position:relative;height:18px;margin:16px 6px 6px}
+.track::before{content:'';position:absolute;left:0;right:0;top:8px;height:2px;background:#1d3150}
+.track .fill{position:absolute;left:0;top:8px;height:2px;width:100%;background:linear-gradient(90deg,var(--cyan),var(--gold));transform-origin:left;animation:grow 2.4s cubic-bezier(.2,.7,.2,1) both;animation-delay:.6s}
+.track span{position:absolute;top:0;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#0b1626;border:3px solid var(--cyan)}
+.track span.end{border-color:var(--gold)}
+.track .comet{position:absolute;top:3px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff;box-shadow:0 0 16px 6px rgba(95,212,255,.8),-30px 0 26px 2px rgba(95,212,255,.35);animation:comet 4.5s ease-in-out infinite;animation-delay:1s}
+@keyframes comet{0%{left:0;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.ph{padding:30px 28px 26px;gap:12px;min-height:600px;opacity:0;animation:reveal .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.8s + var(--p)*.6s)}
+.ph .wk{font:500 17px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cyan)}.ph .wk.g{color:var(--gold)}
+.ph h3{font-size:32px}
+.ph .dl li{position:relative;padding-left:28px;font-size:21px;line-height:1.38;color:var(--body);margin-top:6px;opacity:0;animation:appear .5s ease forwards;animation-delay:calc(1.6s + var(--p)*.6s + var(--j)*.3s)}
+.ph .dl li::before{content:'✓';position:absolute;left:0;color:#3ddc97;font-weight:700}
+.ph .ia{margin-top:8px;font:500 14px 'JetBrains Mono',monospace;letter-spacing:3px;color:#8fa3c4}.ph .ia.g{color:var(--gold)}
+.aic{display:flex;flex-wrap:wrap;gap:8px}
+.aic span{font:500 17px 'JetBrains Mono',monospace;color:var(--cyan);border:1px solid #2f6f8f;background:#0c2236;border-radius:20px;padding:6px 12px;box-shadow:0 0 0 rgba(95,212,255,0);animation:aion 2.8s ease-in-out infinite;animation-delay:calc(2.6s + var(--p)*.6s)}
+.aic.g span{color:var(--gold);border-color:#6b5a2a;background:#1d1a10}
+@keyframes aion{50%{box-shadow:0 0 22px rgba(95,212,255,.45)}}
+.ph .goal{margin-top:auto;padding-top:14px;border-top:1px solid #1d3150;font-size:21px;color:var(--cream)}
+.ph .goal b{font:600 14px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--gold);margin-right:8px}
+.typing{align-self:flex-start;display:flex;gap:6px;padding:14px 18px;border-radius:20px;background:#1a2638;overflow:hidden;animation:typ 1s ease 1.2s both}
+.typing i{width:9px;height:9px;border-radius:50%;background:#8fa3c4;animation:tdot 1s ease-in-out infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tdot{50%{transform:translateY(-5px);background:var(--cyan)}}
+.take{padding:18px 22px;gap:6px;width:340px}.take p:last-child{font-size:21px;color:var(--cream);line-height:1.35}
+.glow2{box-shadow:0 0 0 0 rgba(31,143,85,.6);animation:waglow 2s ease-out infinite}
+@keyframes waglow{to{box-shadow:0 0 0 18px rgba(31,143,85,0)}}
+body.print .find.seq li,body.print .pin2,body.print .cmp .k,body.print .verdict,body.print .ruleseq .card,body.print .ruleseq .ck,body.print .ph,body.print .ph .dl li,body.print .dstat .ok2{opacity:1!important}
+body.print .cmp.bad .k span:last-child::after{transform:scaleX(1)}
+body.print .laser,body.print .track .comet,body.print .typing{display:none}
+.dial{position:absolute;right:120px;top:250px;width:440px;height:440px}
+.dial circle{fill:none}.dial .d0{stroke:#16293f;stroke-width:14}
+.dial .d1{stroke:url(#none);stroke:var(--gold);stroke-width:14;stroke-linecap:round;stroke-dasharray:1382;stroke-dashoffset:1382;transform:rotate(-90deg);transform-origin:center;animation:dial 3s cubic-bezier(.2,.7,.2,1) .6s forwards;filter:drop-shadow(0 0 14px rgba(212,178,90,.6))}
+.dial .d2{stroke:#2f6f8f;stroke-width:2;stroke-dasharray:4 14;transform-origin:center;animation:spin 30s linear infinite}
+.dial .dn{font:600 180px 'Cormorant Garamond',serif;fill:var(--cream);text-anchor:middle}
+.dial .dm{font:500 20px 'JetBrains Mono',monospace;letter-spacing:4px;fill:var(--cyan);text-anchor:middle}
+@keyframes dial{to{stroke-dashoffset:0}}@keyframes spin{to{transform:rotate(360deg)}}
+body.print .dial .d1{stroke-dashoffset:0}
+.globe{position:absolute;left:1010px;top:110px;width:860px;height:860px;border:0;background:transparent}
+.hud{position:absolute;left:1010px;top:110px;width:860px;height:860px;pointer-events:none}
+.hud span{position:absolute;border-radius:50%}
+.hud .r1{inset:18px;border:2px dashed rgba(95,212,255,.22);animation:spin 60s linear infinite}
+.hud .r2{inset:-14px;border:1px solid rgba(212,178,90,.18);border-top-color:rgba(212,178,90,.7);animation:spin 9s linear infinite}
+.hud .sweep{inset:46px;background:conic-gradient(from 0deg,rgba(95,212,255,.16),transparent 18%);animation:spin 6s linear infinite;-webkit-mask:radial-gradient(circle,transparent 60%,#000 61%);mask:radial-gradient(circle,transparent 60%,#000 61%)}
+.htag{position:absolute;display:flex;align-items:center;gap:10px;font:500 16px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cream);background:rgba(8,18,32,.82);border:1px solid #23395c;border-radius:30px;padding:10px 18px;backdrop-filter:blur(4px)}
+.htag.t1{left:1300px;top:150px}.htag.t2{left:1530px;top:520px}.htag.t3{left:1160px;top:880px}
+.htag i{width:10px;height:10px;border-radius:50%;animation:blink 1.4s ease-in-out infinite}
+.dotg{background:var(--gold);box-shadow:0 0 10px var(--gold)}.dotc{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.lockup{font:500 22px 'JetBrains Mono',monospace;letter-spacing:5px;color:var(--cream)}.lockup b{color:var(--gold);font-weight:500;margin:0 8px}
+body.print .hud .sweep{display:none}
+.find.tight li{padding:12px 0;gap:4px 14px}.find.tight li strong{font-size:23px}.find.tight li span{font-size:18px}
+.rules.r5{grid-template-columns:repeat(5,1fr);gap:20px}.rules.r5 .card{min-height:300px;padding:28px}.rules.r5 .card h3{font-size:26px}.rules.r5 .card p{font-size:19px}
+.err500 img{height:110px;object-fit:cover}
+.mk.sm{gap:10px}.mk.sm h3{font-size:30px}.mk.sm li{font-size:22px}
+.cmp.bad .k:first-of-type span:last-child::after{display:none}
+
+/* ===== Variant B · A VIAGEM ===== */
+section{padding-top:138px}
+section.s-night{background:linear-gradient(165deg,#040a18 0%,#091630 60%,#10284a 100%)}
+section.s-dusk{background:linear-gradient(170deg,#060d1f 0%,#0d1a38 50%,#1b2250 80%,#33264f 100%)}
+section.s-dawn{background:linear-gradient(180deg,#071221 0%,#0e2038 45%,#27294a 74%,#5a3a4f 92%,#8a5a49 100%)}
+section.s-sun{background:linear-gradient(180deg,#0a1830 0%,#1a2d55 38%,#5a4560 70%,#c07f4c 92%,#e9b062 100%)}
+.s-dawn .footer,.s-sun .footer{color:#f2ead8}
+.stars{position:absolute;left:0;top:0;width:2px;height:2px;border-radius:50%;pointer-events:none}
+.stars.a{box-shadow:275px 129px 0 0px rgba(255,255,255,0.5),1014px 920px 0 0px rgba(255,255,255,0.9),777px 429px 0 0px rgba(255,255,255,0.7),58px 798px 0 0px rgba(255,255,255,0.9),1561px 4px 0 1px rgba(255,255,255,0.7),545px 468px 0 1px rgba(255,255,255,0.5),1846px 650px 0 0px rgba(255,255,255,0.5),52px 18px 0 0px rgba(255,255,255,0.9),443px 864px 0 1px rgba(255,255,255,0.5),1080px 454px 0 0px rgba(255,255,255,0.7),1132px 477px 0 0px rgba(255,255,255,0.5),1386px 448px 0 0px rgba(255,255,255,0.7),1897px 44px 0 0px rgba(255,255,255,0.9),1888px 204px 0 0px rgba(255,255,255,0.9),1482px 607px 0 0px rgba(255,255,255,0.9),681px 1025px 0 0px rgba(255,255,255,0.9),1699px 388px 0 0px rgba(255,255,255,0.7),1203px 1022px 0 1px rgba(255,255,255,0.7),1206px 70px 0 0px rgba(255,255,255,0.5),1523px 827px 0 0px rgba(255,255,255,0.9),354px 751px 0 1px rgba(255,255,255,0.9),1588px 767px 0 0px rgba(255,255,255,0.7),1359px 1041px 0 0px rgba(255,255,255,0.5),1066px 805px 0 0px rgba(255,255,255,0.7),1500px 60px 0 0px rgba(255,255,255,0.5),631px 806px 0 1px rgba(255,255,255,0.5),345px 1028px 0 0px rgba(255,255,255,0.5),1578px 408px 0 1px rgba(255,255,255,0.9),475px 828px 0 1px rgba(255,255,255,0.7),1735px 723px 0 0px rgba(255,255,255,0.7),1350px 11px 0 0px rgba(255,255,255,0.9),1049px 264px 0 1px rgba(255,255,255,0.9),420px 872px 0 0px rgba(255,255,255,0.7),1781px 746px 0 1px rgba(255,255,255,0.9),409px 1033px 0 0px rgba(255,255,255,0.7),1665px 730px 0 0px rgba(255,255,255,0.7),3px 678px 0 0px rgba(255,255,255,0.9),57px 470px 0 1px rgba(255,255,255,0.5),1127px 370px 0 0px rgba(255,255,255,0.9),1632px 522px 0 0px rgba(255,255,255,0.9),144px 170px 0 0px rgba(255,255,255,0.7),29px 575px 0 0px rgba(255,255,255,0.7),224px 378px 0 0px rgba(255,255,255,0.7),142px 342px 0 0px rgba(255,255,255,0.7),1080px 344px 0 1px rgba(255,255,255,0.7),1327px 603px 0 0px rgba(255,255,255,0.9),659px 1016px 0 0px rgba(255,255,255,0.5),48px 638px 0 0px rgba(255,255,255,0.7),862px 385px 0 0px rgba(255,255,255,0.5),519px 1044px 0 0px rgba(255,255,255,0.9),884px 42px 0 0px rgba(255,255,255,0.5),813px 299px 0 0px rgba(255,255,255,0.9),328px 912px 0 1px rgba(255,255,255,0.9),1388px 873px 0 1px rgba(255,255,255,0.5),1291px 1057px 0 0px rgba(255,255,255,0.5),1072px 62px 0 0px rgba(255,255,255,0.9),1179px 657px 0 1px rgba(255,255,255,0.9),873px 120px 0 1px rgba(255,255,255,0.7),257px 434px 0 0px rgba(255,255,255,0.7),144px 156px 0 0px rgba(255,255,255,0.7),1523px 324px 0 0px rgba(255,255,255,0.9),516px 267px 0 0px rgba(255,255,255,0.9),1799px 77px 0 1px rgba(255,255,255,0.5),1844px 943px 0 0px rgba(255,255,255,0.9),1275px 1042px 0 0px rgba(255,255,255,0.7),410px 710px 0 0px rgba(255,255,255,0.5),1174px 886px 0 1px rgba(255,255,255,0.5),1008px 213px 0 1px rgba(255,255,255,0.7),606px 1032px 0 0px rgba(255,255,255,0.5),666px 823px 0 0px rgba(255,255,255,0.5);animation:twk 4s ease-in-out infinite alternate}
+.stars.b{box-shadow:1767px 115px 0 0px rgba(255,255,255,0.5),739px 346px 0 1px rgba(255,255,255,0.9),1748px 631px 0 0px rgba(255,255,255,0.9),434px 73px 0 1px rgba(255,255,255,0.9),324px 882px 0 1px rgba(255,255,255,0.7),1645px 1042px 0 0px rgba(255,255,255,0.9),1916px 911px 0 1px rgba(255,255,255,0.7),1845px 73px 0 0px rgba(255,255,255,0.7),952px 652px 0 0px rgba(255,255,255,0.7),1826px 1076px 0 0px rgba(255,255,255,0.9),363px 483px 0 0px rgba(255,255,255,0.5),361px 665px 0 0px rgba(255,255,255,0.5),1044px 1044px 0 0px rgba(255,255,255,0.9),1381px 372px 0 0px rgba(255,255,255,0.7),1504px 1075px 0 0px rgba(255,255,255,0.9),724px 741px 0 0px rgba(255,255,255,0.5),1544px 818px 0 1px rgba(255,255,255,0.9),944px 511px 0 0px rgba(255,255,255,0.7),1894px 1020px 0 1px rgba(255,255,255,0.9),1702px 724px 0 1px rgba(255,255,255,0.7),1842px 944px 0 0px rgba(255,255,255,0.9),1486px 935px 0 0px rgba(255,255,255,0.9),454px 664px 0 1px rgba(255,255,255,0.5),1795px 549px 0 0px rgba(255,255,255,0.7),621px 1032px 0 1px rgba(255,255,255,0.9),1039px 832px 0 0px rgba(255,255,255,0.9),425px 1001px 0 1px rgba(255,255,255,0.7),1913px 154px 0 0px rgba(255,255,255,0.9),17px 391px 0 1px rgba(255,255,255,0.5),120px 100px 0 0px rgba(255,255,255,0.9),464px 217px 0 1px rgba(255,255,255,0.5),1748px 544px 0 0px rgba(255,255,255,0.5),1803px 123px 0 0px rgba(255,255,255,0.9),1555px 65px 0 0px rgba(255,255,255,0.7),737px 352px 0 0px rgba(255,255,255,0.9),48px 169px 0 0px rgba(255,255,255,0.5),51px 83px 0 1px rgba(255,255,255,0.5),764px 523px 0 0px rgba(255,255,255,0.5),1504px 376px 0 1px rgba(255,255,255,0.9),3px 789px 0 1px rgba(255,255,255,0.5),1626px 507px 0 0px rgba(255,255,255,0.5),8px 704px 0 1px rgba(255,255,255,0.9),1520px 231px 0 0px rgba(255,255,255,0.7),1000px 63px 0 0px rgba(255,255,255,0.7),1129px 93px 0 0px rgba(255,255,255,0.7),1766px 314px 0 0px rgba(255,255,255,0.5),191px 647px 0 0px rgba(255,255,255,0.5),917px 261px 0 1px rgba(255,255,255,0.9),1599px 804px 0 0px rgba(255,255,255,0.9),671px 294px 0 0px rgba(255,255,255,0.7);animation:twk 5.5s ease-in-out -2s infinite alternate}
+@keyframes twk{from{opacity:.35}to{opacity:1}}
+.horizon{position:absolute;left:0;right:0;bottom:0;height:420px;pointer-events:none;background:radial-gradient(ellipse 70% 100% at 50% 100%,rgba(240,170,90,.34),transparent 70%)}
+.horizon.lo{height:300px;opacity:.6}
+/* route bar */
+.route{position:absolute;left:128px;top:34px;width:1040px;height:62px;z-index:5}
+.route .ln{position:absolute;left:0;right:0;top:17px;height:2px;background:repeating-linear-gradient(90deg,#2a4166 0 10px,transparent 10px 18px)}
+.route .dn{position:absolute;left:0;top:16px;height:4px;margin-top:-1px;width:calc(var(--t)*1%);background:linear-gradient(90deg,var(--cyan),var(--gold));box-shadow:0 0 14px rgba(212,178,90,.6);animation:rgrow 1.4s cubic-bezier(.5,0,.2,1) both}
+@keyframes rgrow{from{width:calc(var(--f)*1%)}}
+.route .nd{position:absolute;top:10px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#0b1626;border:2px solid #3a4d6b}
+.route .nd.p{border-color:var(--gold);background:var(--gold)}
+.route .nd.c{border-color:#fff;background:var(--gold);box-shadow:0 0 0 7px rgba(212,178,90,.22),0 0 26px 8px rgba(212,178,90,.75);animation:ndp 1.6s ease-in-out infinite}
+@keyframes ndp{50%{box-shadow:0 0 0 12px rgba(212,178,90,.08),0 0 34px 12px rgba(212,178,90,.9)}}
+.route .lb{position:absolute;top:36px;transform:translateX(-50%);font:500 13px 'JetBrains Mono',monospace;letter-spacing:2px;color:#6f7d96;white-space:nowrap}
+.route .lb.p{color:#a9b4c8}.route .lb.c{color:var(--gold);font-weight:500}
+.route .pl{position:absolute;top:-2px;left:calc(var(--t)*1%);width:40px;height:40px;margin-left:-20px;animation:plfly 1.4s cubic-bezier(.5,0,.2,1) both;filter:drop-shadow(0 0 8px rgba(95,212,255,.9))}
+.route .pl svg{display:block;animation:bob 2.6s ease-in-out infinite}
+@keyframes plfly{from{left:calc(var(--f)*1%)}}
+@keyframes bob{50%{transform:translateY(-3px)}}
+.cp{position:absolute;right:128px;top:34px;width:540px;height:62px;border:1px solid #1f3a55;border-radius:12px;background:rgba(5,11,20,.88);padding:8px 16px;display:flex;flex-direction:column;gap:3px;z-index:5}
+.cp small{font:500 12px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--cyan);display:flex;gap:8px;align-items:center}
+.cp small i{width:8px;height:8px;border-radius:50%;background:#3ddc97;box-shadow:0 0 10px #3ddc97;animation:blink 1.2s ease-in-out infinite}
+.cp .cap{font:500 17px 'JetBrains Mono',monospace;color:#d6deeb;white-space:nowrap;width:max-content;animation:cptype calc(var(--n)*.05s) steps(var(--n)) 1.1s both}
+.cp .cap::after{content:'▍';color:var(--cyan);margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes cptype{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.wp{color:var(--cyan)}
+/* cover */
+.bp{position:relative;width:860px;height:262px;display:flex;border-radius:22px;background:linear-gradient(135deg,#f2ead8 0%,#e4d6b4 100%);color:#10213a;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(212,178,90,.25);animation:rise .9s cubic-bezier(.2,.7,.2,1) both,bpf 6s ease-in-out 1.5s infinite;animation-delay:.5s,1.5s}
+@keyframes bpf{50%{transform:translateY(-8px) rotate(-.4deg)}}
+.bp::before,.bp::after{content:'';position:absolute;right:236px;width:30px;height:30px;border-radius:50%;background:#0b1830;margin-right:-15px}
+.bp::before{top:-15px}.bp::after{bottom:-15px}
+.bp .m{flex:1;padding:22px 30px;display:flex;flex-direction:column;gap:8px;border-right:3px dashed #b9a26a}
+.bp .top{display:flex;justify-content:space-between;font:600 14px 'JetBrains Mono',monospace;letter-spacing:3px;color:#7a6a3c}
+.bp .rt{display:flex;align-items:center;gap:20px}
+.bp .rt div b{display:block;font:600 70px/1 'Cormorant Garamond',serif;color:#10213a}
+.bp .rt div small{font:600 15px 'JetBrains Mono',monospace;letter-spacing:3px;color:#7a6a3c}
+.bp .rt svg{flex:1;height:60px}
+.bp .rt .tr{stroke:#b08a2e;stroke-width:3;stroke-dasharray:8 9;fill:none;animation:dash 1.6s linear infinite}
+.bp .big{font:600 26px 'JetBrains Mono',monospace;letter-spacing:3px;color:#10213a}
+.bp .meta{display:flex;gap:30px;font:500 13px 'JetBrains Mono',monospace;letter-spacing:2px;color:#7a6a3c;margin-top:auto}
+.bp .meta b{display:block;font:600 19px 'JetBrains Mono',monospace;color:#10213a;letter-spacing:1px;margin-top:2px}
+.bp .st{width:236px;padding:22px 20px;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:space-between}
+.bp .bc{position:relative;width:100%;height:96px;background:repeating-linear-gradient(90deg,#10213a 0 3px,transparent 3px 6px,#10213a 6px 7px,transparent 7px 12px,#10213a 12px 16px,transparent 16px 18px);overflow:hidden}
+.bp .bc::after{content:'';position:absolute;top:0;bottom:0;width:6px;background:#e02f2f;box-shadow:0 0 14px #e02f2f;animation:scanx 2.2s ease-in-out infinite alternate}
+@keyframes scanx{from{left:0}to{left:calc(100% - 6px)}}
+.bp .st b{font:600 18px 'JetBrains Mono',monospace;letter-spacing:2px;color:#10213a;text-align:center;line-height:1.35}
+/* split-flap board */
+.board{background:#05080f;border:1px solid #243049;border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.board .bh{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:linear-gradient(90deg,#0d1730,#08101f);border-bottom:1px solid #243049;font:600 18px 'JetBrains Mono',monospace;letter-spacing:4px;color:#ffd75e}
+.board .bh span:last-child{color:#6f7d96;font-size:13px}
+.board .br{display:grid;grid-template-columns:var(--cols);column-gap:14px;align-items:center;padding:5px 22px;border-bottom:1px solid #0e1626;animation:reveal .5s ease both;animation-delay:calc(.6s + var(--k)*.32s)}
+.board .br.hd{font:500 12px 'JetBrains Mono',monospace;letter-spacing:3px;color:#5b6a86;padding:7px 22px;animation:none}
+.board .br span{white-space:nowrap}
+.board i{font-style:normal;display:inline-block;min-width:19px;height:34px;margin:0 1px;border-radius:3px;text-align:center;font:600 23px/34px 'JetBrains Mono',monospace;color:#ffd75e;background:linear-gradient(#1a2133 0 47%,#04060b 47% 53%,#161d2e 53%)}
+.board i.sp{background:none;min-width:11px}
+.board i.fl{color:#fff;background:linear-gradient(#26304a 0 47%,#04060b 47% 53%,#202a42 53%)}
+.board .c2 i{color:#d6deeb}.board .c3 i{color:#5fd4ff}.board .c4 i{color:#3ddc97}
+.board.sm i{min-width:17px;height:30px;font-size:20px;line-height:30px}
+/* stamps */
+.pass{position:relative;border:1px solid #2b4468;border-radius:26px;padding:28px 40px 22px;background:linear-gradient(160deg,rgba(15,33,56,.92),rgba(9,20,38,.92));box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.pass .ph2{display:flex;justify-content:space-between;font:500 15px 'JetBrains Mono',monospace;letter-spacing:4px;color:#6f7d96;margin-bottom:14px}
+.stamps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 30px}
+.stamp{position:relative;border:4px double var(--c);border-radius:18px;padding:22px 26px 20px;color:var(--c);transform:rotate(var(--r));animation:stampin .6s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(.9s + var(--j)*.7s);background:rgba(255,255,255,.015)}
+.stamp::after{content:'';position:absolute;inset:-6px;border-radius:24px;border:3px solid var(--c);opacity:0;animation:shock .9s ease-out both;animation-delay:calc(1.05s + var(--j)*.7s)}
+@keyframes stampin{from{opacity:0;transform:scale(2.6) rotate(calc(var(--r) - 16deg))}}
+@keyframes shock{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.25)}}
+.stamp .e{display:flex;justify-content:space-between;font:600 13px 'JetBrains Mono',monospace;letter-spacing:3px;opacity:.85}
+.stamp h3{font:600 40px/1.02 'Cormorant Garamond',serif;margin:8px 0 4px;color:var(--c)}
+.stamp .sg{font:600 19px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cream)}
+.stamp p{font-size:20px;line-height:1.4;color:var(--body);margin-top:8px}
+.mrz{margin-top:10px;font:500 17px 'JetBrains Mono',monospace;letter-spacing:5px;color:#3a4d6b;white-space:nowrap;overflow:hidden}
+/* flight levels */
+.fls{display:flex;align-items:flex-end;gap:16px;height:360px;margin-top:6px}
+.fls div{flex:1;position:relative;border-radius:12px 12px 0 0;background:linear-gradient(180deg,rgba(95,212,255,.5),rgba(95,212,255,.06));border:1px solid #2f6f8f;border-bottom:0;height:var(--h);transform-origin:bottom;animation:grow2 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(1.2s + var(--j)*.35s)}
+@keyframes grow2{from{transform:scaleY(0);opacity:0}}
+.fls div b{position:absolute;left:0;right:0;top:-30px;text-align:center;font:500 14px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--gold)}
+.fls div span{position:absolute;left:8px;right:8px;bottom:12px;text-align:center;font:600 17px 'JetBrains Mono',monospace;color:#fff;letter-spacing:1px}
+.fls div:last-child{background:linear-gradient(180deg,rgba(212,178,90,.55),rgba(212,178,90,.06));border-color:var(--gold)}
+/* stats small */
+.sg2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sg2 .card{min-height:0;padding:24px 26px;gap:6px}
+.sg2 .num{font-size:58px}.sg2 .txt{font-size:19px;line-height:1.35}
+/* map */
+.mapc{position:relative;width:880px;height:664px;flex:none;border-radius:22px;overflow:hidden;border:1px solid #2b4468;background:radial-gradient(ellipse at 40% 45%,#10294a 0%,#08142a 75%);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.mapc svg{position:absolute;left:0;top:0}
+.mapz{transform-origin:430px 300px;animation:mzoom 2.4s cubic-bezier(.3,0,.1,1) both}
+@keyframes mzoom{from{transform:scale(.28);opacity:.2}}
+.land{fill:url(#landg);stroke:var(--cyan);stroke-width:2.2;stroke-linejoin:round;filter:drop-shadow(0 0 14px rgba(95,212,255,.45))}
+.bord{fill:none;stroke:#3a5a82;stroke-width:1.6;stroke-dasharray:6 7}
+.mg{stroke:rgba(95,212,255,.08);stroke-width:1}
+.pin3{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.3,1.8,.5,1) both;animation-delay:calc(2.3s + var(--j)*.25s)}
+@keyframes pop{from{opacity:0;transform:scale(0) translateY(-20px)}}
+.pin3 .d{stroke:#fff;stroke-width:2}
+.pin3 .h{fill:none;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:halo 2.4s ease-out infinite;animation-delay:calc(2.8s + var(--j)*.25s)}
+.pl3{font:500 15px 'JetBrains Mono',monospace;letter-spacing:1px;fill:var(--cream);paint-order:stroke;stroke:#08142a;stroke-width:5px;animation:appear .5s ease both;animation-delay:calc(2.6s + var(--j)*.25s)}
+.arc3{fill:none;stroke:var(--gold);stroke-width:3.5;stroke-dasharray:12 12;animation:dash 1.8s linear infinite,arcin 1.6s ease both;animation-delay:0s,.2s;filter:drop-shadow(0 0 8px rgba(212,178,90,.8))}
+@keyframes arcin{from{opacity:0}}
+.mapc .lg{position:absolute;left:22px;bottom:18px;display:flex;gap:20px;font:500 15px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cream)}
+.mapc .lg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.mapc .zt{position:absolute;right:22px;top:18px;font:500 15px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--cyan);animation:blink 1.6s ease-in-out infinite}
+.paths{display:flex;flex-direction:column;gap:14px;flex:1}
+.paths .card{position:relative;padding:18px 28px;gap:4px;flex:1;min-height:0;opacity:1;animation:reveal .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.6s + var(--j)*.5s)}
+.paths .card h3{font-size:30px}.paths .card p{font-size:20px;line-height:1.4;color:var(--body)}
+.paths .card .q{position:absolute;right:26px;top:20px;font:500 13px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--gold)}
+/* landing */
+.land2{position:absolute;left:1120px;top:140px;width:720px;height:700px}
+.land2 .pinc{transform-box:fill-box;transform-origin:center;animation:halo 2.2s ease-out infinite}
+.take2{padding:18px 22px;gap:6px;width:300px}
+.hand{position:absolute;right:134px;bottom:118px;font:600 15px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--gold)}
+.demo .phone{margin-top:0;height:740px}
+.simtag{display:inline-block;font:600 15px 'JetBrains Mono',monospace;letter-spacing:3px;color:#febc2e;border:1px solid #6b5a2a;border-radius:20px;padding:5px 14px;background:#1d1a10;width:max-content}
+.phone .msg{font-size:19px}
+.typing.t2{animation:typ 1.2s ease var(--td) both}
+.engine.sm2{margin-top:0}
+.mini{display:flex;gap:10px;align-items:center;font:500 15px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--cyan)}
+.foot2{position:absolute;left:128px;right:128px;bottom:60px;display:flex;justify-content:space-between;font:500 20px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--mute)}
+body.print .cp .cap::after{display:none}
+.msg.a::before{content:'IA · UNO INTERNACIONAL'}
+.stack{display:flex;flex-direction:column-reverse;gap:10px;width:640px;flex:none}
+.stack div{border:1px solid var(--line);border-radius:14px;padding:20px 24px;background:#0f2138;font-size:23px;color:var(--cream);display:flex;justify-content:space-between;align-items:center;animation:reveal .6s ease both;animation-delay:calc(.8s + var(--j)*.5s)}
+.stack div span{font:500 14px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--mute)}
+.stack div.top{border-color:var(--gold);background:linear-gradient(90deg,#1d1a10,#0f2138);font-family:'Cormorant Garamond',serif;font-size:42px;padding:26px 24px}
+.stack div.base{border-color:#2f6f8f;background:#0c2236}
+.guar{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.guar .card{min-height:0;padding:24px 30px;gap:8px}
+.guar .no p.big{color:#ff8a8a}.guar .yes p.big{color:#3ddc97}
+.guar p.big{font:600 17px 'JetBrains Mono',monospace;letter-spacing:3px}
+.guar p.t{font-size:23px;line-height:1.4;color:var(--cream)}
+.cmp.big2{min-height:600px}.cmp.big2 .k{font-size:26px;padding:22px 0}.cmp.big2 .k span:first-child{font-size:22px}.cmp.big2 .verdict{font-size:23px}
+.find.roomy li{padding:20px 0;gap:6px 16px}.find.roomy li strong{font-size:28px}.find.roomy li span{font-size:21px}
+.board.roomy .br{padding:12px 22px}
+.sg2 .num{white-space:nowrap}
+</style></head><body>
+<div id="stage">
+<section id="capa" class="s-night " style="justify-content:flex-start;padding:150px 128px 110px">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:0.00;--t:0.00"><div class="ln"></div><div class="dn"></div><span class="nd c" style="left:0.00%"></span><span class="lb c" style="left:0.00%">CHAPECÓ</span><span class="nd " style="left:16.67%"></span><span class="lb " style="left:16.67%">SÃO PAULO</span><span class="nd " style="left:33.33%"></span><span class="lb " style="left:33.33%">LISBOA</span><span class="nd " style="left:50.00%"></span><span class="lb " style="left:50.00%">PLASENCIA</span><span class="nd " style="left:66.67%"></span><span class="lb " style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:39">Plano de voo traçado: Chapecó → Europa.</span></div>
+
+<iframe class="globe fadein" title="Globo com a rota Chapecó, Península Ibérica e América do Norte" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&#x27;utf-8&#x27;&gt;&lt;/head&gt;&lt;body&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;canvas id=&quot;c&quot;&gt;&lt;/canvas&gt;&lt;style&gt;html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:100%}&lt;/style&gt;&lt;script&gt;
+const L=&quot;000000003ff3ffff8000e000000300000000000000400787ffff800340000000200000000000001cbf807fff00000001801ffc00d800000003fce7401fff000000060e7ffff0e00001fe0c3f33f81ffe000078001fffffffff003ffffffffffffffffffff0500000000000005ffffffffffffffffffff28000000000000003fffffff1440e00001f7ffffffffffffffe01e8ffffe03a0000001f0ffffffffffffc6000501fffe03f0000030e7fffffffffff01c001000fffff7f800007007ffffffffffe0180000007ffff7fc00005bfffffffffffffc100000005fffffc4000007fffffffffffffc000000000fffff6200001ffffffffffffff4000000001ffffff000000fbf3e7fffffffe4000000001fffff0000007c4f073fffffff8c000000001ffffe000000780dff3ffffff708000000001ffffc0000007025ff3ffffff108000000000ffffc0000003f825ffffffff1700000000003fff00000007fc43ffffffff8000000000003ffb00000007fffff7ffffff8000000000001fc10000001ffffdf3ffffff80000000000007800000001ffffdfa1fffff00000000000003808000003ffffeff0ffffc00000000000003cc6000003ffffe7f03e3e800000000000000f80000003fffff7e03c3e0000000000000001e0000003fffffb80380f000000000000000020000003fffffc00380f020000000000000023f00001ffffff801002000000000000000007f80001ffffff000808060000000000000003ff000051ffff000014300000000000000007ff000000fffe00000c70000000000000000fff000000fffc00000ce80000000000000007ffe00000fff800000668180000000000000ffffc00007ff00000020c1e00000000000007fffe00003ff0000001c00e00000000000007fffc00003ff0000000080080000000000003fff800003ff8000000006400000000000003fff800007ff980000003e600000000000000fff800007ff300000007f600000000000000fff000003fc30000000fff00000000000000fff000003fe30000003fff80000000000000ff8000003fc20000003fffc0000000000000ff8000001fc00000003fffc0000000000000ff0000001f800000001fffc0000000000000ff0000000f000000001e3f80000000000000f80000000000000000101f80000000000001fc0000000000000000000700200000000001f00000000000000000000000200000000001e00000000000000000000100400000000001c00000000000000000000001800000000001c00000000000000000000000000000000003800000000000000000000000000000000001800000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&quot;,NR=57,NC=144,S=2.5,D=Math.PI/180;
+const c=document.getElementById(&#x27;c&#x27;),x=c.getContext(&#x27;2d&#x27;),W=c.width=900,H=c.height=900,R=360,CX=450,CY=450;
+const B=[];for(const h of L){const v=parseInt(h,16);for(let k=3;k&gt;=0;k--)B.push(v&gt;&gt;k&amp;1)}
+function u(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]}
+const P=[];for(let i=0;i&lt;NR;i++)for(let j=0;j&lt;NC;j++)if(B[i*NC+j])P.push(u(80-S*i,-180+S*j));
+const G=[];for(let la=-60;la&lt;=60;la+=30)for(let lo=-180;lo&lt;180;lo+=4)G.push(u(la,lo));for(let lo=-180;lo&lt;180;lo+=30)for(let la=-80;la&lt;=80;la+=4)G.push(u(la,lo));
+const C={sp:[-27.10,-52.62,&#x27;CHAPECÓ&#x27;],li:[38.72,-9.14,&#x27;LISBOA&#x27;],po:[41.15,-8.61],pl:[40.03,-6.09,&#x27;PLASENCIA&#x27;],sa:[40.96,-5.66],md:[40.42,-3.7],lo:[51.51,-0.13],ny:[40.71,-74],to:[43.65,-79.38,&#x27;TORONTO&#x27;]};
+const A=[&#x27;li&#x27;,&#x27;po&#x27;,&#x27;pl&#x27;,&#x27;sa&#x27;,&#x27;md&#x27;,&#x27;lo&#x27;,&#x27;ny&#x27;,&#x27;to&#x27;].map((k,i)=&gt;({a:u(C.sp[0],C.sp[1]),b:u(C[k][0],C[k][1]),hot:[&#x27;li&#x27;,&#x27;pl&#x27;,&#x27;md&#x27;].includes(k),i}));
+let rot=0,tl=0;
+function pj(p){const cr=Math.cos(rot),sr=Math.sin(rot);let X=p[0]*cr-p[2]*sr,Z=p[0]*sr+p[2]*cr;const ct=Math.cos(tl),st=Math.sin(tl);const Y=p[1]*ct-Z*st;Z=p[1]*st+Z*ct;return[CX+X*R,CY-Y*R,Z]}
+function sl(a,b,t){const d=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(d),k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s,h=1+0.28*Math.sin(Math.PI*t)*d/Math.PI;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h]}
+const t0=performance.now()-(parent.location.search.includes(&#x27;print&#x27;)?30000:0);
+function f(){const t=(performance.now()-t0)/1000;rot=(-22+16*Math.sin(t*0.12))*D;tl=14*D;x.clearRect(0,0,W,H);
+let g=x.createRadialGradient(CX-80,CY-90,40,CX,CY,R*1.25);g.addColorStop(0,&#x27;rgba(60,110,190,0.35)&#x27;);g.addColorStop(0.75,&#x27;rgba(13,27,46,0.15)&#x27;);g.addColorStop(1,&#x27;rgba(13,27,46,0)&#x27;);x.fillStyle=g;x.beginPath();x.arc(CX,CY,R*1.25,0,7);x.fill();
+x.strokeStyle=&#x27;rgba(95,212,255,0.35)&#x27;;x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,R,0,7);x.stroke();
+x.fillStyle=&quot;rgba(95,212,255,0.08)&quot;;for(const p of G){const q=pj(p);if(q[2]&gt;0){x.fillRect(q[0]-1,q[1]-1,2,2)}}
+for(const p of P){const q=pj(p);if(q[2]&gt;0.02){const a=0.25+0.7*q[2];x.fillStyle=&#x27;rgba(150,190,255,&#x27;+a.toFixed(2)+&#x27;)&#x27;;const r=1.2+1.6*q[2];x.beginPath();x.arc(q[0],q[1],r,0,7);x.fill()}}
+for(const A1 of A){const pr=Math.min(1,Math.max(0,(t-0.4-A1.i*0.15)/1.6));if(pr&lt;=0)continue;const n=60,m=Math.floor(n*pr);x.lineWidth=A1.hot?3:1.8;x.strokeStyle=A1.hot?&#x27;rgba(212,178,90,0.95)&#x27;:&#x27;rgba(212,178,90,0.55)&#x27;;x.beginPath();let on=false;for(let s=0;s&lt;=m;s++){const q=pj(sl(A1.a,A1.b,s/n));if(q[2]&gt;-0.15){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true}else on=false}x.stroke();
+if(pr&gt;=1){const ph=(t*0.35+A1.i*0.11)%1,q=pj(sl(A1.a,A1.b,ph));if(q[2]&gt;-0.15){const gg=x.createRadialGradient(q[0],q[1],0,q[0],q[1],14);gg.addColorStop(0,&#x27;rgba(255,236,180,1)&#x27;);gg.addColorStop(1,&#x27;rgba(212,178,90,0)&#x27;);x.fillStyle=gg;x.beginPath();x.arc(q[0],q[1],14,0,7);x.fill()}}}
+x.font=&#x27;600 24px Arial&#x27;;for(const k in C){const q=pj(u(C[k][0],C[k][1]));if(q[2]&lt;=0)continue;const pu=5+2.5*Math.sin(t*3+q[0]);x.fillStyle=&#x27;rgba(212,178,90,0.25)&#x27;;x.beginPath();x.arc(q[0],q[1],pu+7,0,7);x.fill();x.fillStyle=&#x27;#f2d98c&#x27;;x.beginPath();x.arc(q[0],q[1],4.5,0,7);x.fill();if(C[k][2]){x.fillStyle=&#x27;#f2ead8&#x27;;const w=x.measureText(C[k][2]).width;const lx=(k==&#x27;sp&#x27;||k==&#x27;pl&#x27;)?q[0]+16:q[0]-w-16;x.fillText(C[k][2],lx,q[1]+8)}}
+requestAnimationFrame(f)}
+f();&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<div class="hud fadein" aria-hidden="true"><span class="r1"></span><span class="r2"></span><span class="sweep"></span></div>
+<div class="htag t1 rise" style="--i:6"><i class="dotg"></i>CHAPECÓ → LISBOA · PLASENCIA · MADRI</div>
+<div class="htag t2 rise" style="--i:7"><i class="dotc"></i>⚡ IA 24/7 · PT · ES · EN</div>
+<div class="htag t3 rise" style="--i:8"><i class="dotg"></i>12 PARCEIRAS IBÉRICAS NA ROTA</div>
+<div class="col" style="gap:14px;position:relative"><p class="eyebrow rise">Reunião · 4 de dezembro de 2026</p><p class="lockup rise" style="--i:1">UNOCHAPECÓ <b>×</b> ALVES LIMITED GROUP</p></div>
+<div class="col" style="gap:26px;position:relative;max-width:960px;margin-top:34px">
+  <h1 class="rise" style="--i:2;font-size:96px">Nós levamos a Uno <em>até a Europa.</em></h1>
+  <p class="lead rise" style="--i:3;max-width:900px;font-size:29px">Não somos um agente de vendas. Somos o seu representante na Península Ibérica, com a fundação digital e a IA que fazem a ponte funcionar.</p>
+</div>
+<div class="bp" style="position:absolute;left:128px;bottom:112px">
+  <div class="m"><div class="top"><span>BOARDING PASS</span><span>ALVES AIR · ALV 0412</span></div>
+    <div class="rt"><div><small>DE</small><b>XAP</b></div><svg viewBox="0 0 300 60"><path class="tr" d="M4 52 Q150 -24 296 52"/><g><animateMotion dur="3s" repeatCount="indefinite" path="M4 52 Q150 -24 296 52" rotate="auto"/><path fill="#10213a" d="M12 0 L4 -3 L0 -9 L-3 -9 L0 -3 L-8 -2 L-10 -5 L-12 -5 L-11 0 L-12 5 L-10 5 L-8 2 L0 3 L-3 9 L0 9 L4 3 Z"/></g></svg><div><small>PARA</small><b>EUR</b></div></div>
+    <p class="big">UNOCHAPECÓ → EUROPA</p>
+    <div class="meta"><span>PASSAGEIRO<b>UNO · ARNI</b></span><span>ESCALAS<b>LIS · PLASENCIA · SLM</b></span><span>DATA<b>04 DEZ 2026</b></span></div></div>
+  <div class="st"><span style="font:600 13px 'JetBrains Mono',monospace;letter-spacing:3px;color:#7a6a3c">CLASSE</span><b>PARCERIA<br>EMBARQUE<br>AGORA</b><div class="bc"></div></div>
+</div>
+<div class="footer"><span>UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>01</span></div>
+</section>
+
+<section id="quem" class="s-night ">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:0.00;--t:16.67"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd c" style="left:16.67%"></span><span class="lb c" style="left:16.67%">SÃO PAULO</span><span class="nd " style="left:33.33%"></span><span class="lb " style="left:33.33%">LISBOA</span><span class="nd " style="left:50.00%"></span><span class="lb " style="left:50.00%">PLASENCIA</span><span class="nd " style="left:66.67%"></span><span class="lb " style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:41">Bases confirmadas: São Paulo e Plasencia.</span></div>
+
+<p class="eyebrow rise"><span class="wp">WAYPOINT 02</span> · Quem somos</p>
+<h2 class="rise" style="--i:1;font-size:64px">Brasileiros dos dois lados <em>do oceano.</em></h2>
+<div class="row" style="gap:44px;align-items:flex-start;margin-top:6px">
+  <div class="col" style="width:640px;flex:none;gap:26px">
+    <p class="lead rise" style="--i:2;font-size:28px">Vivemos a imigração, o estudo e o esporte no exterior. Hoje atendemos famílias, escolas, universidades e empresas entre o Brasil, a Europa e a América do Norte.</p>
+    <div class="brand rise" style="--i:4;--c:#c9a84c"><h3 style="font-size:28px">A·Connect</h3><p class="txt" style="font-size:21px">Internacionalização, sites e IA para instituições e empresas</p></div>
+    <div class="brand rise" style="--i:5;--c:#4a7fc9"><h3 style="font-size:28px">Study A Broad</h3><p class="txt" style="font-size:21px">Universidades na Europa, Reino Unido e América do Norte</p></div>
+    <div class="brand rise" style="--i:6;--c:#3db87a"><h3 style="font-size:28px">Vivir Sin Fronteras</h3><p class="txt" style="font-size:21px">Vistos, residência e cidadania na Espanha</p></div>
+    <div class="brand rise" style="--i:7;--c:#f56f00"><h3 style="font-size:28px">ProPath</h3><p class="txt" style="font-size:21px">Atletas e summer camps no Reino Unido</p></div>
+  </div>
+  <div class="col" style="flex:1;gap:22px">
+    <div class="board sm roomy"><div class="bh"><span>PARTIDAS · DEPARTURES</span><span>ALVES LIMITED GROUP</span></div><div class="br hd" style="--cols:300px 150px 1fr"><span>DESTINO</span><span>PAÍS</span><span>PAPEL</span></div><div class="br" style="--cols:300px 150px 1fr;--k:0"><span class="c1"><i data-c="S">S</i><i data-c="Ã">Ã</i><i data-c="O">O</i><i class="sp"> </i><i data-c="P">P</i><i data-c="A">A</i><i data-c="U">U</i><i data-c="L">L</i><i data-c="O">O</i></span><span class="c2"><i data-c="B">B</i><i data-c="R">R</i><i data-c="A">A</i><i data-c="S">S</i><i data-c="I">I</i><i data-c="L">L</i></span><span class="c3"><i data-c="B">B</i><i data-c="A">A</i><i data-c="S">S</i><i data-c="E">E</i></span></div><div class="br" style="--cols:300px 150px 1fr;--k:1"><span class="c1"><i data-c="P">P</i><i data-c="L">L</i><i data-c="A">A</i><i data-c="S">S</i><i data-c="E">E</i><i data-c="N">N</i><i data-c="C">C</i><i data-c="I">I</i><i data-c="A">A</i></span><span class="c2"><i data-c="E">E</i><i data-c="S">S</i><i data-c="P">P</i><i data-c="A">A</i><i data-c="N">N</i><i data-c="H">H</i><i data-c="A">A</i></span><span class="c3"><i data-c="B">B</i><i data-c="A">A</i><i data-c="S">S</i><i data-c="E">E</i><i class="sp"> </i><i data-c="·">·</i><i class="sp"> </i><i data-c="1">1</i><i data-c="H">H</i><i class="sp"> </i><i data-c="D">D</i><i data-c="E">E</i><i class="sp"> </i><i data-c="S">S</i><i data-c="A">A</i><i data-c="L">L</i><i data-c="A">A</i><i data-c="M">M</i><i data-c="A">A</i><i data-c="N">N</i><i data-c="C">C</i><i data-c="A">A</i></span></div><div class="br" style="--cols:300px 150px 1fr;--k:2"><span class="c1"><i data-c="L">L</i><i data-c="I">I</i><i data-c="S">S</i><i data-c="B">B</i><i data-c="O">O</i><i data-c="A">A</i></span><span class="c2"><i data-c="P">P</i><i data-c="O">O</i><i data-c="R">R</i><i data-c="T">T</i><i data-c="U">U</i><i data-c="G">G</i><i data-c="A">A</i><i data-c="L">L</i></span><span class="c3"><i data-c="E">E</i><i data-c="N">N</i><i data-c="G">G</i><i data-c="E">E</i><i data-c="N">N</i><i data-c="H">H</i><i data-c="A">A</i><i data-c="R">R</i><i data-c="I">I</i><i data-c="A">A</i></span></div><div class="br" style="--cols:300px 150px 1fr;--k:3"><span class="c1"><i data-c="T">T</i><i data-c="O">O</i><i data-c="R">R</i><i data-c="O">O</i><i data-c="N">N</i><i data-c="T">T</i><i data-c="O">O</i></span><span class="c2"><i data-c="C">C</i><i data-c="A">A</i><i data-c="N">N</i><i data-c="A">A</i><i data-c="D">D</i><i data-c="Á">Á</i></span><span class="c3"><i data-c="O">O</i><i data-c="P">P</i><i data-c="E">E</i><i data-c="R">R</i><i data-c="A">A</i><i data-c="Ç">Ç</i><i data-c="Ã">Ã</i><i data-c="O">O</i></span></div><div class="br" style="--cols:300px 150px 1fr;--k:4"><span class="c1"><i data-c="E">E</i><i data-c="S">S</i><i data-c="T">T</i><i data-c="A">A</i><i data-c="D">D</i><i data-c="O">O</i><i data-c="S">S</i><i class="sp"> </i><i data-c="U">U</i><i data-c="N">N</i><i data-c="I">I</i><i data-c="D">D</i><i data-c="O">O</i><i data-c="S">S</i></span><span class="c2"><i data-c="E">E</i><i data-c="U">U</i><i data-c="A">A</i></span><span class="c3"><i data-c="O">O</i><i data-c="P">P</i><i data-c="E">E</i><i data-c="R">R</i><i data-c="A">A</i><i data-c="Ç">Ç</i><i data-c="Ã">Ã</i><i data-c="O">O</i></span></div></div>
+    <div class="row rise" style="--i:8;gap:30px;margin-top:30px">
+      <div class="person"><img src="../../apresentacao/img/lucas.jpg" alt=""><p><strong>Lucas Alves</strong>Cofundador · seu contato</p></div>
+      <div class="person"><img src="../../apresentacao/img/thais.jpg" alt=""><p><strong>Thaís Alves</strong>Operações · imigração</p></div>
+      <div class="person"><img src="../../apresentacao/img/joyce.jpg" alt=""><p><strong>Joyce Alves</strong>Jurídico · advogada</p></div>
+    </div>
+  </div>
+</div>
+<div class="footer"><span>UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>02</span></div>
+</section>
+
+<section id="mercados" class="s-night " style="padding-top:132px;gap:20px">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:16.67;--t:16.67"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd c" style="left:16.67%"></span><span class="lb c" style="left:16.67%">SÃO PAULO</span><span class="nd " style="left:33.33%"></span><span class="lb " style="left:33.33%">LISBOA</span><span class="nd " style="left:50.00%"></span><span class="lb " style="left:50.00%">PLASENCIA</span><span class="nd " style="left:66.67%"></span><span class="lb " style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:37">Seis mercados. Nenhum cliente citado.</span></div>
+
+<p class="eyebrow rise"><span class="wp">WAYPOINT 03</span> · Onde já trabalhamos</p>
+<h2 class="rise" style="--i:1;font-size:64px">Carimbos de verdade. <em>Internacionalização em todas as áreas.</em></h2>
+<div class="pass rise" style="--i:2"><div class="ph2"><span>ALVES LIMITED GROUP · PASSAPORTE DE MERCADOS</span><span>6 CARIMBOS</span></div>
+<div class="stamps"><div class="stamp" style="--c:#d4b25a;--r:-3deg;--j:0"><div class="e"><span>ENTRADA · ENTRY</span><span>01/06</span></div><h3>BRASIL</h3><p class="sg">ESCOLAS E UNIVERSIDADES</p><p>Parcerias internacionais, sites e captação para instituições de ensino brasileiras.</p></div><div class="stamp" style="--c:#5fd4ff;--r:2deg;--j:1"><div class="e"><span>ENTRADA · ENTRY</span><span>02/06</span></div><h3>TORONTO · CANADÁ</h3><p class="sg">INDÚSTRIA METALÚRGICA</p><p>Fábrica de importação e exportação: software e IA no dia a dia da operação.</p></div><div class="stamp" style="--c:#3ddc97;--r:-2deg;--j:2"><div class="e"><span>ENTRADA · ENTRY</span><span>03/06</span></div><h3>BRASIL → EUROPA</h3><p class="sg">INDÚSTRIA EXPORTADORA</p><p>Empresa brasileira que já exporta para o mundo e que estamos trazendo para a Europa.</p></div><div class="stamp" style="--c:#ff8a8a;--r:3deg;--j:3"><div class="e"><span>ENTRADA · ENTRY</span><span>04/06</span></div><h3>PORTUGAL · HOLANDA</h3><p class="sg">ESCOLA INTERNACIONAL</p><p>Operação de ensino nos dois países: admissões, comunicação e processos.</p></div><div class="stamp" style="--c:#d4b25a;--r:-2deg;--j:4"><div class="e"><span>ENTRADA · ENTRY</span><span>05/06</span></div><h3>ESPANHA</h3><p class="sg">EMPRESA LOCAL</p><p>Base em Plasencia, a uma hora de Salamanca: presença física na Península.</p></div><div class="stamp" style="--c:#5fd4ff;--r:2deg;--j:5"><div class="e"><span>ENTRADA · ENTRY</span><span>06/06</span></div><h3>REINO UNIDO</h3><p class="sg">SUMMER CAMPS</p><p>Camps de futebol na Inglaterra para jovens brasileiros, com a ProPath.</p></div></div>
+<p class="mrz">P&lt;ALV&lt;&lt;GROUP&lt;&lt;BRA&lt;ESP&lt;PRT&lt;CAN&lt;NLD&lt;GBR&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</p></div>
+<div class="footer"><span>UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>03</span></div>
+</section>
+
+<section id="portfolio" class="s-night " style="padding-top:132px;gap:14px">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:16.67;--t:33.33"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd c" style="left:33.33%"></span><span class="lb c" style="left:33.33%">LISBOA</span><span class="nd " style="left:50.00%"></span><span class="lb " style="left:50.00%">PLASENCIA</span><span class="nd " style="left:66.67%"></span><span class="lb " style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:35">Cinco sites no ar, rolando ao vivo.</span></div>
+
+<p class="eyebrow rise"><span class="wp">WAYPOINT 04</span> · Portfólio · o que está no ar</p>
+<h2 class="rise" style="--i:1;font-size:60px">Não mostramos promessas. <em>Mostramos o que funciona.</em></h2>
+<div class="kpis rise" style="--i:2"><span><b>5</b> sites</span><span><b>3</b> idiomas · PT · ES · EN</span><span><b>IA</b> em produção</span><span><b>100%</b> pensado para o celular</span></div>
+<div class="phones">
+<div class="pcol rise" style="--i:3;--c:#d4b25a"><div class="iphone" style="--w:214px;--h:436px"><div class="island"></div><div class="screen"><img src="../timbauba/img/m-grupo.jpg" alt="Site do Alves Limited Group" style="--d:26s;--dl:-0s"></div><p class="purl">alveslimitedgroup.com</p></div><h4>Alves Limited Group</h4><ul class="pts"><li>Porta de entrada das marcas</li><li>PT, ES e EN</li></ul></div>
+<div class="pcol rise" style="--i:4;--c:#4a7fc9"><div class="iphone" style="--w:214px;--h:436px"><div class="island"></div><div class="screen"><img src="../timbauba/img/m-estudar.jpg" alt="Site do Study A Broad" style="--d:26s;--dl:-14s"></div><p class="purl">/estudar</p></div><h4>Study A Broad</h4><ul class="pts"><li>Universidades em 8 países</li><li>Do curso ao visto</li></ul></div>
+<div class="pcol rise" style="--i:5;--c:#C8102E"><div class="iphone" style="--w:214px;--h:436px"><div class="island"></div><div class="screen"><img src="../timbauba/img/m-vsf.jpg" alt="Site da Vivir Sin Fronteras" style="--d:28s;--dl:-9s"></div><p class="purl">/vsf</p></div><h4>Vivir Sin Fronteras</h4><ul class="pts"><li>Vistos e residência</li><li>Diagnóstico e WhatsApp</li></ul></div>
+<div class="pcol rise" style="--i:6;--c:#f56f00"><div class="iphone" style="--w:214px;--h:436px"><div class="island"></div><div class="screen"><img src="../timbauba/img/m-propath.jpg" alt="Site da ProPath" style="--d:30s;--dl:-4s"></div><p class="purl">/propath</p></div><h4>ProPath</h4><ul class="pts"><li>Camps no Reino Unido</li><li>Gestão de atletas</li></ul></div>
+<div class="pcol rise" style="--i:7;--c:#c9a84c"><div class="iphone" style="--w:214px;--h:436px"><div class="island"></div><div class="screen"><img src="../timbauba/img/m-connect.jpg" alt="Site da A·Connect" style="--d:24s;--dl:-7s"></div><p class="purl">/connect</p></div><h4>A·Connect</h4><ul class="pts"><li>Sites com SEO e IA</li><li>Internacionalização</li></ul></div>
+</div>
+<div class="footer"><span>UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>04</span></div>
+</section>
+
+<section id="tech" class="s-dusk " style="flex-direction:row;gap:64px;align-items:center">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:33.33;--t:33.33"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd c" style="left:33.33%"></span><span class="lb c" style="left:33.33%">LISBOA</span><span class="nd " style="left:50.00%"></span><span class="lb " style="left:50.00%">PLASENCIA</span><span class="nd " style="left:66.67%"></span><span class="lb " style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:39">Motores ligados: sites, IA e automação.</span></div>
+
+<div class="col" style="flex:1;gap:22px;position:relative">
+  <p class="eyebrow cy rise"><span class="wp">WAYPOINT 05</span> · Os motores do grupo</p>
+  <h2 class="rise" style="--i:1;font-size:66px">Antes da ponte, <em>a fundação.</em></h2>
+  <p class="lead rise" style="--i:2;font-size:27px">A A·Connect, com a engenharia da Chama Inteligente em Lisboa, cuida de sites, inteligência artificial e automação. É a mesma equipe que faz a ponte com a Europa.</p>
+  <ul class="pts big rise" style="--i:3">
+    <li><b>Sites</b> em vários idiomas, rápidos e encontráveis no Google e no ChatGPT</li>
+    <li><b>IA no WhatsApp e no site</b>, respondendo 24 horas</li>
+    <li><b>Software sob medida</b>, um setor de cada vez</li>
+  </ul>
+</div>
+<div class="card hot rise" style="--i:4;width:700px;flex:none;padding:34px 38px;gap:14px;position:relative">
+  <p class="tag g">IA SEM LIMITES · NÍVEIS DE VOO</p>
+  <h3 style="font-size:36px;font-family:'Cormorant Garamond',serif">Começa numa área. <em style="color:var(--gold);font-style:normal">Sobe quando a Uno quiser.</em></h3>
+  <p class="txt" style="font-size:21px">Cada etapa reaproveita a anterior, como fazem as empresas que adotam IA aos poucos.</p>
+  <div class="fls" style="margin-top:34px">
+    <div style="--h:90px;--j:0"><b>FL1</b><span>ARNI</span></div><div style="--h:150px;--j:1"><b>FL2</b><span>VESTIBULAR</span></div>
+    <div style="--h:210px;--j:2"><b>FL3</b><span>PÓS</span></div><div style="--h:270px;--j:3"><b>FL4</b><span>SECRETARIA</span></div><div style="--h:330px;--j:4"><b>FL∞</b><span>…</span></div>
+  </div>
+</div>
+<div class="footer"><span>UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>05</span></div>
+</section>
+
+<section id="uno" class="s-dusk " style="padding-top:132px;gap:16px">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:33.33;--t:50.00"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd c" style="left:50.00%"></span><span class="lb c" style="left:50.00%">PLASENCIA</span><span class="nd " style="left:66.67%"></span><span class="lb " style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:42">12 parceiras ibéricas na rota. Embarcando.</span></div>
+
+<p class="eyebrow rise"><span class="wp">WAYPOINT 06</span> · O que vimos na Unochapecó</p>
+<h2 class="rise" style="--i:1;font-size:60px">Os acordos já existem. <em>Falta quem os ative do lado de lá.</em></h2>
+<div class="row" style="gap:36px;align-items:flex-start;margin-top:6px">
+  <div class="col" style="width:560px;flex:none;gap:18px">
+    <div class="sg2">
+      <div class="card stat ai rise" style="--i:2"><p class="num" data-count="55" data-suffix="+ anos">55+ anos</p><p class="txt">de ensino em Chapecó e São Lourenço do Oeste</p></div>
+      <div class="card stat rise" style="--i:3"><p class="num" data-count="47" data-suffix=" mil">47 mil</p><p class="txt">profissionais formados</p></div>
+      <div class="card stat hot glow rise" style="--i:4"><p class="num" data-count="12">12</p><p class="txt">parceiras na Espanha e em Portugal</p></div>
+      <div class="card stat rise" style="--i:5"><p class="num" data-count="12" data-suffix=" meses">12 meses</p><p class="txt">de mobilidade no exterior, com a ARNI</p></div>
+    </div>
+    <p class="txt rise" style="--i:6;font-size:16px;line-height:1.4">Fonte: uno.edu.br (/arni e /universidades-parceiras), conferido em 04/12/2026. A lista mostra só nomes: sem links, cursos, vagas ou prazos.</p>
+  </div>
+  <div style="flex:1"><div class="board sm" style="--rh:1"><div class="bh"><span>PARTIDAS · 4 ESPANHA · 8 PORTUGAL</span><span>CHAPECÓ → IBÉRIA</span></div><div class="br hd" style="--cols:150px 1fr 70px 200px"><span>VOO</span><span>DESTINO</span><span>PAÍS</span><span>STATUS</span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:0"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="1">1</i></span><span class="c2"><i data-c="U">U</i><i data-c=".">.</i><i class="sp"> </i><i data-c="D">D</i><i data-c="E">E</i><i class="sp"> </i><i data-c="S">S</i><i data-c="A">A</i><i data-c="L">L</i><i data-c="A">A</i><i data-c="M">M</i><i data-c="A">A</i><i data-c="N">N</i><i data-c="C">C</i><i data-c="A">A</i></span><span class="c3"><i data-c="E">E</i><i data-c="S">S</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:1"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="2">2</i></span><span class="c2"><i data-c="U">U</i><i data-c=".">.</i><i class="sp"> </i><i data-c="M">M</i><i data-c="I">I</i><i data-c="G">G</i><i data-c="U">U</i><i data-c="E">E</i><i data-c="L">L</i><i class="sp"> </i><i data-c="H">H</i><i data-c="E">E</i><i data-c="R">R</i><i data-c="N">N</i><i data-c="Á">Á</i><i data-c="N">N</i><i data-c="D">D</i><i data-c="E">E</i><i data-c="Z">Z</i></span><span class="c3"><i data-c="E">E</i><i data-c="S">S</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:2"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="3">3</i></span><span class="c2"><i data-c="U">U</i><i data-c=".">.</i><i class="sp"> </i><i data-c="R">R</i><i data-c="E">E</i><i data-c="Y">Y</i><i class="sp"> </i><i data-c="J">J</i><i data-c="U">U</i><i data-c="A">A</i><i data-c="N">N</i><i class="sp"> </i><i data-c="C">C</i><i data-c="A">A</i><i data-c="R">R</i><i data-c="L">L</i><i data-c="O">O</i><i data-c="S">S</i></span><span class="c3"><i data-c="E">E</i><i data-c="S">S</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:3"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="4">4</i></span><span class="c2"><i data-c="U">U</i><i data-c=".">.</i><i class="sp"> </i><i data-c="R">R</i><i data-c="O">O</i><i data-c="V">V</i><i data-c="I">I</i><i data-c="R">R</i><i data-c="A">A</i><i class="sp"> </i><i data-c="I">I</i><i class="sp"> </i><i data-c="V">V</i><i data-c="I">I</i><i data-c="R">R</i><i data-c="G">G</i><i data-c="I">I</i><i data-c="L">L</i><i data-c="I">I</i></span><span class="c3"><i data-c="E">E</i><i data-c="S">S</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:4"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="5">5</i></span><span class="c2"><i data-c="U">U</i><i data-c="N">N</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="E">E</i><i data-c="R">R</i><i data-c="S">S</i><i data-c="I">I</i><i data-c="D">D</i><i data-c="A">A</i><i data-c="D">D</i><i data-c="E">E</i><i class="sp"> </i><i data-c="D">D</i><i data-c="E">E</i><i class="sp"> </i><i data-c="L">L</i><i data-c="I">I</i><i data-c="S">S</i><i data-c="B">B</i><i data-c="O">O</i><i data-c="A">A</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:5"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="6">6</i></span><span class="c2"><i data-c="U">U</i><i data-c="N">N</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="E">E</i><i data-c="R">R</i><i data-c="S">S</i><i data-c="I">I</i><i data-c="D">D</i><i data-c="A">A</i><i data-c="D">D</i><i data-c="E">E</i><i class="sp"> </i><i data-c="D">D</i><i data-c="O">O</i><i class="sp"> </i><i data-c="M">M</i><i data-c="I">I</i><i data-c="N">N</i><i data-c="H">H</i><i data-c="O">O</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:6"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="7">7</i></span><span class="c2"><i data-c="C">C</i><i data-c="E">E</i><i data-c="S">S</i><i data-c="P">P</i><i data-c="U">U</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:7"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="8">8</i></span><span class="c2"><i data-c="E">E</i><i data-c="G">G</i><i data-c="A">A</i><i data-c="S">S</i><i class="sp"> </i><i data-c="M">M</i><i data-c="O">O</i><i data-c="N">N</i><i data-c="I">I</i><i data-c="Z">Z</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:8"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="0">0</i><i data-c="9">9</i></span><span class="c2"><i data-c="E">E</i><i data-c="S">S</i><i data-c="S">S</i><i class="sp"> </i><i data-c="N">N</i><i data-c="O">O</i><i data-c="R">R</i><i data-c="T">T</i><i data-c="E">E</i><i class="sp"> </i><i data-c="C">C</i><i data-c="R">R</i><i data-c="U">U</i><i data-c="Z">Z</i><i class="sp"> </i><i data-c="V">V</i><i data-c="E">E</i><i data-c="R">R</i><i data-c="M">M</i><i data-c="E">E</i><i data-c="L">L</i><i data-c="H">H</i><i data-c="A">A</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:9"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="1">1</i><i data-c="0">0</i></span><span class="c2"><i data-c="P">P</i><i data-c="O">O</i><i data-c="L">L</i><i data-c="I">I</i><i data-c="T">T</i><i data-c="É">É</i><i data-c="C">C</i><i data-c="N">N</i><i data-c="I">I</i><i data-c="C">C</i><i data-c="O">O</i><i class="sp"> </i><i data-c="D">D</i><i data-c="A">A</i><i class="sp"> </i><i data-c="G">G</i><i data-c="U">U</i><i data-c="A">A</i><i data-c="R">R</i><i data-c="D">D</i><i data-c="A">A</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:10"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="1">1</i><i data-c="1">1</i></span><span class="c2"><i data-c="P">P</i><i data-c="O">O</i><i data-c="L">L</i><i data-c="I">I</i><i data-c="T">T</i><i data-c="É">É</i><i data-c="C">C</i><i data-c="N">N</i><i data-c="I">I</i><i data-c="C">C</i><i data-c="O">O</i><i class="sp"> </i><i data-c="D">D</i><i data-c="E">E</i><i class="sp"> </i><i data-c="B">B</i><i data-c="E">E</i><i data-c="J">J</i><i data-c="A">A</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div><div class="br" style="--cols:150px 1fr 70px 200px;--k:11"><span class="c1"><i data-c="U">U</i><i data-c="N">N</i><i data-c="O">O</i><i class="sp"> </i><i data-c="1">1</i><i data-c="2">2</i></span><span class="c2"><i data-c="P">P</i><i data-c="O">O</i><i data-c="L">L</i><i data-c="I">I</i><i data-c="T">T</i><i data-c=".">.</i><i class="sp"> </i><i data-c="C">C</i><i data-c="A">A</i><i data-c="S">S</i><i data-c="T">T</i><i data-c="E">E</i><i data-c="L">L</i><i data-c="O">O</i><i class="sp"> </i><i data-c="B">B</i><i data-c="R">R</i><i data-c="A">A</i><i data-c="N">N</i><i data-c="C">C</i><i data-c="O">O</i></span><span class="c3"><i data-c="P">P</i><i data-c="T">T</i></span><span class="c4"><i data-c="A">A</i><i class="sp"> </i><i data-c="A">A</i><i data-c="T">T</i><i data-c="I">I</i><i data-c="V">V</i><i data-c="A">A</i><i data-c="R">R</i></span></div></div></div>
+</div>
+<div class="footer"><span>UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>06</span></div>
+</section>
+
+<section id="diag" class="s-dusk " style="flex-direction:row;gap:50px;align-items:flex-start;padding-top:132px">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:50.00;--t:50.00"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd c" style="left:50.00%"></span><span class="lb c" style="left:50.00%">PLASENCIA</span><span class="nd " style="left:66.67%"></span><span class="lb " style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:40">Escaneando uno.edu.br: 5 pontos achados.</span></div>
+
+<div class="col" style="flex:1;gap:16px;position:relative">
+  <p class="eyebrow cy rise"><span class="wp">WAYPOINT 07</span> · ALVES.AI · radar</p>
+  <h2 class="rise" style="--i:1;font-size:54px">O parceiro europeu chega. <em>E encontra isto.</em></h2>
+  <ul class="find seq roomy">
+    <li style="--j:0"><b>01</b><strong>"English" que é português</strong><span>A bandeira dos EUA leva a /en-us, que mostra o portal inteiro em português.</span></li>
+    <li style="--j:1"><b>02</b><strong>Texto-modelo publicado</strong><span>Na página International Student: "go to the website of the Brazilian Embassy in [name from the student's home country]".</span></li>
+    <li style="--j:2"><b>03</b><strong>Nenhuma versão em espanhol</strong><span>Com 4 parceiras na Espanha e mais de 20 na América Latina.</span></li>
+    <li style="--j:3"><b>04</b><strong>Parceiras só como lista de nomes</strong><span>Sem cursos, vagas, prazos ou links: o estudante não sabe por onde começar.</span></li>
+    <li style="--j:4"><b>05</b><strong>Páginas de erro que o Google lê como válidas</strong><span>Endereços inexistentes respondem "200 OK" em vez de 404.</span></li>
+  </ul>
+</div>
+<div class="col rise" style="--i:2;width:860px;flex:none;gap:14px;margin-top:10px;position:relative">
+  <div class="shot scanwrap">
+    <div class="bar3"><i></i><i></i><i></i>uno.edu.br/international-student</div>
+    <img src="../unochapeco/img/intl.jpg" alt="Página International Student da Unochapecó com texto-modelo entre colchetes">
+    <div class="laser"></div>
+    <div class="pin2" style="left:590px;top:352px;--j:1"><span>2</span></div>
+  </div>
+  <div class="row" style="gap:14px;align-items:center">
+    <div class="shot scanwrap" style="width:370px"><div class="bar3"><i></i><i></i><i></i>uno.edu.br/en-us</div><img src="../unochapeco/img/en-us.jpg" alt="Versão en-us do portal, em português"><div class="laser" style="animation-delay:1.4s"></div><div class="pin2" style="left:170px;top:90px;--j:0"><span>1</span></div></div>
+    <div class="dstat" style="flex:1;font-size:15px;letter-spacing:1px;white-space:nowrap"><span class="live"></span><span>ESCANEANDO</span><span class="sep">·</span><span><b data-count="5">5</b> PONTOS</span><span class="sep">·</span><span class="ok2">PLANO PRONTO</span></div>
+  </div>
+</div>
+<div class="footer"><span>UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>07</span></div>
+</section>
+
+<section id="jornada" class="s-dusk " style="padding-top:132px;gap:20px">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:50.00;--t:66.67"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd p" style="left:50.00%"></span><span class="lb p" style="left:50.00%">PLASENCIA</span><span class="nd c" style="left:66.67%"></span><span class="lb c" style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:40">Simulação: a visita de uma coordenadora.</span></div>
+
+<p class="eyebrow rise"><span class="wp">WAYPOINT 08</span> · Simulação · a jornada de quem está na Europa</p>
+<h2 class="rise" style="--i:1;font-size:62px">Uma coordenadora em Salamanca procura a Uno. <em>O que ela encontra?</em></h2>
+<div class="row" style="margin-top:14px;gap:0;align-items:stretch">
+  <div class="card cmp big2 bad rise" style="--i:2"><p class="tag">HOJE · VOO COM TURBULÊNCIA</p>
+    <div class="k" style="--j:0"><span>Idioma</span><span>"English" em português</span></div>
+    <div class="k" style="--j:1"><span>Programas</span><span>lista de nomes, sem detalhes</span></div>
+    <div class="k" style="--j:2"><span>Contato</span><span>e-mail e telefone em horário do Brasil</span></div>
+    <div class="k" style="--j:3"><span>Na Europa</span><span>ninguém da Uno por perto</span></div>
+    <p class="verdict bad2">✕ O ACORDO FICA NO PAPEL</p>
+  </div>
+  <div class="flow rise" style="--i:3"><span></span><span></span><span></span><p>FUNDAÇÃO<br>CORRIGIDA</p></div>
+  <div class="card cmp big2 good glow rise" style="--i:4"><p class="tag g">DEPOIS · CÉU LIMPO</p>
+    <div class="k" style="--j:0"><span>Idioma</span><span>página internacional em EN e ES</span></div>
+    <div class="k" style="--j:1"><span>Programas</span><span>mobilidade, dupla titulação, curtos</span></div>
+    <div class="k" style="--j:2"><span>Contato</span><span>IA responde 24/7 e agenda a ARNI</span></div>
+    <div class="k" style="--j:3"><span>Na Europa</span><span>representante em Plasencia e Lisboa</span></div>
+    <p class="verdict good2">✓ O ACORDO VIRA MOVIMENTO</p>
+  </div>
+</div>
+<div class="footer"><span>SIMULAÇÃO ILUSTRATIVA · UNOCHAPECÓ × ALVES LIMITED GROUP</span><span>08</span></div>
+</section>
+
+<section id="fundacao" class="s-dusk " style="flex-direction:row;gap:70px;align-items:center">
+<div class="stars a"></div><div class="stars b"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:66.67;--t:66.67"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd p" style="left:50.00%"></span><span class="lb p" style="left:50.00%">PLASENCIA</span><span class="nd c" style="left:66.67%"></span><span class="lb c" style="left:66.67%">SALAMANCA</span><span class="nd " style="left:83.33%"></span><span class="lb " style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:42">Checklist de decolagem: fundação primeiro.</span></div>
+
+<div class="col" style="flex:1;gap:22px;position:relative">
+  <p class="eyebrow rise"><span class="wp">WAYPOINT 09</span> · Checklist de decolagem</p>
+  <h2 class="rise" style="--i:1;font-size:62px">Ponte sem fundação <em>não aguenta peso.</em></h2>
+  <p class="lead rise" style="--i:2;font-size:26px">Cada parceiro europeu, cada estudante e cada coordenador vai checar a Uno pelo site antes de responder. Com a base certa, cada conversa começa com confiança em vez de dúvida.</p>
+  <div class="guar rise" style="--i:3">
+    <div class="card no"><p class="big">✕ NÃO GARANTIMOS</p><p class="t">Que a internacionalização aconteça. As decisões acadêmicas e os acordos são da Uno e dos parceiros.</p></div>
+    <div class="card yes ai"><p class="big">✓ GARANTIMOS</p><p class="t">A fundação 100% correta e funcionando, e a nossa presença na Europa. Com isso, a chance de dar certo é muito maior.</p></div>
+  </div>
+</div>
+<div class="stack">
+  <div class="base" style="--j:0">Site corrigido, rápido, encontrável <span>FUNDAÇÃO</span></div>
+  <div class="base" style="--j:1">Página internacional EN · ES <span>FUNDAÇÃO</span></div>
+  <div class="base" style="--j:2">IA 24/7 no site e no WhatsApp <span>FUNDAÇÃO</span></div>
+  <div style="--j:3">Representação em Plasencia e Lisboa <span>PRESENÇA</span></div>
+  <div style="--j:4">Contato ativo com as 12 parceiras <span>PRESENÇA</span></div>
+  <div class="top" style="--j:5">Ponte Ibérica <span style="color:var(--gold)">DESTINO</span></div>
+</div>
+<div class="footer"><span>NOSSO PAPEL: FUNDAÇÃO 100% E PRESENÇA NA EUROPA · AS DECISÕES ACADÊMICAS SÃO DA UNO</span><span>09</span></div>
+</section>
+
+<section id="ponte" class="s-dawn " style="padding-top:132px;gap:16px">
+<div class="horizon"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:66.67;--t:83.33"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd p" style="left:50.00%"></span><span class="lb p" style="left:50.00%">PLASENCIA</span><span class="nd p" style="left:66.67%"></span><span class="lb p" style="left:66.67%">SALAMANCA</span><span class="nd c" style="left:83.33%"></span><span class="lb c" style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:39">Zoom na Península: 4 caminhos mapeados.</span></div>
+
+<p class="eyebrow rise"><span class="wp">WAYPOINT 10</span> · A Ponte Ibérica</p>
+<h2 class="rise" style="--i:1;font-size:62px">Quatro caminhos <em>entre Chapecó e a Península.</em></h2>
+<div class="row" style="gap:34px;align-items:stretch;margin-top:6px">
+  <div class="mapc fadein" style="--i:2"><svg viewBox="0 0 880 664" width="880" height="664"><defs><linearGradient id="landg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16406a"/><stop offset="1" stop-color="#0c2543"/></linearGradient></defs>
+<g class="mapz"><line class="mg" x1="0" y1="0" x2="0" y2="664"/><line class="mg" x1="55" y1="0" x2="55" y2="664"/><line class="mg" x1="110" y1="0" x2="110" y2="664"/><line class="mg" x1="165" y1="0" x2="165" y2="664"/><line class="mg" x1="220" y1="0" x2="220" y2="664"/><line class="mg" x1="275" y1="0" x2="275" y2="664"/><line class="mg" x1="330" y1="0" x2="330" y2="664"/><line class="mg" x1="385" y1="0" x2="385" y2="664"/><line class="mg" x1="440" y1="0" x2="440" y2="664"/><line class="mg" x1="495" y1="0" x2="495" y2="664"/><line class="mg" x1="550" y1="0" x2="550" y2="664"/><line class="mg" x1="605" y1="0" x2="605" y2="664"/><line class="mg" x1="660" y1="0" x2="660" y2="664"/><line class="mg" x1="715" y1="0" x2="715" y2="664"/><line class="mg" x1="770" y1="0" x2="770" y2="664"/><line class="mg" x1="825" y1="0" x2="825" y2="664"/><line class="mg" x1="0" y1="0" x2="880" y2="0"/><line class="mg" x1="0" y1="55" x2="880" y2="55"/><line class="mg" x1="0" y1="110" x2="880" y2="110"/><line class="mg" x1="0" y1="165" x2="880" y2="165"/><line class="mg" x1="0" y1="220" x2="880" y2="220"/><line class="mg" x1="0" y1="275" x2="880" y2="275"/><line class="mg" x1="0" y1="330" x2="880" y2="330"/><line class="mg" x1="0" y1="385" x2="880" y2="385"/><line class="mg" x1="0" y1="440" x2="880" y2="440"/><line class="mg" x1="0" y1="495" x2="880" y2="495"/><line class="mg" x1="0" y1="550" x2="880" y2="550"/><line class="mg" x1="0" y1="605" x2="880" y2="605"/><line class="mg" x1="0" y1="660" x2="880" y2="660"/>
+<path class="land" d="M83.2 110.0 L138.3 70.0 L181.2 38.0 L303.8 58.0 L420.2 66.0 L475.3 70.0 L531.7 76.4 L544.0 72.4 L610.2 114.0 L696.0 118.0 L757.2 142.0 L849.2 148.4 L846.1 190.0 L787.9 230.0 L729.7 254.0 L708.2 284.4 L653.1 358.0 L634.7 386.0 L665.3 446.0 L623.6 474.0 L610.2 534.0 L548.9 566.0 L502.9 595.6 L383.4 606.0 L325.2 654.0 L309.9 662.0 L267.0 622.0 L230.2 566.0 L168.9 582.0 L101.5 580.4 L110.7 506.0 L89.3 468.4 L70.9 439.6 L77.0 394.0 L95.4 374.0 L107.7 330.0 L119.9 290.0 L119.9 250.0 L110.7 206.0 L113.8 166.0 L95.4 142.0 Z"/><path class="bord" d="M109.5 192.4 L150.6 174.0 L218.0 186.0 L273.1 218.0 L233.3 262.0 L227.2 318.0 L224.1 374.0 L205.7 414.0 L224.1 454.0 L193.5 486.0 L199.6 534.0 L199.6 566.0"/>
+<text x="383" y="422" font-family="JetBrains Mono" font-size="20" letter-spacing="10" fill="#3a5a82" text-anchor="middle">ESPANHA</text>
+<text x="157" y="546" font-family="JetBrains Mono" font-size="14" letter-spacing="5" fill="#3a5a82" text-anchor="middle">PORTUGAL</text>
+<path class="arc3" d="M -20 640 Q 120 150 279.9 339.6"/>
+<g style="--j:0"><g class="pin3" style="--j:0"><circle class="h" cx="306.2" cy="265.2" r="10" stroke="#5fd4ff"/><circle class="d" cx="306.2" cy="265.2" r="8" fill="#5fd4ff"/></g><text class="pl3" x="320.2" y="251.2" text-anchor="start">SALAMANCA</text></g><g style="--j:1"><g class="pin3" style="--j:1"><circle class="h" cx="610.2" cy="480.4" r="10" stroke="#5fd4ff"/><circle class="d" cx="610.2" cy="480.4" r="8" fill="#5fd4ff"/></g><text class="pl3" x="596.2" y="486.4" text-anchor="end">ELCHE</text></g><g style="--j:2"><g class="pin3" style="--j:2"><circle class="h" cx="415.9" cy="316.4" r="10" stroke="#5fd4ff"/><circle class="d" cx="415.9" cy="316.4" r="8" fill="#5fd4ff"/></g><text class="pl3" x="429.9" y="302.4" text-anchor="start">MADRI · URJC</text></g><g style="--j:3"><g class="pin3" style="--j:3"><circle class="h" cx="729.7" cy="252.4" r="10" stroke="#5fd4ff"/><circle class="d" cx="729.7" cy="252.4" r="8" fill="#5fd4ff"/></g><text class="pl3" x="715.7" y="240.4" text-anchor="end">TARRAGONA</text></g><g style="--j:4"><g class="pin3" style="--j:4"><circle class="h" cx="93.0" cy="444.4" r="10" stroke="#d4b25a"/><circle class="d" cx="93.0" cy="444.4" r="8" fill="#d4b25a"/></g><text class="pl3" x="79.0" y="440.4" text-anchor="end">LISBOA</text></g><g style="--j:5"><g class="pin3" style="--j:5"><circle class="h" cx="92.3" cy="449.2" r="10" stroke="#d4b25a"/><circle class="d" cx="92.3" cy="449.2" r="8" fill="#d4b25a"/></g><text class="pl3" x="78.3" y="471.2" text-anchor="end">ALMADA</text></g><g style="--j:6"><g class="pin3" style="--j:6"><circle class="h" cx="138.3" cy="218.0" r="10" stroke="#d4b25a"/><circle class="d" cx="138.3" cy="218.0" r="8" fill="#d4b25a"/></g><text class="pl3" x="152.3" y="208.0" text-anchor="start">BRAGA</text></g><g style="--j:7"><g class="pin3" style="--j:7"><circle class="h" cx="132.2" cy="250.0" r="10" stroke="#d4b25a"/><circle class="d" cx="132.2" cy="250.0" r="8" fill="#d4b25a"/></g><text class="pl3" x="118.2" y="256.0" text-anchor="end">PORTO</text></g><g style="--j:8"><g class="pin3" style="--j:8"><circle class="h" cx="133.4" cy="274.8" r="10" stroke="#d4b25a"/><circle class="d" cx="133.4" cy="274.8" r="8" fill="#d4b25a"/></g><text class="pl3" x="119.4" y="292.8" text-anchor="end">AZEMÉIS</text></g><g style="--j:9"><g class="pin3" style="--j:9"><circle class="h" cx="207.6" cy="298.8" r="10" stroke="#d4b25a"/><circle class="d" cx="207.6" cy="298.8" r="8" fill="#d4b25a"/></g><text class="pl3" x="221.6" y="292.8" text-anchor="start">GUARDA</text></g><g style="--j:10"><g class="pin3" style="--j:10"><circle class="h" cx="193.5" cy="356.4" r="10" stroke="#d4b25a"/><circle class="d" cx="193.5" cy="356.4" r="8" fill="#d4b25a"/></g><text class="pl3" x="179.5" y="362.4" text-anchor="end">CASTELO BRANCO</text></g><g style="--j:11"><g class="pin3" style="--j:11"><circle class="h" cx="171.4" cy="501.2" r="10" stroke="#d4b25a"/><circle class="d" cx="171.4" cy="501.2" r="8" fill="#d4b25a"/></g><text class="pl3" x="185.4" y="507.2" text-anchor="start">BEJA</text></g><g style="--j:12"><g class="pin3" style="--j:12"><circle class="h" cx="279.9" cy="339.6" r="14" stroke="#fff"/><circle cx="279.9" cy="339.6" r="12" fill="#fff" stroke="#d4b25a" stroke-width="5"/></g><text class="pl3" x="299.9" y="347.6" text-anchor="start" style="font-size:17px;fill:#f2d98c;font-weight:500">PLASENCIA · BASE ALVES</text></g></g>
+<circle r="7" fill="#fff"><animateMotion dur="3.4s" repeatCount="indefinite" path="M -20 640 Q 120 150 279.9 339.6" begin="0.2s"/></circle>
+<text x="14" y="610" font-family="JetBrains Mono" font-size="15" letter-spacing="3" fill="#d4b25a">↗ VEM DE CHAPECÓ</text></svg><p class="zt">ZOOM · PENÍNSULA IBÉRICA</p><p class="lg"><span><i style="background:#5fd4ff"></i>4 ESPANHA</span><span><i style="background:#d4b25a"></i>8 PORTUGAL</span><span style="color:#8592a8;font-size:12px;align-self:center">POSIÇÕES ILUSTRATIVAS</span></p></div>
+  <div class="paths">
+    <div class="card ai" style="--j:0"><p class="tag">01 · MOBILIDADE</p><h3>Ir e receber</h3><p>Semestre ou ano na Europa, e europeus em Chapecó. Também docentes e técnicos.</p><p class="q">FINANCIAMENTO EUROPEU · ERASMUS+</p></div>
+    <div class="card ai" style="--j:1"><p class="tag">02 · DUPLA TITULAÇÃO</p><h3>Dois diplomas</h3><p>Currículo combinado, curso a curso: o estudante sai com o diploma da Uno e o da europeia.</p></div>
+    <div class="card ai" style="--j:2"><p class="tag">03 · PROGRAMAS CURTOS</p><h3>Escolas de verão e missões</h3><p>Programas intensivos de 5 a 30 dias presenciais, com parte virtual.</p></div>
+    <div class="card hot" style="--j:3"><p class="tag g">04 · SAÚDE</p><h3>Hospitais universitários</h3><p>Estágios e observação clínica. Detalhes na reunião presencial.</p></div>
+  </div>
+</div>
+<div class="footer"><span>NOSSO PAPEL: FUNDAÇÃO 100% E PRESENÇA NA EUROPA · AS DECISÕES ACADÊMICAS SÃO DA UNO</span><span>10</span></div>
+</section>
+
+<section id="motor" class="s-dawn " style="padding-top:132px;gap:14px">
+<div class="horizon"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:83.33;--t:83.33"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd p" style="left:50.00%"></span><span class="lb p" style="left:50.00%">PLASENCIA</span><span class="nd p" style="left:66.67%"></span><span class="lb p" style="left:66.67%">SALAMANCA</span><span class="nd c" style="left:83.33%"></span><span class="lb c" style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:36">Motor de IA aquecido. Resposta 24/7.</span></div>
+
+<p class="eyebrow cy rise"><span class="wp">WAYPOINT 11</span> · Preparar a Uno para a internacionalização</p>
+<h2 class="rise" style="--i:1;font-size:62px">Uma ARNI <em>que não dorme.</em></h2>
+<div class="engine fadein" style="--i:2;flex:none;margin-top:0">
+  <svg viewBox="0 0 1664 560" width="1664" height="560">
+    <defs><linearGradient id="gi3" x1="0" x2="1"><stop offset="0" stop-color="#5fd4ff" stop-opacity=".15"/><stop offset="1" stop-color="#5fd4ff" stop-opacity=".75"/></linearGradient>
+    <linearGradient id="go3" x1="0" x2="1"><stop offset="0" stop-color="#d4b25a" stop-opacity=".75"/><stop offset="1" stop-color="#d4b25a" stop-opacity=".2"/></linearGradient></defs>
+    <g fill="none" stroke-width="2"><path id="bi0" d="M400 42 C520 42,520 280,632 280" stroke="url(#gi3)"/><path id="bi1" d="M400 161 C520 161,520 280,632 280" stroke="url(#gi3)"/><path id="bi2" d="M400 280 C520 280,520 280,632 280" stroke="url(#gi3)"/><path id="bi3" d="M400 399 C520 399,520 280,632 280" stroke="url(#gi3)"/><path id="bi4" d="M400 518 C520 518,520 280,632 280" stroke="url(#gi3)"/><path id="bo0" d="M1032 280 C1144 280,1144 42,1264 42" stroke="url(#go3)"/><path id="bo1" d="M1032 280 C1144 280,1144 161,1264 161" stroke="url(#go3)"/><path id="bo2" d="M1032 280 C1144 280,1144 280,1264 280" stroke="url(#go3)"/><path id="bo3" d="M1032 280 C1144 280,1144 399,1264 399" stroke="url(#go3)"/><path id="bo4" d="M1032 280 C1144 280,1144 518,1264 518" stroke="url(#go3)"/></g>
+    <g fill="#5fd4ff"><circle r="5"><animateMotion dur="2.0s" repeatCount="indefinite" begin="-0.00s"><mpath href="#bi0"/></animateMotion></circle><circle r="5"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-0.37s"><mpath href="#bi1"/></animateMotion></circle><circle r="5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.74s"><mpath href="#bi2"/></animateMotion></circle><circle r="5"><animateMotion dur="2.6s" repeatCount="indefinite" begin="-1.11s"><mpath href="#bi3"/></animateMotion></circle><circle r="5"><animateMotion dur="2.8s" repeatCount="indefinite" begin="-1.48s"><mpath href="#bi4"/></animateMotion></circle></g>
+    <g fill="#f2d98c"><circle r="5"><animateMotion dur="2.1s" repeatCount="indefinite" begin="-0.00s"><mpath href="#bo0"/></animateMotion></circle><circle r="5"><animateMotion dur="2.3s" repeatCount="indefinite" begin="-0.41s"><mpath href="#bo1"/></animateMotion></circle><circle r="5"><animateMotion dur="2.5s" repeatCount="indefinite" begin="-0.82s"><mpath href="#bo2"/></animateMotion></circle><circle r="5"><animateMotion dur="2.7s" repeatCount="indefinite" begin="-1.23s"><mpath href="#bo3"/></animateMotion></circle><circle r="5"><animateMotion dur="2.9s" repeatCount="indefinite" begin="-1.64s"><mpath href="#bo4"/></animateMotion></circle></g>
+  </svg>
+  <div class="node rise" style="--i:3;left:0;top:0px"><i>WEB</i>Página internacional em EN e ES</div><div class="node rise" style="--i:4;left:0;top:119px"><i>WPP</i>WhatsApp do vestibular e da pós</div><div class="node rise" style="--i:5;left:0;top:238px"><i>UNI</i>Coordenadores das parceiras</div><div class="node rise" style="--i:6;left:0;top:357px"><i>EST</i>Estudantes estrangeiros</div><div class="node rise" style="--i:7;left:0;top:476px"><i>DOC</i>Editais, guias e formulários da ARNI</div>
+  <div class="core rise" style="--i:8"><div class="ring"><span></span></div><h3>Cérebro Uno</h3><p>IA treinada nos cursos, nos editais, nos acordos e no calendário da Unochapecó</p></div>
+  <div class="node out rise" style="--i:9;left:1264px;top:0px"><i>01</i>Resposta 24/7 em PT, ES e EN</div><div class="node out rise" style="--i:10;left:1264px;top:119px"><i>02</i>Inscrição do vestibular e da pós guiada</div><div class="node out rise" style="--i:11;left:1264px;top:238px"><i>03</i>Reunião marcada na agenda da ARNI</div><div class="node out rise" style="--i:12;left:1264px;top:357px"><i>04</i>Captação de alunos com follow-up</div><div class="node out rise" style="--i:13;left:1264px;top:476px"><i>05</i>Painel de mobilidade por parceira</div>
+</div>
+<div class="kpis sm rise" style="--i:14;margin-top:4px"><span><b>⚡</b> IA em produção nas nossas marcas</span><span><b>⌖</b> Plasencia + Lisboa</span><span><b>EN · ES</b> página internacional</span><span><b>1</b> só contato para tudo</span></div>
+<div class="footer"><span>A IA CUIDA DA VELOCIDADE · A ARNI CUIDA DAS DECISÕES</span><span>11</span></div>
+</section>
+
+<section id="demo" class="s-dawn demo" style="flex-direction:row;gap:80px;align-items:flex-start;padding-top:138px">
+<div class="horizon"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:83.33;--t:83.33"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd p" style="left:50.00%"></span><span class="lb p" style="left:50.00%">PLASENCIA</span><span class="nd p" style="left:66.67%"></span><span class="lb p" style="left:66.67%">SALAMANCA</span><span class="nd c" style="left:83.33%"></span><span class="lb c" style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:34">Conversa ilustrativa em andamento.</span></div>
+
+<div class="col" style="flex:1;gap:22px;position:relative">
+  <p class="eyebrow cy rise"><span class="wp">WAYPOINT 12</span> · Prévia · IA da Uno no WhatsApp</p>
+  <span class="simtag rise" style="--i:1">⚠ CONVERSA ILUSTRATIVA · SIMULAÇÃO</span>
+  <h2 class="rise" style="--i:2">22h em Salamanca. <em>A Uno responde.</em></h2>
+  <p class="lead rise" style="--i:3;font-size:26px">Em espanhol, inglês ou português, com os programas, os editais e a agenda da ARNI. A mesma IA atende o vestibular e a pós aqui no Brasil.</p>
+  <ul class="chk col rise" style="--i:4;gap:12px;margin-top:6px">
+    <li>Respondeu em segundos, no idioma de quem perguntou</li>
+    <li>Explicou o programa de mobilidade</li>
+    <li>Enviou o guia e o formulário certos</li>
+    <li>Marcou a reunião com a ARNI</li>
+  </ul>
+</div>
+<div class="phone rise" style="--i:2">
+  <div class="top"><div class="av">U</div><div><b>Uno Internacional</b><small>● IA ativa · 22:04 Salamanca · SIMULAÇÃO</small></div></div>
+  <div class="msg u rise" style="animation-delay:.8s">Hola, soy coordinadora de movilidad. ¿La Unochapecó recibe estudiantes de Enfermería por un semestre?</div>
+  <div class="typing t2" style="--td:1.8s"><i></i><i></i><i></i></div>
+  <div class="msg a rise" style="animation-delay:3s">¡Hola! Sí, la Uno recibe estudiantes por movilidad académica. Te envío la guía y los requisitos en español. ¿Para qué semestre lo están planeando?</div>
+  <div class="msg u rise" style="animation-delay:4.6s">Para el primer semestre de 2027. ¿Podemos hablar con el equipo?</div>
+  <div class="typing t2" style="--td:5.4s"><i></i><i></i><i></i></div>
+  <div class="msg a rise" style="animation-delay:6.6s">Claro. La ARNI tiene horario el martes a las 15:00 (hora de España). Ya te envié la invitación.</div>
+  <p class="done rise" style="animation-delay:7.8s">✓ Reunião marcada · ✓ Parceira registrada</p>
+</div>
+<div class="footer"><span>CONVERSA ILUSTRATIVA · REGRAS E VAGAS SEMPRE DEFINIDAS PELA ARNI</span><span>12</span></div>
+</section>
+
+<section id="roteiro" class="s-dawn " style="padding-top:132px;gap:14px">
+<div class="horizon"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:83.33;--t:83.33"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd p" style="left:50.00%"></span><span class="lb p" style="left:50.00%">PLASENCIA</span><span class="nd p" style="left:66.67%"></span><span class="lb p" style="left:66.67%">SALAMANCA</span><span class="nd c" style="left:83.33%"></span><span class="lb c" style="left:83.33%">IBÉRIA</span><span class="nd " style="left:100.00%"></span><span class="lb " style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:35">Rota em 4 etapas. Upgrade contínuo.</span></div>
+
+<p class="eyebrow cy rise"><span class="wp">WAYPOINT 13</span> · Como funciona · o plano de voo</p>
+<h2 class="rise" style="--i:1;font-size:58px;max-width:1660px">Diagnóstico, piloto, escala. <em>E a IA sempre crescendo.</em></h2>
+<div class="track rise" style="--i:2"><div class="fill"></div><div class="comet"></div><span style="left:0"></span><span style="left:33.3%"></span><span style="left:66.6%"></span><span style="left:100%" class="end"></span></div>
+<div class="plan">
+  <div class="ph card ai" style="--p:0"><p class="wk">FASE 1 · DIAGNÓSTICO</p><h3>Entender a Uno por dentro</h3>
+    <ul class="dl"><li style="--j:0">Conversas com a ARNI e a captação</li><li style="--j:1">Mapa das 12 parceiras ibéricas</li><li style="--j:2">Auditoria técnica completa do site</li></ul>
+    <p class="ia">FERRAMENTAS DE IA</p><div class="aic"><span>⚡ Diagnóstico ALVES.AI</span></div>
+    <p class="goal"><b>ENTREGA</b> plano por prioridade</p></div>
+  <div class="ph card ai" style="--p:1"><p class="wk">FASE 2 · PILOTO</p><h3>Uma área, funcionando</h3>
+    <ul class="dl"><li style="--j:0">Página internacional em EN e ES</li><li style="--j:1">IA no WhatsApp da ARNI</li><li style="--j:2">Primeiros contatos com parceiras</li></ul>
+    <p class="ia">FERRAMENTAS DE IA</p><div class="aic"><span>⚡ IA internacional</span></div>
+    <p class="goal"><b>ENTREGA</b> piloto no ar e medido</p></div>
+  <div class="ph card ai" style="--p:2"><p class="wk">FASE 3 · ESCALA</p><h3>Para toda a Uno</h3>
+    <ul class="dl"><li style="--j:0">IA no vestibular e na pós</li><li style="--j:1">Captação de alunos com follow-up</li><li style="--j:2">Representação ativa na Europa</li></ul>
+    <p class="ia">FERRAMENTAS DE IA</p><div class="aic"><span>⚡ Captação</span><span>⚡ Painel</span></div>
+    <p class="goal"><b>ENTREGA</b> fundação 100% em todas as áreas</p></div>
+  <div class="ph card hot" style="--p:3"><p class="wk g">SEMPRE · UPGRADE</p><h3>IA sem limites</h3>
+    <ul class="dl"><li style="--j:0">Novas áreas quando a Uno decidir</li><li style="--j:1">Site e ferramentas monitorados</li><li style="--j:2">Melhorias todo mês</li></ul>
+    <p class="ia g">CRESCIMENTO CONTÍNUO</p><div class="aic g"><span>⚡ Próxima área</span></div>
+    <p class="goal"><b>ENTREGA</b> plataformas 100% todos os meses</p></div>
+</div>
+<div class="footer"><span>NOSSO PAPEL: FUNDAÇÃO 100% E PRESENÇA NA EUROPA · AS DECISÕES ACADÊMICAS SÃO DA UNO</span><span>13</span></div>
+</section>
+
+<section id="contato" class="s-sun " style="justify-content:space-between;padding:150px 128px 150px">
+<div class="horizon"></div><div class="grid"></div>
+<div class="route" aria-hidden="true" style="--f:83.33;--t:100.00"><div class="ln"></div><div class="dn"></div><span class="nd p" style="left:0.00%"></span><span class="lb p" style="left:0.00%">CHAPECÓ</span><span class="nd p" style="left:16.67%"></span><span class="lb p" style="left:16.67%">SÃO PAULO</span><span class="nd p" style="left:33.33%"></span><span class="lb p" style="left:33.33%">LISBOA</span><span class="nd p" style="left:50.00%"></span><span class="lb p" style="left:50.00%">PLASENCIA</span><span class="nd p" style="left:66.67%"></span><span class="lb p" style="left:66.67%">SALAMANCA</span><span class="nd p" style="left:83.33%"></span><span class="lb p" style="left:83.33%">IBÉRIA</span><span class="nd c" style="left:100.00%"></span><span class="lb c" style="left:100.00%">CHAPECÓ</span><div class="pl"><svg viewBox="0 0 40 40" width="40" height="40"><path fill="#5fd4ff" d="M37 20 L25 16 L18 5 L13 5 L17 16 L7 17 L4 12 L1 12 L3 20 L1 28 L4 28 L7 23 L17 24 L13 35 L18 35 L25 24 Z"/></svg></div></div><div class="cp" aria-hidden="true"><small><i></i>ALVES.AI · COPILOTO</small><span class="cap" style="--n:35">Pouso previsto: reunião em Chapecó.</span></div>
+
+<svg class="land2 fadein" viewBox="0 0 760 700" aria-hidden="true">
+  <defs><radialGradient id="rg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="560" cy="560" r="170" fill="url(#rg)" opacity=".5"/>
+  <path d="M10 40 Q300 -20 560 560" fill="none" stroke="#f2d98c" stroke-width="3.5" stroke-dasharray="12 12" style="animation:dash 1.8s linear infinite;filter:drop-shadow(0 0 8px rgba(242,217,140,.8))"/>
+  <g><animateMotion dur="4.5s" repeatCount="indefinite" path="M10 40 Q300 -20 560 560" rotate="auto"/><path fill="#fff" d="M26 0 L14 -4 L7 -15 L2 -15 L6 -4 L-4 -3 L-7 -8 L-10 -8 L-8 0 L-10 8 L-7 8 L-4 3 L6 4 L2 15 L7 15 L14 4 Z"/></g>
+  <circle class="pinc" cx="560" cy="560" r="16" fill="none" stroke="#fff" stroke-width="3"/>
+  <circle cx="560" cy="560" r="13" fill="#d4b25a" stroke="#fff" stroke-width="4"/>
+  <text x="560" y="612" text-anchor="middle" font-family="JetBrains Mono" font-size="26" letter-spacing="6" fill="#fff">CHAPECÓ</text>
+  <text x="560" y="642" text-anchor="middle" font-family="JetBrains Mono" font-size="15" letter-spacing="4" fill="#f2ead8">POUSO · REUNIÃO PRESENCIAL</text>
+  <text x="10" y="86" font-family="JetBrains Mono" font-size="16" letter-spacing="4" fill="#f2ead8">DA EUROPA · 12 PARCEIRAS</text>
+</svg>
+<p class="eyebrow rise" style="position:relative"><span class="wp">WAYPOINT 14</span> · Próximos passos · pouso</p>
+<div class="col" style="gap:28px;position:relative">
+  <h2 class="rise" style="--i:1;font-size:86px;max-width:960px">Estou no Brasil. <em>Vamos nos ver em Chapecó.</em></h2>
+  <p class="lead rise" style="--i:2;max-width:960px">Uma reunião presencial com a ARNI para escolher a primeira área e as parceiras prioritárias. Depois, a proposta do piloto.</p>
+  <div class="row rise" style="--i:3;gap:18px"><div class="card ai take2"><p class="tag">01</p><p style="font-size:21px;color:var(--cream)">Reunião presencial em dezembro</p></div><div class="card ai take2"><p class="tag">02</p><p style="font-size:21px;color:var(--cream)">Diagnóstico completo do site</p></div><div class="card ai take2"><p class="tag">03</p><p style="font-size:21px;color:var(--cream)">Proposta do piloto</p></div></div>
+  <a class="wa glow2 rise" style="--i:4" href="https://wa.me/351930637401?text=Ol%C3%A1%20Lucas%2C%20vi%20a%20apresenta%C3%A7%C3%A3o%20para%20a%20Unochapec%C3%B3." target="_blank" rel="noopener">Falar no WhatsApp →</a>
+</div>
+<div class="row rise" style="--i:5;gap:120px;position:relative">
+  <div class="col" style="gap:6px"><p class="tag g">CONTATO DIRETO</p><p style="font-size:30px;font-weight:600">Lucas Alves</p><p class="txt" style="color:#e4dccb">Cofundador · lucas@alveslimitedgroup.com</p><p class="txt" style="color:#e4dccb">+351 930 637 401</p></div>
+  <div class="col" style="gap:6px"><p class="tag g">ONDE NOS ENCONTRAR</p><p style="font-size:30px;font-weight:600">alveslimitedgroup.com</p><p class="txt" style="color:#e4dccb">Plasencia · São Paulo · Lisboa</p></div>
+</div>
+<div class="footer" style="bottom:56px"><span>PREPARADO EXCLUSIVAMENTE PARA A UNOCHAPECÓ</span><span>14</span></div>
+</section>
+</div>
+<div id="bar"></div><div id="nav"><button id="prev" aria-label="Anterior">‹</button><span id="count"></span><button id="next" aria-label="Seguinte">›</button><button id="fs" aria-label="Tela cheia">⛶</button></div>
+<script>
+const P=location.search.includes('print');if(P)document.body.classList.add('print');
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+function fit(){if(P)return;const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+function go(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('count').textContent=(i+1)+' / '+S.length;document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))go(i+1);if(['ArrowLeft','PageUp'].includes(e.key))go(i-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')document.getElementById('fs').click()});
+document.getElementById('next').onclick=()=>go(i+1);document.getElementById('prev').onclick=()=>go(i-1);
+document.getElementById('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX);addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(i+(d<0?1:-1));x0=null});
+fit();if(!P)go((parseInt(location.hash.slice(1))||1)-1);
+</script><script>
+(function(){var P=location.search.indexOf('print')>-1;
+function run(s){s.querySelectorAll('[data-count]').forEach(function(el){var to=+el.dataset.count,suf=el.dataset.suffix||'';
+if(P){el.textContent=to+suf;return}el.textContent='0'+suf;var n=0,N=45;setTimeout(function(){var h=setInterval(function(){n++;var e=1-Math.pow(1-n/N,3);el.textContent=Math.round(to*e)+suf;if(n>=N)clearInterval(h)},33)},600)})}
+var S=document.querySelectorAll('#stage>section');
+if(P){S.forEach(run);return}
+var o=new MutationObserver(function(ms){ms.forEach(function(m){if(m.target.classList.contains('on'))run(m.target)})});
+S.forEach(function(s){o.observe(s,{attributes:true,attributeFilter:['class']});if(s.classList.contains('on'))run(s)})})();
+</script><script>
+(function(){var P=location.search.indexOf('print')>-1;if(P)return;
+var A='ABCDEFGHIJKLMNOPQRSTUVWXYZÁÉÍÓÚÇ0123456789';
+function flip(t,delay){var f=t.getAttribute('data-c'),n=0,N=6+Math.floor(Math.random()*6);
+setTimeout(function(){var h=setInterval(function(){n++;if(n>=N){t.textContent=f;t.classList.remove('fl');clearInterval(h)}else{t.textContent=A.charAt(Math.floor(Math.random()*A.length));t.classList.toggle('fl',n%2==0)}},55)},delay)}
+function row(r,base){r.querySelectorAll('i[data-c]').forEach(function(t,k){flip(t,base+k*16)})}
+function run(s){s.querySelectorAll('.board').forEach(function(b){var rows=b.querySelectorAll('.br:not(.hd)');rows.forEach(function(r,k){row(r,600+k*320)});
+if(b._iv)clearInterval(b._iv);b._iv=setInterval(function(){row(rows[Math.floor(Math.random()*rows.length)],0)},3200)})}
+var sk=location.search.match(/seek=(\d+)/);if(sk)setTimeout(function(){document.getAnimations().forEach(function(a){try{a.pause();a.currentTime=+sk[1]}catch(e){}})},900);
+var S=document.querySelectorAll('#stage>section');
+var o=new MutationObserver(function(ms){ms.forEach(function(m){if(m.target.classList.contains('on'))run(m.target)})});
+S.forEach(function(s){o.observe(s,{attributes:true,attributeFilter:['class']});if(s.classList.contains('on'))run(s)})})();
+</script></body></html>

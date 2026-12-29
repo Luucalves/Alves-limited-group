@@ -1,0 +1,536 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Unochapecó × Alves Limited Group · Proposta de parceria</title>
+<link rel="icon" href="/favicon-32x32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{--cy:#5fd4ff;--gold:#f2c76b;--red:#ff4d5e;--green:#46e0a0;--mute:rgba(255,255,255,.55)}
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+*{margin:0;box-sizing:border-box}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%);transform-origin:center;background:#000;overflow:hidden;font-family:'Inter','Helvetica Neue',Arial,sans-serif;color:#fff}
+#gl{position:absolute;inset:0;width:1920px;height:1080px;transition:opacity .9s ease}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(0,0,0,.72) 100%),linear-gradient(90deg,rgba(0,0,0,.55),transparent 55%);z-index:2}
+#labs{position:absolute;inset:0;pointer-events:none;z-index:3;transition:opacity .9s}
+.lab{position:absolute;left:0;top:0;font-family:'JetBrains Mono',monospace;font-size:26px;letter-spacing:5px;color:#fff;white-space:nowrap;text-shadow:0 0 18px rgba(95,212,255,.9),0 2px 8px #000;opacity:0;will-change:transform,opacity}
+.lab.lf:before{left:auto;right:-34px}
+.lab:before{content:"";position:absolute;left:-34px;top:13px;width:26px;height:1px;background:var(--cy)}
+section{position:absolute;inset:0;z-index:5;opacity:0;pointer-events:none;transition:opacity .7s ease;padding:0 130px;isolation:isolate}
+section.on{opacity:1}
+.mk{position:absolute;right:58px;top:42px;width:62px;height:61px;z-index:5;filter:drop-shadow(0 0 14px rgba(242,199,107,.45))}.mk svg{width:100%;height:100%;display:block}
+.chl{position:absolute;right:130px;top:330px;display:flex;align-items:center;gap:30px;padding:30px 44px 30px 34px;border-radius:24px;background:rgba(6,14,26,.78);border:1px solid rgba(244,88,31,.45);box-shadow:0 0 70px rgba(244,88,31,.18),0 30px 80px rgba(0,0,0,.6)}
+.chs{width:120px;height:120px;filter:drop-shadow(0 0 22px rgba(244,88,31,.55))}.chs svg{width:100%;height:100%;display:block}
+.chl b{display:block;font-size:50px;font-weight:800;letter-spacing:-.03em;color:#fff}.chl span{display:block;margin-top:8px;font:500 20px 'JetBrains Mono',monospace;letter-spacing:4px;color:#f4581f}
+.ft{position:absolute;left:90px;right:90px;bottom:34px;display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:19px;letter-spacing:3px;color:rgba(255,255,255,.42)}
+.eb{font-family:'JetBrains Mono',monospace;font-size:26px;letter-spacing:8px;text-transform:uppercase;color:var(--cy)}
+.eb.g{color:var(--gold)}.eb.r{color:var(--red)}
+.h{font-weight:800;letter-spacing:-.045em;line-height:.94}
+.h1{font-size:196px}.h2{font-size:158px}.h3{font-size:124px}.h4{font-size:96px}
+.sub{font-size:44px;font-weight:300;line-height:1.3;color:rgba(255,255,255,.82);letter-spacing:-.01em}
+.ac{color:var(--cy)}.gd{color:var(--gold)}.rd{color:var(--red)}.dm{color:rgba(255,255,255,.4)}
+.abs{position:absolute}
+.tc{display:flex;flex-direction:column;justify-content:center;height:100%}
+.tb{position:absolute;left:130px;bottom:130px}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:4px}
+/* reveal */
+.w{display:inline-block}
+.on .w{animation:wrd 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0s) + var(--i)*.1s)}
+@keyframes wrd{from{opacity:0;filter:blur(22px);transform:translateY(.3em) scale(1.06)}}
+.on .r{animation:rs .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes rs{from{opacity:0;filter:blur(14px);transform:translateY(34px)}}
+.on .fi{animation:fi 1.4s ease both;animation-delay:var(--d,0s)}
+@keyframes fi{from{opacity:0}}
+body.print .ft{opacity:1}
+/* count */
+.big{font-weight:800;letter-spacing:-.05em;line-height:.9;font-variant-numeric:tabular-nums}
+/* phones */
+.ph{position:absolute;top:300px;width:300px;height:650px;border-radius:50px;border:3px solid #3a4250;background:#000;padding:10px;box-shadow:0 0 60px rgba(95,212,255,.18),0 40px 80px rgba(0,0,0,.7)}
+.ph .sc{width:100%;height:100%;border-radius:40px;overflow:hidden;position:relative;background:#111}
+.ph img{width:100%;display:block;position:absolute;left:0;top:0;animation:scr var(--sp,48s) linear infinite alternate;animation-delay:var(--sd,0s)}
+@keyframes scr{from{transform:translateY(0)}to{transform:translateY(var(--end,calc(-100% + 600px)))}}
+.ph:after{content:"";position:absolute;top:18px;left:50%;width:90px;height:24px;margin-left:-45px;border-radius:14px;background:#000}
+.pl{position:absolute;top:252px;font-family:'JetBrains Mono',monospace;font-size:21px;letter-spacing:4px;color:var(--cy);text-align:center;width:300px;white-space:nowrap}
+/* network nodes */
+.ns{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:50%;border:2px solid var(--cy);color:#fff;font-weight:600;box-shadow:0 0 50px rgba(95,212,255,.5),inset 0 0 40px rgba(95,212,255,.25);background:rgba(95,212,255,.08)}
+.on .ns{animation:pop .9s cubic-bezier(.2,1.4,.3,1) both;animation-delay:var(--d,0s)}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+.ln{position:absolute;height:2px;background:linear-gradient(90deg,var(--cy),rgba(95,212,255,.15));transform-origin:left}
+.on .ln{animation:ln 1s ease-out both;animation-delay:var(--d,0s)}
+@keyframes ln{from{transform:scaleX(0)}}
+/* laser */
+.shot{position:absolute;left:130px;top:270px;width:900px;height:525px;border-radius:14px;overflow:hidden;box-shadow:0 0 80px rgba(95,212,255,.25),0 0 0 1px rgba(95,212,255,.5)}
+.shot img{width:100%;height:100%;display:block}
+.shot .dk{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,8,20,.55),rgba(0,8,20,.55))}
+.laser{position:absolute;left:-40px;right:-40px;height:4px;background:#ff4d5e;box-shadow:0 0 30px 10px rgba(255,77,94,.75),0 0 120px 40px rgba(255,77,94,.35);top:0}
+.on .laser{animation:lz 3.6s cubic-bezier(.45,0,.55,1) .6s infinite alternate}
+@keyframes lz{from{top:0}to{top:100%}}
+.on .dk{animation:dkk 3.6s cubic-bezier(.45,0,.55,1) .6s infinite alternate}
+@keyframes dkk{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(100% 0 0 0)}}
+.pin{position:absolute;left:755px;top:621px;width:130px;height:130px;margin:-65px 0 0 -65px;border:4px solid var(--red);border-radius:50%;box-shadow:0 0 40px rgba(255,77,94,.8)}
+.on .pin{animation:pn 1.2s ease-out 2.2s infinite both}
+@keyframes pn{from{transform:scale(2.2);opacity:0}30%{opacity:1}to{transform:scale(1);opacity:1}}
+.pt{position:absolute;left:640px;top:700px;font-family:'JetBrains Mono',monospace;font-size:21px;letter-spacing:2px;background:var(--red);color:#000;padding:6px 12px;font-weight:500}
+.q{position:absolute;left:900px;width:900px;display:flex;gap:34px;align-items:flex-start;padding:30px 36px;border-radius:22px;background:rgba(6,14,26,.72);border:1px solid rgba(95,212,255,.35);box-shadow:0 0 60px rgba(95,212,255,.12),0 30px 80px rgba(0,0,0,.6);backdrop-filter:blur(6px)}
+.q b{font-family:'JetBrains Mono',monospace;font-size:64px;color:var(--gold);font-weight:500;line-height:1}
+.q div{font-size:38px;line-height:1.25;color:#fff;font-weight:400}
+.q em{display:block;font:500 22px 'JetBrains Mono',monospace;letter-spacing:6px;color:var(--cy);margin-bottom:12px;font-style:normal}
+.err{position:absolute;left:1230px;width:560px;display:flex;gap:26px;align-items:baseline}
+.err b{font-family:'JetBrains Mono',monospace;font-size:48px;color:var(--red);font-weight:500;min-width:76px}
+.err span{font-size:34px;line-height:1.22;font-weight:400;color:#fff}
+.err span i{font-style:normal;color:var(--mute);font-size:27px;display:block;font-weight:300}
+.thumb{position:absolute;left:130px;top:830px;width:300px;height:180px;border-radius:12px;overflow:hidden;border:2px solid var(--cy);box-shadow:0 20px 60px #000,0 0 40px rgba(95,212,255,.35);transform:rotate(-3deg)}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.thumb em{position:absolute;left:0;bottom:0;right:0;background:rgba(0,0,0,.78);font:500 17px 'JetBrains Mono',monospace;letter-spacing:2px;padding:7px 12px;color:var(--gold);font-style:normal}
+/* journey */
+.rail{position:absolute;left:130px;width:1660px}
+.rail .rl{font-family:'JetBrains Mono',monospace;font-size:28px;letter-spacing:8px}
+.rail .tk{position:absolute;left:0;right:0;top:92px;height:3px;background:rgba(255,255,255,.12)}
+.rail .fl{position:absolute;left:0;top:92px;height:3px;width:100%;transform-origin:left}
+.on .rail .fl{animation:ln 2.2s ease-out both;animation-delay:var(--d,0s)}
+.rail .dt{position:absolute;top:82px;width:24px;height:24px;border-radius:50%;left:0}
+.on .rail .dt{animation:trv 4s cubic-bezier(.5,0,.5,1) infinite alternate;animation-delay:var(--d,0s)}
+@keyframes trv{from{left:0}to{left:calc(100% - 24px)}}
+.st{position:absolute;top:130px;width:420px;font-size:40px;font-weight:600;line-height:1.15;letter-spacing:-.02em}
+.st:before{content:"";position:absolute;top:-52px;left:0;width:22px;height:22px;border-radius:50%;background:currentColor}
+/* chat */
+.chat{position:absolute;left:1000px;top:130px;width:790px;height:840px;border-radius:48px;border:3px solid #2e3a4a;background:linear-gradient(180deg,#07121e,#04090f);padding:40px 38px;box-shadow:0 0 90px rgba(95,212,255,.2);display:flex;flex-direction:column;gap:22px;overflow:hidden}
+.chat .tp{font:500 22px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--cy);display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:20px}
+.bub{max-width:88%;padding:22px 28px;border-radius:30px;font-size:35px;line-height:1.28}
+.bub.u{align-self:flex-end;background:#1b3a55;border-bottom-right-radius:8px}
+.bub.a{align-self:flex-start;background:#0e2a22;border:1px solid rgba(70,224,160,.5);border-bottom-left-radius:8px}
+.bub.a small{display:block;font:500 17px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--green);margin-bottom:8px}
+.typ{align-self:flex-start;display:flex;gap:9px;padding:20px 26px;background:#0e2a22;border-radius:26px}
+.typ i{width:14px;height:14px;border-radius:50%;background:var(--green);animation:bl 1s infinite both}
+.typ i:nth-child(2){animation-delay:.2s}.typ i:nth-child(3){animation-delay:.4s}
+@keyframes bl{0%,100%{opacity:.2}50%{opacity:1}}
+.badge{display:inline-block;border:2px solid var(--gold);color:var(--gold);font:500 24px 'JetBrains Mono',monospace;letter-spacing:6px;padding:10px 20px}
+/* people */
+.pp{position:absolute;bottom:170px;display:flex;align-items:center;gap:26px}
+.pp img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--cy);box-shadow:0 0 40px rgba(95,212,255,.45)}
+.pp b{font-size:34px;font-weight:600;display:block}
+.pp span{font:400 21px 'JetBrains Mono',monospace;letter-spacing:2px;color:var(--mute)}
+/* list rows */
+.rowl{display:block;font-weight:800;letter-spacing:-.04em;line-height:1.02}
+.ulist{position:absolute;top:360px;font-size:34px;line-height:1.45;font-weight:300;color:rgba(255,255,255,.85)}
+.ulist h4{font:500 26px 'JetBrains Mono',monospace;letter-spacing:6px;color:var(--cy);margin-bottom:18px;font-weight:500}
+.ulist li{list-style:none;position:relative;padding-left:26px}
+.ulist li:before{content:"";position:absolute;left:0;top:19px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold)}
+.on .ulist li{animation:rs .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(1.1s + var(--k)*.14s)}
+
+.cd{position:absolute;padding:30px 36px;border-radius:22px;background:rgba(6,14,26,.74);border:1px solid rgba(95,212,255,.32);box-shadow:0 0 60px rgba(95,212,255,.1),0 30px 80px rgba(0,0,0,.6);backdrop-filter:blur(6px)}
+.cd.gdb{border-color:rgba(242,199,107,.5);box-shadow:0 0 60px rgba(242,199,107,.12),0 30px 80px rgba(0,0,0,.6)}
+.cd em{display:block;font:500 22px 'JetBrains Mono',monospace;letter-spacing:6px;color:var(--cy);margin-bottom:12px;font-style:normal}
+.cd.gdb em{color:var(--gold)}
+.cd p{font-size:36px;line-height:1.25;color:#fff;font-weight:400}
+.cd p i{font-style:normal;color:var(--mute);font-weight:300}
+.nd{position:absolute;width:330px;height:330px;margin:-165px 0 0 -165px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:2px solid var(--cy);background:rgba(95,212,255,.07);box-shadow:0 0 70px rgba(95,212,255,.45),inset 0 0 50px rgba(95,212,255,.2)}
+.nd b{font-size:54px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.nd span{font:500 19px 'JetBrains Mono',monospace;letter-spacing:3px;color:var(--mute);margin-top:14px;line-height:1.5}
+.nd.g{border-color:var(--gold);background:rgba(242,199,107,.07);box-shadow:0 0 90px rgba(242,199,107,.45),inset 0 0 50px rgba(242,199,107,.2)}
+.on .nd{animation:pop .9s cubic-bezier(.2,1.4,.3,1) both;animation-delay:var(--d,0s)}
+.fl2{position:absolute;height:3px;transform-origin:left;background:linear-gradient(90deg,rgba(95,212,255,.1),var(--cy),rgba(95,212,255,.1));background-size:200% 100%}
+.on .fl2{animation:ln 1s ease-out both,flw 1.6s linear infinite;animation-delay:var(--d,0s),0s}
+@keyframes flw{from{background-position:200% 0}to{background-position:0 0}}
+.fll{position:absolute;width:420px;text-align:center;font:500 22px 'JetBrains Mono',monospace;letter-spacing:3px;line-height:1.45}
+.tbl{position:absolute;left:130px;right:130px;top:330px;border-collapse:collapse;font-size:34px}
+.tbl th{font:500 21px 'JetBrains Mono',monospace;letter-spacing:5px;color:var(--mute);text-align:left;padding:0 20px 18px;font-weight:500;border-bottom:1px solid rgba(255,255,255,.2)}
+.tbl td{padding:20px;border-bottom:1px solid rgba(255,255,255,.1);font-weight:400}
+.tbl td:first-child{font-weight:600}
+.tbl .no{color:var(--green);font-weight:700;font-family:'JetBrains Mono',monospace;letter-spacing:2px}
+.tbl .sc{color:var(--gold);font-weight:700;font-family:'JetBrains Mono',monospace;letter-spacing:2px}
+.on .tbl tr{animation:rs .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.6s + var(--k)*.18s)}
+.term{position:absolute;padding:28px 34px;border-radius:20px;background:rgba(3,10,18,.86);border:1px solid rgba(70,224,160,.45);box-shadow:0 0 60px rgba(70,224,160,.14),0 30px 80px rgba(0,0,0,.6);font:400 27px 'JetBrains Mono',monospace;line-height:1.7;color:rgba(255,255,255,.88)}
+.term .tt{display:flex;justify-content:space-between;font-size:19px;letter-spacing:4px;color:var(--green);border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:14px;margin-bottom:14px}
+.term .ln2{display:block;white-space:nowrap}
+.term .ln2 b{color:var(--cy);font-weight:500;margin-right:22px}
+.on .term .ln2{animation:rs .6s ease both;animation-delay:calc(1.2s + var(--k)*.45s)}
+.col{position:absolute;top:330px;width:780px}
+.col h4{font:500 26px 'JetBrains Mono',monospace;letter-spacing:7px;margin-bottom:26px}
+.col li{list-style:none;position:relative;padding:0 0 0 40px;font-size:36px;line-height:1.3;margin-bottom:22px;font-weight:400}
+.col li:before{content:"";position:absolute;left:0;top:15px;width:14px;height:14px;border-radius:50%;background:currentColor;box-shadow:0 0 16px currentColor}
+.col.a li:before{color:var(--cy)}.col.b li:before{color:var(--gold)}
+.on .col li{animation:rs .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.9s + var(--k)*.16s)}
+.ph3{position:absolute;top:330px;width:500px}
+.ph3 .n{font:500 24px 'JetBrains Mono',monospace;letter-spacing:6px;color:var(--cy)}
+.ph3 h5{font-size:64px;font-weight:800;letter-spacing:-.03em;margin:10px 0 22px}
+.ph3 li{list-style:none;font-size:32px;line-height:1.3;margin-bottom:16px;color:rgba(255,255,255,.88);padding-left:30px;position:relative}
+.ph3 li:before{content:"→";position:absolute;left:0;color:var(--gold)}
+.on .ph3{animation:rs .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+/* nav */
+#bar{position:fixed;left:0;top:0;height:3px;background:var(--cy);z-index:50;box-shadow:0 0 12px var(--cy);transition:width .5s}
+#nav{position:fixed;right:14px;bottom:10px;z-index:50;display:flex;gap:6px;align-items:center;opacity:.25;font:12px 'JetBrains Mono',monospace;color:#fff}
+#nav:hover{opacity:.9}#nav button{background:none;border:1px solid #555;color:#fff;width:30px;height:26px;border-radius:5px;cursor:pointer}
+#err{position:fixed;left:0;right:0;top:0;z-index:99;background:#b00020;color:#fff;font:600 22px sans-serif;padding:20px;display:none}
+/* print */
+body.print{overflow:auto;height:auto}
+body.print html,html:has(body.print){overflow:auto;height:auto}
+body.print #stage{position:relative;left:0;top:0;transform:none;height:auto;overflow:visible}
+body.print #gl,body.print #vig,body.print #labs,body.print #bar,body.print #nav{display:none}
+body.print section{position:relative;height:1080px;opacity:1;transition:none;border-bottom:2px solid #123;overflow:hidden}
+body.print *{animation:none!important;transition:none!important}
+.gb{position:absolute;inset:0;z-index:-1}
+.gb img{position:absolute;inset:0;width:1920px;height:1080px}
+.gb .vg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(0,0,0,.72) 100%),linear-gradient(90deg,rgba(0,0,0,.55),transparent 55%)}
+body.print .lab{opacity:1}
+</style></head><body>
+<div id="err"></div>
+<div id="stage">
+<canvas id="gl" width="1920" height="1080"></canvas><div id="vig"></div><div id="labs"></div>
+
+<!-- 1 CAPA -->
+<section data-v="atl" data-ox=".2" data-cities="chapeco,plas,lis,uni" data-labs="chapeco,plas" data-arcs="ponte,uniarcs" data-dim="0">
+ <div class="tc">
+  <div class="eb fi" style="--d:.2s">Proposta de parceria · Unochapecó · 05.12.2026</div>
+  <h1 class="h h1 sp" style="margin-top:34px;font-size:156px">A Uno na <span class="ac">Europa.</span><br>A Europa na <span class="gd">Uno.</span></h1>
+  <div class="sub r" style="--d:2.4s;margin-top:44px">Alves Limited Group · parceiro e representante na Europa</div>
+ </div>
+</section>
+
+<!-- 2 O QUE OUVIMOS -->
+<section data-v="chapeco" data-ox=".3" data-cities="chapeco" data-labs="" data-arcs="" data-dim=".72">
+ <div class="abs" style="left:130px;top:150px;width:740px">
+  <div class="eb g fi">O que ouvimos em 04.12</div>
+  <h2 class="h h3 sp" style="margin-top:24px;font-size:116px">Vocês já fazem<br>a parte <span class="ac">difícil.</span></h2>
+  <div class="sub r" style="--d:3.2s;margin-top:40px">Esta proposta não compete com a ARNI.<br><span class="ac">Ela soma.</span></div>
+ </div>
+ <div class="cd r" style="--d:1.1s;left:900px;top:150px;width:890px"><em>01 · ASSESSORIA</em><p>A ARNI já cuida de visto, acomodação e orientação dos alunos.</p></div>
+ <div class="cd r" style="--d:1.8s;left:900px;top:420px;width:890px"><em>02 · UNIVERSIDADE COMUNITÁRIA</em><p>Sem fins lucrativos. Sem contratos por meta ou por número de alunos.</p></div>
+ <div class="cd gdb r" style="--d:2.5s;left:900px;top:690px;width:890px"><em>03 · INTERESSE</em><p>Mais eventos, mais universidades no leque, uma expansão internacional maior.</p></div>
+</section>
+
+<!-- 3 CUSTO ZERO -->
+<section data-v="full" data-ox=".22" data-cities="chapeco,sp,plas,lis,eua,tor,ng,ma,gr,uni" data-labs="" data-arcs="br,bridge,lis,us,net,world,uniarcs,ponte" data-dim=".2">
+ <div class="tc">
+  <div class="eb g fi">O modelo</div>
+  <div class="big r" style="--d:.4s;font-size:330px;color:var(--gold);margin-top:16px;text-shadow:0 0 110px rgba(242,199,107,.5)">R$ 0</div>
+  <h2 class="h h4 sp" style="margin-top:18px">para a Uno no núcleo<br>da parceria.</h2>
+  <div class="sub r" style="--d:2.6s;margin-top:34px;width:900px">Quem financia: universidades estrangeiras e participantes. <span class="ac">Tudo declarado.</span></div>
+ </div>
+</section>
+
+<!-- 4 COMO FUNCIONA O MODELO -->
+<section data-v="full2" data-ox="0" data-cities="chapeco,sp,plas,lis,eua,tor,uni" data-labs="" data-arcs="br,bridge,lis,us,net" data-dim=".78">
+ <div class="abs" style="left:130px;top:90px"><div class="eb fi">Como o modelo funciona</div>
+  <h2 class="h h4 sp" style="margin-top:18px">Uma ponte. <span class="ac">Dois lados.</span></h2></div>
+ <div class="nd" style="--d:.6s;left:330px;top:600px"><b>UNO</b><span>CHAPECÓ</span></div>
+ <div class="nd g" style="--d:1s;left:960px;top:600px"><b>ALVES</b><span>SÃO PAULO · PLASENCIA<br>LISBOA</span></div>
+ <div class="nd" style="--d:1.4s;left:1590px;top:600px"><b>MUNDO</b><span>UNIVERSIDADES<br>ESTRANGEIRAS</span></div>
+ <div class="fl2" style="--d:1.8s;left:495px;top:600px;width:300px"></div>
+ <div class="fl2" style="--d:2.1s;left:1125px;top:600px;width:300px"></div>
+ <div class="fll r" style="--d:2.2s;left:435px;top:470px;color:var(--cy)">REPRESENTAÇÃO<br>NA EUROPA</div>
+ <div class="fll r" style="--d:2.5s;left:1065px;top:470px;color:var(--cy)">REPRESENTAÇÃO<br>NO BRASIL</div>
+ <div class="fll r" style="--d:2.8s;left:435px;top:640px;color:var(--green)">SEM CUSTO<br>PARA A UNO</div>
+ <div class="fll r" style="--d:3.1s;left:1065px;top:640px;color:var(--gold)">ELAS PAGAM<br>A ALVES</div>
+ <div class="sub r" style="--d:3.6s;position:absolute;left:130px;right:130px;bottom:120px;text-align:center;font-size:38px">Representamos a Uno na Europa e universidades estrangeiras no Brasil.<br><span class="ac">Vocês sabem disso desde o primeiro dia.</span></div>
+</section>
+
+<!-- 5 VISAO GERAL -->
+<section data-v="world" data-spin="3" data-ox=".3" data-cities="chapeco,sp,plas,lis,eua,tor,ng,ma,hk,gr" data-labs="" data-arcs="br,bridge,lis,us,world" data-dim=".1">
+ <div class="tc">
+  <div class="eb fi">A proposta</div>
+  <div style="margin-top:30px">
+   <span class="rowl r" style="--d:.5s;font-size:108px"><span class="mono ac" style="font-size:38px;vertical-align:middle;margin-right:34px">01</span>Representante na Europa</span>
+   <span class="rowl r" style="--d:1.1s;font-size:108px"><span class="mono ac" style="font-size:38px;vertical-align:middle;margin-right:34px">02</span>Eventos internacionais</span>
+   <span class="rowl r" style="--d:1.7s;font-size:108px"><span class="mono ac" style="font-size:38px;vertical-align:middle;margin-right:34px">03</span>Palestras</span>
+   <span class="rowl r" style="--d:2.3s;font-size:108px"><span class="mono ac" style="font-size:38px;vertical-align:middle;margin-right:34px">04</span>Escola da Uno</span>
+   <span class="rowl r gd" style="--d:2.9s;font-size:108px"><span class="mono" style="font-size:38px;vertical-align:middle;margin-right:34px">+</span>Capacitação em IA</span>
+  </div>
+ </div>
+</section>
+
+<!-- 6 FRENTE 1: REPRESENTANTE -->
+<section data-v="iber" data-ox=".28" data-cities="uni,plas,lis" data-labs="" data-arcs="uniarcs" data-dim=".15">
+ <div class="abs" style="left:130px;top:110px;width:860px">
+  <div class="eb fi">Frente 01 · Representante na Europa</div>
+  <h2 class="h h3 sp" style="margin-top:22px">Os 12 acordos<br><span class="ac">ganham vida.</span></h2>
+ </div>
+ <ul class="col a" style="left:130px;top:470px;width:900px">
+  <li style="--k:0">Reativamos as 12 parceiras ibéricas, uma a uma</li>
+  <li style="--k:1">Prospectamos novas universidades para a Uno</li>
+  <li style="--k:2">Representamos a Uno em reuniões e feiras na Europa</li>
+  <li style="--k:3">Relatório mensal para a ARNI</li>
+ </ul>
+ <div class="sub r dm" style="--d:2.4s;position:absolute;left:130px;bottom:110px;font-size:32px">Cada acordo é decisão acadêmica da Uno. Nós abrimos a porta.</div>
+</section>
+
+<!-- 7 FRENTE 1: LEQUE -->
+<section data-v="world" data-spin="4" data-ox=".36" data-cities="chapeco,sp,plas,lis,eua,tor,ng,ma,hk,gr" data-labs="lis,tor,eua,gr" data-arcs="br,bridge,lis,us,world" data-dim="0">
+ <div class="tc" style="width:980px">
+  <div class="eb fi">Frente 01 · Mais opções para os alunos</div>
+  <h2 class="h h3 sp" style="margin-top:22px">Mais universidades<br>no <span class="ac">leque.</span></h2>
+  <div style="margin-top:44px">
+   <span class="rowl r" style="--d:1.4s;font-size:50px;font-weight:600">Espanha e Portugal: a <span class="ac">Ponte Ibérica</span></span>
+   <span class="rowl r" style="--d:1.9s;font-size:50px;font-weight:600;margin-top:16px">Europa, Reino Unido e América do Norte</span>
+   <span class="rowl r gd" style="--d:2.4s;font-size:36px;font-weight:600;margin-top:22px">Mobilidade · dupla titulação · programas curtos<br>Hospitais universitários</span>
+  </div>
+ </div>
+</section>
+
+<!-- 8 FRENTE 2: SEMANA INTERNACIONAL -->
+<section data-v="chapeco" data-ox=".3" data-cities="chapeco,uni" data-labs="chapeco" data-arcs="ponte" data-dim=".55">
+ <div class="abs" style="left:130px;top:110px;width:820px">
+  <div class="eb g fi">Frente 02 · Eventos na Uno</div>
+  <h2 class="h h3 sp" style="margin-top:22px">Semana<br><span class="gd">Internacional</span><br>na Uno.</h2>
+  <div class="sub r" style="--d:2.4s;margin-top:34px;font-size:36px">Universidades estrangeiras em Chapecó, presencialmente ou ao vivo online. Vitrine para o vestibular e a pós.</div>
+  <div class="cd gdb r" style="--d:3s;position:relative;margin-top:36px;width:800px"><em>QUEM PAGA</em><p>As universidades expositoras. <i>A Uno entra com espaço e público.</i></p></div>
+ </div>
+ <div class="term r" style="--d:.8s;left:1010px;top:170px;width:780px">
+  <div class="tt"><span>ALVES.AI · AGENDA</span><span>ILUSTRATIVA</span></div>
+  <span class="ln2" style="--k:0"><b>09h</b>Abertura · Reitoria e ARNI</span>
+  <span class="ln2" style="--k:1"><b>10h</b>Estudar na Espanha e em Portugal</span>
+  <span class="ln2" style="--k:2"><b>11h</b>Mobilidade e dupla titulação</span>
+  <span class="ln2" style="--k:3"><b>14h</b>Feira de universidades</span>
+  <span class="ln2" style="--k:4"><b>16h</b>Atendimento a alunos e pais</span>
+  <span class="ln2" style="--k:5"><b>18h</b>Palestra: carreira internacional</span>
+ </div>
+</section>
+
+<!-- 9 FRENTE 2: MISSAO TECNICA -->
+<section data-v="bridge" data-ox=".1" data-cities="chapeco,sp,plas,lis,uni" data-labs="chapeco" data-arcs="br,bridge,lis,ponte,uniarcs" data-dim=".35">
+ <div class="abs" style="left:130px;top:110px;width:1000px">
+  <div class="eb fi">Frente 02 · Eventos lá fora</div>
+  <h2 class="h h4 sp" style="margin-top:22px">Missão técnica<br><span class="ac">Espanha + Portugal.</span></h2>
+ </div>
+ <ul class="col a" style="left:130px;top:480px;width:900px">
+  <li style="--k:0">Visitas às universidades parceiras</li>
+  <li style="--k:1">Reuniões com reitorias e escritórios internacionais</li>
+  <li style="--k:2">Hospitais universitários, para os cursos de saúde</li>
+  <li style="--k:3">Para professores, gestores e alunos</li>
+ </ul>
+ <div class="cd gdb r" style="--d:2.2s;right:130px;bottom:130px;width:620px"><em>QUEM PAGA</em><p>Quem participa. <i>Nós cuidamos da agenda, da logística e das reuniões.</i></p></div>
+</section>
+
+<!-- 10 FRENTE 3: PALESTRAS -->
+<section data-v="chapeco2" data-ox=".28" data-cities="chapeco,sp" data-labs="chapeco" data-arcs="br" data-dim=".3">
+ <div class="abs" style="left:130px;top:110px;width:1000px">
+  <div class="eb fi">Frente 03 · Palestras</div>
+  <h2 class="h h3 sp" style="margin-top:22px">Internacionalização,<br><span class="ac">ao vivo na Uno.</span></h2>
+  <div class="badge fi" style="--d:1.6s;margin-top:40px">1ª PALESTRA: CORTESIA</div>
+ </div>
+ <ul class="col a" style="left:130px;top:560px;width:1000px">
+  <li style="--k:0">Como estudar e trabalhar na Europa</li>
+  <li style="--k:1">Mobilidade, dupla titulação e programas curtos</li>
+  <li style="--k:2">IA na carreira internacional</li>
+  <li style="--k:3">Para professores: pesquisa e cooperação</li>
+ </ul>
+ <div class="sub r dm" style="--d:2.6s;position:absolute;left:130px;bottom:110px;font-size:32px">Na minha visita ao Brasil. As seguintes entram dentro dos eventos.</div>
+</section>
+
+<!-- 11 FRENTE 4: ESCOLA -->
+<section data-v="sweep2" data-ox="0" data-cities="chapeco,sp,plas,lis" data-labs="" data-arcs="br,bridge,lis" data-dim=".72">
+ <div class="abs" style="left:130px;top:100px"><div class="eb g fi">Frente 04 · Escola da Uno</div>
+  <h2 class="h h4 sp" style="margin-top:18px">O mundo começa <span class="gd">antes da faculdade.</span></h2></div>
+ <div class="cd r" style="--d:.9s;left:130px;top:360px;width:520px;height:440px"><em>01 · SUMMER CAMP</em><p>Férias no Reino Unido: camps de futebol com a ProPath.</p></div>
+ <div class="cd r" style="--d:1.4s;left:700px;top:360px;width:520px;height:440px"><em>02 · INTERCÂMBIO ESCOLAR</em><p>Programas curtos de idioma e cultura no exterior.</p></div>
+ <div class="cd gdb r" style="--d:1.9s;left:1270px;top:360px;width:520px;height:440px"><em>03 · FORMANDOS</em><p>Para quem quer a graduação fora: orientação com o Study A Broad. <i>E a Uno, com os novos acordos, como caminho com experiência internacional.</i></p></div>
+ <div class="sub r" style="--d:2.6s;position:absolute;left:130px;bottom:120px;font-size:36px">Pago pelas famílias. <span class="ac">Sem custo para a Uno.</span></div>
+</section>
+
+<!-- 12 EXTRA: IA -->
+<section data-v="full" data-ox=".25" data-cities="chapeco,sp,plas,lis,eua,tor,uni" data-labs="" data-arcs="br,bridge,lis,us,net,uniarcs,ponte" data-dim=".5">
+ <div class="abs" style="left:130px;top:100px;width:1000px">
+  <div class="badge fi" style="--d:.3s">EXTRA · OPCIONAL</div>
+  <h2 class="h h3 sp" style="margin-top:34px">A equipe ARNI<br>com <span class="ac">IA.</span></h2>
+ </div>
+ <ul class="col a" style="left:130px;top:520px;width:1000px">
+  <li style="--k:0">E-mails e documentos em PT, EN e ES em minutos</li>
+  <li style="--k:1">Triagem e respostas para alunos estrangeiros</li>
+  <li style="--k:2">Acordos, prazos e relatórios organizados</li>
+  <li style="--k:3">Treino prático, com os sistemas que vocês já usam</li>
+ </ul>
+ <div class="chl r" style="--d:1.2s;top:150px"><div class="chs"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><g transform="translate(2.0612 0.0639)" fill="#f4581f"><path d="M44.55 19.07A21 21 0 1 0 44.55 44.93L36.83 41.81A13.2 13.2 0 1 1 36.83 22.19Z"/><path d="M45.04 27.44C48.27 24.22 51.63 24.75 56.33 24.49C54.78 26.84 54.38 28.85 54.18 30.67C55.19 30.46 56.13 30.06 57.0 29.32C56.46 31.88 55.660 34.16 53.91 35.91C51.16 38.66 47.33 38.73 44.91 36.31C42.49 33.89 42.220 30.26 45.04 27.44Z"/></g></svg></div><div><b>Chama Inteligente</b><span>ENGENHARIA DE SOFTWARE · LISBOA</span></div></div>
+ <div class="cd gdb r" style="--d:2.4s;right:130px;bottom:130px;width:640px"><em>INVESTIMENTO SOB CONSULTA</em><p>Depende do número de pessoas, da equipe e dos sistemas. <i>Com interesse, enviamos uma proposta separada.</i></p></div>
+</section>
+
+<!-- 13 QUEM PAGA O QUE -->
+<section data-v="full2" data-ox="0" data-cities="chapeco,sp,plas,lis,eua,tor,uni" data-labs="" data-arcs="br,bridge,lis,us,net" data-dim=".85">
+ <div class="abs" style="left:130px;top:100px"><div class="eb g fi">Transparência total</div>
+  <h2 class="h h4 sp" style="margin-top:18px">Quem paga o quê.</h2></div>
+ <table class="tbl">
+  <tr style="--k:0"><th>FRENTE</th><th>A UNO PAGA?</th><th>QUEM FINANCIA</th></tr>
+  <tr style="--k:1"><td>Representante na Europa</td><td class="no">NÃO</td><td>Universidades estrangeiras</td></tr>
+  <tr style="--k:2"><td>Semana Internacional</td><td class="no">NÃO</td><td>Universidades expositoras</td></tr>
+  <tr style="--k:3"><td>Missão técnica</td><td class="no">NÃO</td><td>Participantes</td></tr>
+  <tr style="--k:4"><td>Palestras</td><td class="no">NÃO</td><td>1ª cortesia · depois, dentro dos eventos</td></tr>
+  <tr style="--k:5"><td>Escola da Uno</td><td class="no">NÃO</td><td>Famílias</td></tr>
+  <tr style="--k:6"><td>Capacitação em IA <span class="dm">(opcional)</span></td><td class="sc">SOB CONSULTA</td><td>A Uno, se tiver interesse</td></tr>
+ </table>
+</section>
+
+<!-- 14 COMPROMISSOS -->
+<section data-v="bridge" data-ox="0" data-cities="chapeco,sp,plas" data-labs="" data-arcs="br,bridge" data-dim=".8">
+ <div class="abs" style="left:130px;top:100px"><div class="eb fi">Compromissos</div>
+  <h2 class="h h4 sp" style="margin-top:18px">Cada lado <span class="ac">faz a sua parte.</span></h2></div>
+ <ul class="col a" style="left:130px;color:#fff"><h4 class="ac">ALVES</h4>
+  <li style="--k:0">Presença e representação na Europa</li>
+  <li style="--k:1">Reativação e prospecção de parceiras</li>
+  <li style="--k:2">Organização dos eventos e da missão</li>
+  <li style="--k:3">Palestra inaugural</li>
+  <li style="--k:4">Relatório mensal</li>
+ </ul>
+ <ul class="col b" style="left:1010px;color:#fff"><h4 class="gd">UNO</h4>
+  <li style="--k:2">Um ponto focal na ARNI</li>
+  <li style="--k:3">Espaço e divulgação dos eventos</li>
+  <li style="--k:4">Análise e assinatura dos acordos</li>
+  <li style="--k:5">Presença nas reuniões-chave</li>
+ </ul>
+</section>
+
+<!-- 15 90 DIAS -->
+<section data-v="atl" data-ox="0" data-cities="chapeco,uni" data-labs="" data-arcs="ponte,uniarcs" data-dim=".82">
+ <div class="abs" style="left:130px;top:100px"><div class="eb g fi">Os primeiros 90 dias</div>
+  <h2 class="h h4 sp" style="margin-top:18px">Começar pequeno. <span class="gd">Andar rápido.</span></h2></div>
+ <div class="ph3" style="--d:.8s;left:130px"><div class="n">MÊS 1</div><h5>Arrancar</h5><ul><li>Termo de parceria</li><li>Mapa das 12 parceiras</li><li>Palestra inaugural</li></ul></div>
+ <div class="ph3" style="--d:1.4s;left:710px"><div class="n">MÊS 2</div><h5>Abrir portas</h5><ul><li>Primeiros contatos com universidades novas</li><li>Data e formato da Semana Internacional</li></ul></div>
+ <div class="ph3" style="--d:2s;left:1290px"><div class="n">MÊS 3</div><h5>Mostrar</h5><ul><li>Agenda da Semana Internacional</li><li>Relatório de 90 dias</li><li>Próximos passos juntos</li></ul></div>
+</section>
+
+<!-- 16 PROXIMOS PASSOS -->
+<section data-v="chapeco2" data-ox=".26" data-cities="chapeco,sp" data-labs="chapeco" data-arcs="br" data-dim="0">
+ <div class="abs" style="left:130px;top:100px">
+  <div class="eb g fi">Próximos passos</div>
+  <h1 class="h h2 sp" style="margin-top:24px">Vamos<br><span class="ac">começar?</span></h1>
+ </div>
+ <div class="abs" style="left:130px;top:470px;width:1200px">
+  <span class="rowl r" style="--d:1.6s;font-size:36px;font-weight:600"><span class="mono ac" style="font-size:28px;margin-right:24px">01</span>A ARNI valida o modelo</span>
+  <span class="rowl r" style="--d:1.9s;font-size:36px;font-weight:600;margin-top:12px"><span class="mono ac" style="font-size:28px;margin-right:24px">02</span>Termo de parceria, sem custo para a Uno</span>
+  <span class="rowl r" style="--d:2.2s;font-size:36px;font-weight:600;margin-top:12px"><span class="mono ac" style="font-size:28px;margin-right:24px">03</span>Análise de mercado e estratégia interna</span>
+  <span class="rowl r" style="--d:2.5s;font-size:36px;font-weight:600;margin-top:12px"><span class="mono ac" style="font-size:28px;margin-right:24px">04</span>Início: palestra marcada e Semana Internacional em maio <span style="color:var(--mute);font-weight:400">(ex.)</span></span>
+  <span class="rowl r" style="--d:2.8s;font-size:36px;font-weight:600;margin-top:12px;color:var(--gold)"><span class="mono" style="font-size:28px;margin-right:24px;display:inline-block;width:43px">+</span>Adicional: consultoria em inteligência artificial</span>
+ </div>
+ <div class="pp r" style="--d:3.1s;left:130px"><img src="../../apresentacao/img/lucas.jpg"><div><b>Lucas Alves</b><span>CO-FUNDADOR · CONTATO</span></div></div>
+ <div class="pp r" style="--d:3.4s;left:690px"><img src="../../apresentacao/img/thais.jpg"><div><b>Thaís Alves</b><span>OPERAÇÕES · IMIGRAÇÃO</span></div></div>
+ <div class="pp r" style="--d:3.7s;left:1250px"><img src="../../apresentacao/img/joyce.jpg"><div><b>Joyce Alves</b><span>JURÍDICO INTERNACIONAL</span></div></div>
+ <div class="abs mono r" style="--d:4s;left:130px;bottom:100px;font-size:26px;color:var(--cy)">lucas@alveslimitedgroup.com · +351 930 637 401</div>
+</section>
+</div>
+<div id="bar"></div><div id="nav"><button id="prev" aria-label="Anterior">‹</button><span id="count"></span><button id="next" aria-label="Seguinte">›</button><button id="fs" aria-label="Tela cheia">⛶</button></div>
+<script src="three.min.js"></script>
+<script>
+(function(){
+var Q=location.search,PRINT=/[?&]print/.test(Q),SEEK=+((Q.match(/seek=(\d+)/)||[0,0])[1]);
+if(PRINT)document.body.classList.add('print');if(SEEK)document.getElementById('nav').style.display='none';
+var OFF=0,clk=function(){return performance.now()+OFF};
+var MARK='<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 105 195 190" fill="none" aria-hidden="true"><g stroke="#f2c76b" stroke-width="7" stroke-linecap="round"><line x1="115" y1="117" x2="285" y2="117"/><line x1="115" y1="128" x2="285" y2="128"/><line x1="127" y1="122" x2="127" y2="283"/><line x1="138" y1="122" x2="138" y2="274"/><line x1="130" y1="274" x2="175" y2="274"/><line x1="130" y1="285" x2="175" y2="285"/><line x1="200" y1="122" x2="200" y2="285"/><line x1="211" y1="122" x2="211" y2="285"/><line x1="267" y1="122" x2="267" y2="257"/><line x1="278" y1="122" x2="278" y2="257"/><path d="M267 257 Q267 285 243 285 L222 285" fill="none"/><path d="M278 257 Q278 274 243 274 L222 274" fill="none"/></g></svg>';
+var CAPTION='PROPOSTA DE PARCERIA · NÚCLEO SEM CUSTO PARA A UNO · AS DECISÕES ACADÊMICAS SÃO DA UNO';
+var S=[].slice.call(document.querySelectorAll('#stage>section')),st=document.getElementById('stage');
+function fail(m){var e=document.getElementById('err');e.style.display='block';e.textContent=m;throw new Error(m)}
+if(typeof THREE==='undefined')fail('three.js não carregou: three.min.js precisa estar na mesma pasta do index.html.');
+/* footer + word split */
+S.forEach(function(s,k){var f=document.createElement('div');f.className='ft';f.innerHTML='<span>'+CAPTION+'</span><span>'+(k+1)+' / '+S.length+'</span>';s.appendChild(f);var mk=document.createElement('div');mk.className='mk';mk.innerHTML=MARK;s.appendChild(mk);
+ s.querySelectorAll('.sp').forEach(function(el){var n=0;(function walk(node){[].slice.call(node.childNodes).forEach(function(c){
+  if(c.nodeType===3){var fr=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s+$/.test(t)){fr.appendChild(document.createTextNode(' '));return}var w=document.createElement('span');w.className='w';w.style.setProperty('--i',n++);w.textContent=t;fr.appendChild(w)});c.parentNode.replaceChild(fr,c)}
+  else if(c.nodeType===1&&c.tagName!=='BR')walk(c)})})(el)})});
+/* ---------- globe ---------- */
+var D2R=Math.PI/180,W=1920,H=1080;
+function ll(lat,lon,r){var p=lat*D2R,l=lon*D2R;return new THREE.Vector3(Math.cos(p)*Math.sin(l)*r,Math.sin(p)*r,Math.cos(p)*Math.cos(l)*r)}
+var renderer=new THREE.WebGLRenderer({canvas:document.getElementById('gl'),antialias:true,alpha:false,preserveDrawingBuffer:PRINT});
+renderer.setPixelRatio(1);renderer.setSize(W,H,false);renderer.setClearColor(0x000205,1);
+var scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,W/H,.05,200);
+/* land mask */
+var raw=atob('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////4AAAAAA/L/////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHn//////4AAAcAf/////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////////4Dv+PP4////D/AYAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAg///////+AD////////////wf/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8CPvx///gP/////////////P/YAAAAAAAAAAAAAAAAAAAAAGAAg8IAAAAAAAAA/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//0fD///4D///////////////nAAAAAAAAAAAAGEgAAAAAAAgAAQAAAAAAAAAAB/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///f9///gAH//////////////gAAAAAAAAABAOX/+AAAAAAAAAAAAAAAAAAAAABP/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcAACf/5//5AAAf//////////////4AAAAAAAAAD/vwAAAAAAAAAAAAAAAAAAAAAAAAH/ggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP4IB//////AB////////////////AAAAAAAAAAA+/+AAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4AAePwOA///+B////////////////+AAAAAAAAAAAEfwwAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAgADj//AAD///////////////8gAAAAAAAAAAD/gfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAABAAAADB//8AAA9///////////////6AAAAAAAAAAA+AAAAAAAAAAAAAAAAAAAAAAAAAAAA/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/gAAAAAB+Af///AAD///////////////6CAAAAAAAAAAAEAAAAAAAAAAAAAAAAeAAAAAAAAAAD/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfwHAGAM34A+AAAAAAAf6P////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAf8AAAAAAAAAAf///4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEf+D+A/4APgAEAAAAAAAP////////////4AAAAAAAAAAAAAAAAAAAAAAAAAD/4AAAAAAAAA//////+AAAAAAAB+xAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+f/8QHw+P///4AAAAAAD////////////oAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAAAAAAH///////+AAAAAAAB/7h4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAAeH3/vgAAAAAAA////////////wAAAAAAAAAAAAAAAAAAAAAAAAD/AAAAAAAAA////78//wAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/AAAAAAAAAAAAAAAAAAAAAf//////////9gAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAAAAAA////o//8EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAAH4f+A4AAAAAAAAAP/////////+/gAAAAAAAAAAAAAAAAAAAAAAAAfgAAAAAAAAAf//////DgAAAAAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//7AAvgH4f4Pz//wAAAAAAH//////////AAAAAAAAAAAAAAAAAAAAAAAAAA+AAAAMAAB////////wf//4AfgAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/z/eI+Bn+eAfn/g4AAAAAAD/////////84AAAAAAAAAAAAAAAAAAAAAAAAD4AAAA/AAA///////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/H//+fAP+MA/n/J/AAAAAAH//////////IAAAAAAAAAAAAAAAAAAAAAAAAH4AAAA/gh4H//////////////MAAAD/44AAAAAAAAAAAAAAAAAAAAAAAAAAAAD+P///fgB8YA/3///wAAAAAHP/////////wAAAAAAAAAAAAAAAAAAAAAAAAf4AAAB/Hn/F//////////////+AQAD/z8AAAAAAAAAA8AAAAAAAAAAAAAAAAABgD////gAB/AL5////gAAAAAB////////58AAAAAAAAAAAAAAAAAAAAAAAAB8AAAP/Hj/5///////////////g/+////wAAAAAAAADAAAAAABP4AAAAAAAAAAAB/f//wAB/gP/////4AAAAAg///////948AAAAAAAAAAAAAAAaWAAAAAAAAfAAAP/j//5///////////////9/////////AAAAAAAAAAAAAP///8AAAAAAIAAAAH///AB/wAf/8///AAAAB/////////uAAAAAAAAAAAAAAAF3/gAAAAAAAACAAH/j//9/////////////////////////wAAAAAAAAAAAD//////8AAAKeIgA////+QI/gADAAP//4AAAB8f////////gAAAAAAAAAAAAAN///CAAAAAAAABoAP/n////v///////////////////////gAAB/8AAAAAAH///////+B/////wA//x/AfD+AD8AD//wAAAAA////////8AAAAAAAAAAAAAB///3/AAAAAcAAAf4D/jv///////////////////////////1//g//8wAAAD//////////9/////8f8AAAPB+8D+AAf/wAAAAA////////gAAAAAAAAAAAAAR//////4AAAQAAMP/w/w4/////////////////////////7////5///8AAAD////////////////+AB/gAMD/8H4AAD/8AAAAP///////AAAAAAAAAAAAAAAH//////+ADwB/P///9/x8////////////////////////x5/////////wAAAf///////////////8A4/+Ozf/8f8APB//4AAAf//////AAAAAAAAAAAAAAAAf///////4DgP///////w////v///////////////////////////////8AAAH///////////+//////f///f/+/+AAB//8AAAf/////+AAAAAAAAAAAAAAAB////////8DA////////D////////////////////////////////////8+AAAf////////////4f///f///////4AADj//4AAP/////8AAAAAAAAAAAAAAAH/////9H/8B////////+H//////////////////////////////////////gBwf///////////0AB/v////////zAAAPx5/wAAf////3gAAAEAGAAAAAAAAAP//////gHg7////////+f////////////////v//////////////////n//gf//////////////gD/////////vgAAAP/wfgAAP////gAAAA+f/gAAAAAAAAf//4f//4AH///////////////////////////3//////////////////gP4AH//////////////G//////////3PAAY/v8GAAAH///8AAAAAD//4AAAAAAAAf//gH//4AP//////////////////////////////////////////////AB4AH/P///////////////////////+P4A//n/AAAAD///4AAAAAH//wAAAAAAAB///gf//8MH///////////////////////////9////////////////+sAAAAAAP/////////////+///////f/8f+AAD//wAAAA///4AAAAAD/+AAAAAAAAH///A/f//D//////////////////////////////////////////////gAAAAAAP///////////////+///////A/DgAA//4AAAB///4AAAAAAfgAAAAAAAAP//+D///7///////////////////////////////////////////////4AAAIAB//////////////5/////P//8AEAAAAfjwAAAA///gAAAAAAAAAAAAAAAB///wP///v///////////////////////////////////////////////8AAAAA/////////////////+P//P3/wAAcAAAF8QAAAAP/+AAAAAAAAAAAAAAAAP///Af/v/////////////////////////////////////////////////eAAAAB////////////////88//////AAAQI+cAPAAAAAH/+AAAAAAAAAAAAAAAA///+Af/8/4////////////v/////////////////////////////x///8AAAAAD////////////////8D/////+AAAAI//AAAAAAAD/+AAAAAAAAAAAAAAAB///8Af+z/4////////////3///////////////////////////4Hz//+AAAAAAB////8///////////gf/////8AAAAAf/gAAAAAAB/8AAAAAAAAAAAAAAAD///8Af/nD+f///////////////////////////////////////gOD//4AAAAAAA3///z8f/////////////v//4AAAAA//+AAAAAAAB8AAAAAAAAAAAAAAAD///8Af//g/////////////////////////////////////////AAH//gAAAAAAEf///n8B/////////////+8/wAAAAAf/8AIAAAAAA8AAAAAAAAAAAAAAAB////gHwDx/7//////////////////////////////////////4AA/kCAAAAAAAAA//3HAAAH/////////7////wAAAAAf/+AcAAAAAAAAAAAAAAAAAAAAAAA////wAAD///////////////////////////////////////+/4AD4AAAAAAAAAAA//8AAAAD/////////g////wAAAAA//+AeAAAAAAAAAAAAAAAAAAAAAAA/7z/AA///////////////////////////////////////4AAD4APwAAAAAAAAAAARn+AAAAAb///////9P////4AAAAB///g/AAAAAAAAAAAAAAAAAAAAAAB/Bi8AF/P//9//////////////////////////////////gAAAAAfgAAAAAAAAAAAAH4gAAAAGf/////////7///AAAAAf////gAAAAAAAAAAAAAAAAAAOAAAeB+4AAfv3/8/////////////////////////////////+AAAAAA/AAAAAAAAAAAAAHhgAAAADX/////////+f//gAAAAP////wAAAAAAAAAAAAAAAAAAcAAAAA/4QAf/////////////////////////////////////8AAAAAH/wAAAAAAAAAAAAOHAAAAABH/////////8/v/gAAAAH////4AAAAAAAAAAAAAAAAAAfwAAAY/4gcf/////////////////////////////////////wAAAAAP/wAAAAAAAAAAAA4AAAAAAAv//////////////wAAAH////4AAAAAAAAAAAAAAAAAA/gAAB4f4A///////////////////////////////////////gAAAAA//wAAAAAAAAAAAHgAAAAAAAF//////////////8AAAHv///4AAAAAAAAAAAAAAAAAAfAAAB4PwA///////////////////////////////////////AAAAAA//gAAAAAAAAAAA8AAAAAAAAG////////8//////gAAP////+AAAAAAAAAAAAAAAAAAHwAABxuAA//////////////////////////+//7////////8AAAAAB//AAAAAAAAAAABAAAAAAAAADf///////+f/////8AA/////+AAAAAAAAAAAAAAAAAAP4AABpAAAf////////3///////////////////z////////wAAAAAB//AAAAAAAAAAAYAAAAAAAAAAH///////////7///4D//////8AAAAAAAAAAAAAAAAfB4AAAwABD//////////////////8//////////3////////gAAAAAB//AAAAAAAAAAAAAAAAAAAAAAH///////////////4H////x/+AAAAAAAAAAAAAAAAfA+AAA4YP//////////////////////////////n/////7//4AAAAAA/wAAAAAAAAAAIAAAAAAAAAADH/////////7P////8Dk///v/PAAAAAAAAAAAAAAAD+A/AAB/9///////////////////////////////P////////+eAAAAA/wAAAAAAAAAAAAAAAAAAAAABA/////////6H////4D///////wAAAAAAAAAAAAAAB/F/AB/////////////////////////////////8f//////////MAAAA/gAAAAAAAAAAAAAAAAAAAAAAg/////////5D////8B///////wAAAAAAAAAAAAAAB/D/4B/////////////////////////////////4///////////MAAAAeAAAAAAAAAAAAAAAAAAAAAAAAP////////9j////+B///////wAAAAAAAAAAAAAAD+H/4H/////////////////////////////////n///////////MAAAAeAAAAAAAAAAAAAAAAAAAAAAAAP////////97/////j///////gAAAAAAAAAAAAAADgP/wP////////////////////////////////8P///////////MAAAAcAAAAAAAAAAAAAAAAAAAAAAAAH/////////d/////3//////4QAAAAAAAAAAAAAAAAB/w////////////////////////////////7////////////+OAAAAQAAAAAAAAAAAAAAAAAAAAAAAAJ/////////t///////3////gwAAAAAAAAAAAAAAAAHwH////////////////////////////////3////////////+OAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////////v/////////+AMBgAAAAAAAAAAAAAAAAAAH/////////////////////////////+///////////////+PAAAAAAAAAAAAAAAAAAAAAAAAAAAAADz///////////z//////8AADwAAAAAAAAAAAAAAAAAAf/////////////////////////////////////////////+PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8/////////3////////wAwD/AAAAAAAAAAAAAAAAAH//////////+///////////////////////////////////+MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOf//////////8f/////H4AH/AAAAAAAAAAAAAAAABH///////////////////////////////////////f//////8MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGf//////////gP////+/wAP/gAAAAAAAAAAAAAAAH////////////////////////////+//////////////////8IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////////+AD////9/QAP/AAAAAAAAAAAAAAAAB/////////////////////////////f/////////////////wIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//////////4AB////7/wAAAwAAAAAAAAAAAAAAAAP////////////+/////////////////////////////////wMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//////////0eB//////wCAAQAAAAAAAAAAAAAAAAP////////////h///8D//////+Hv///////////////////gMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///////////////////4nAAAAAAAAAAAAAAAAAAAD//////////h8D///wD/+H///8//v//////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////////////CAf////+EAAAAAAAAAAAAAAAAAAAD////3/////AYD///AD/4P///5////////////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///////////+DgP////H4AAAAAAAAAAAAAAAAAAAD////n////+A+n//+Af/4H///////////////////////P8AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///////////+PgP///8fAAAAAAAAAAAAAAAAAAAAD////g////8AYH//8A//wH///////////////////////f4AIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///////////+fh////A4AAAAAAAAAAAAAAAAAAAAD//+fg////4AAA//8B//wP////////////////////////gAOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///////////8fZ8D/8AwAAAAAAAAAAAAAAAAAAAAH//4HwP///4AAAf/+A//+/////////////////////////gAfwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///////////8f75P/4AAAAAAAAAAAAAAAAAAAA////BgH4D///wAAAH/+Af//////////////////////////+AAfwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///////////8P/z//wAAAAAAAAAAAAAAAAAAAA////AAD8A///gAAAB/+AH///////+/////////////////8AAB+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///////////8f8H//wAAAAAAAAAAAAAAAAAAAA////ABh+AP//gAAAB//AH///////4/////////////////4AACGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///////////+/g///4AAAAAAAAAAAAAAAAAAAA////AAgfwH//wB8AA//gH/////////////////////////wAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///z////////////+AAAAAAAAAAAAAAAAAAAAAf//4AAAH4H//4H/wD//wD/////////////////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///7////////////4AAAAAAAAAAAAAAAAAAAAAf//gABgB+H/Dj//////4D//////////////////////z//gAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////////////////wAAAAAAAAAAAAAAAAAAAAA///gABgA5n4B///////4D//////////////////////j/+AAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////////////////wAAAAAAAAAAAAAAAAAAAAA///BABgAID8D///////4B/////////////////////+HH4AAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB////////////////gAAAAAAAAAAAAAAAAAAAAB//+AABgAMB8A///////wB/////////////////////8EB4AAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB///////////////7AAAAAAAAAAAAAAAAAAAAAB///AAAAAIA+A/////n/wA/////////////////////gAD8AAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///////////////7AAAAAAAAAAAAAAAAAAAAAA//+AAAAAYAfA///////wA/////////////////////wAD+AAAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//////////////4AAAAAAAAAAAAAAAAAAAAAA//8AAAAfAAcA//////PwA/////////////////////8AAfAAAPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//////////////4AAAAAAAAAAAAAAAAAAAAAAb/4AAAAHAAcAf/////v8A/////////////////////8+APgAAfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//////////////8AAAAAAAAAAAAAAAAAAAAAAB8AAc/8AAAEADn6/////D///////////////3//////4AfgAH+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////////////8AAAAAAAAAAAAAAAAAAAAAAAgAf//4AAAAABBg////////////////////////////gAfgAH+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////////////8AAAAAAAAAAAAAAAAAAAAAAAgB///4AAAAAAAA////////////////////////////AAfgAP+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//////////////4AAAAAAAAAAAAAAAAAAAAAAAwH///8AAAAYAAw///////////////////////////+AAfAf/yAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//////////////wAAAAAAAAAAAAAAAAAAAAAAB/////4AAAAAABg///////////////////////////+AAYA+5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////////////AAAAAAAAAAAAAAAAAAAAAAAB/////wAAAAAAAA////////////////////////////AAADmYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////////////8AAAAAAAAAAAAAAAAAAAAAAAD/////wAAAAAAAB//3/////////////////////////gAAEeQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB////////////4AAAAAAAAAAAAAAAAAAAAAAAf/////+AAAAAAAB///////////////////////////7gAAOQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////////////wAAAAAAAAAAAAAAAAAAAAAAA///////4AAYAAAD////////////////////////////wAAHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////////////AAAAAAAAAAAAAAAAAAAAAAAA////////AB+AAAD////////////////////////////4AAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///////////AAAAAAAAAAAAAAAAAAAAAAAB////////gD/wAAH////////////////////////////4AAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcP/////////+AAAAAAAAAAAAAAAAAAAAAAAD////////wD//g8P////////////////////////////YAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOP/////////+AAAAAAAAAAAAAAAAAAAAAAAB/////////D///////////////////////v/////////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOP//////+gP+AAAAAAAAAAAAAAAAAAAAAAAB/////////3/////////3///////////////////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGH/////8/gAeAAAAAAAAAAAAAAAAAAAAAAAD///////////////////B///////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADn/////wCAAPAAAAAAAAAAAAAAAAAAAAAAAH/////////////+/////B/////////////////////9/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABj/////AAAAHAAAAAAAAAAAAAAAAAAAAAAAP/////////////+f////g///////////////////////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAx////8AAAAHgAAAAAAAAAAAAAAAAAAAAAAf//////////////b////gf//////////////////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4f///4AAAAHgAAAAAAAAAAAAAAAAAAAAAD///////////////h////wP//////////////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB8f///4AAAAHwAAAAAAAAAAAAAAAAAAAAAH///////////////g////4D//////////////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMH///4AAAADwAAAAAAAAAAAAAAAAAAAAAH///////////////w////8A4/////////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGD///4AAAADwAAAAAAAAAAAAAAAAAAAAAf///////////////wf///8AA////////////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH///8AAAABwAAAAAAAAAAAAAAAAAAAAAf///////////////4P///8gCf///////////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADB///4AAAAAgAAAAAAAAAAAAAAAAAAAAA////////////////8P///+gGAOAf////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADg///wAAAAAAAAAAAAAAAAAAAAAAAAAAA////////////////8H////gOAAAP////////////////4MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgf//wAAAAAAAAAAAAAAAAAAAAAAAAAAB////////////////+D////gfAAAGR///////////////wYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYP//wAAAAAAAAAAAAAAAAAAAAAAAAAAB////////////////+B//////gAAAV///////////////gYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIH//wAAAAAAAAAAAAAAAAAAAAAAAAAAD///////////////++A//////8AAB9//////////////+A4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAA/4AAAAAAAAAAAAAAAAAAAAD/////////////////A//////+AAAH//////n///////wAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//wAAABh+AAAAAAAAAAAAAAAAAAAAH/////////////////g//////+AAAf//////j//////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//4AAAAAPgAAAAAAAAAAAAAAAAAAAP/////////////////w//////+AAAff////gD//////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//4AAfAAB4AAAAAAAAAAAAAAAAAAAP/////////////////w//////8AAAPP////AD////+CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//8AB/AAA+AAAAAAAAAAAAAAAAAAAH/////////////////wf/////4AAAAP////AB////4CAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//8AB+AAAfgAAAAAAAAAAAAAAAAAAD/////////////////wP/////wAAAAP///+AA////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//+AB+AAAACYAAAAAAAAAAAAAAAAAH/////////////////wD/////gAAAAf///4AAf///wHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//AD+AAAAB+AAAAAAAAAAAAAAAAAH/////////////////4D/////gAAAAP///wAAP///geAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AD+AAAAB/gAAAAAAAAAAAAAAAAD/////////////////4B/////AAAAAP///gAAP///geAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//7/8AAA4IwDAAAAAAAAAAAAAAAAD/////////////////8B////+AAAAAP///AAAH///wAAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///8AAAAAAAAAAAAAAAAAAAAAAAD/////////////////+A////4AAAAAP//+AAAH///4AAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP///4AAAAAAAAAAAAAAAAAAAAAAAD//////////////////Af///wAAAAAH//4AAAH///8AAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB///4AAAAAAAAAAAAAAAAAAAAAAAH//////////////////Af//+AAAAAAH//wAAAHn//+AAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP3/4AAAAAAAAAAAAAAAAAAAAAAAH//////////////////AP//4AAAAAAH//gAAAHH///AAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADB/7eAAAAAAAAAAAAAAAAAAAAAAH//////////////////gP//wAAAAAAH/+AAAAAH///gAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///AAAAAAAAAAAAAAAAAAAAAAP//////////////////wP//gAAAAAAD/8AAAAAD///wAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//gAAAAAAAAAAAAAAAAAAAAAP//////////////////8P/4AAAAAAAD/8AAAAAD///wAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//gAAAAAAAAAAAAAAAAAAAAAP/////////z////////+P/wAAAAAAAB/8AAAAAD///wAAAJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//gAAAAAAAAAAAAAAAAAAAAAH/////////z/////////H+AAAAAAAAB/8AAAAAB///wAAALgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF/gAAAAAAAAAAAAAAAAAAAAAH/////////4/////////ngAAAAAAAAA/8AAAAABz//4AAAQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/gAAAAAAAAAAAAAAAAAAAAAH/////////5/////////2AAAAAAAAAA/8AAAAABz9/4AAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/gAAAgAAAAAAAAAAAAAAAAAH/////////////////3/4AAAAAAAAAA/8AAAAABwf/wAAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATAAABgAAAAAAAAAAAAAAAAAB/////////////////3/wABAAAAAAAAf4AAAAABgP/wAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALAAAHHgAAAAAAAAAAAAAAAAA///////////////////4APAAAAAAAAP8AAAAAAgP/gAAADGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHgAA//gAAAAAAAAAAAAAAAAAf//////////////////8T/AAAAAAAAP8AAAAABgH/AAAACkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPgAB/f/HkAAAAAAAAAAAAAAAf/////////////////////AAAAAAAAP4AAAAABAB4AAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwAB/P//4AAAAAAAAAAAAAAAH/////////////////////AAAAAAAAHwAAAAABAA4AAAABoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4PD/P//8AAAAAAAAAAAAAAAH////////////////////+AAAAAAAAHjAAAAABgAwAAAIABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAe5n////8AAAAAAAAAAAAAAAD////////////////////+AAAAAAAADDAAAAABwAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADg//////gAAAAAAAAAAAAAAD////////////////////8AAAAAAAADDgAAAABwAAAAAAA/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABx//////wAAAAAAAAAAAAAAD////////////////////8AAAAAAAAADgAAAAAwAAAAAABvgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//////4AAAAAAAAAAAAAAA////////////////////4AAAAAAAAADwAAAAAYAAAAAAAPgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////8AAAAAAAAAAAAAAAP///////////////////wAAAAAAAAADwAAAAAOAAAAAAAOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////+AAAAAAAAAAAAAAAH///4H//////////////wAAAAAAAAADgAAAAAPAAAABgAOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///////AAAAAAAAAAAAAAD///AD//////////////wAAAAAAAAAAAAAAAAHgAAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///////wAAAAAAAAAAAAAB/58AB//////////////gAAAAAAAAAAAAAABAHwAAAH8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///////8AAAAAAAAAAAAAAeAAAB//////////////AAAAAAAAAAAAAAAB8H4AAAf4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///////+AAAAAAAAAAAAAAAAAAAA/////////f//+AAAAAAAAAAAAAAAA8H4AAA/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////AAAAAAAAAAAAAAAAAAAAf////////f//+AAAAAAAAAAAAAAAAeD4AAB/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////////AAAAAAAAAAAAAAAAAAAAP////////f//8AAAAAAAAAAAAAAAAPh4AAD/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////////AAAAAAAAAAAAAAAAAAAAP///////////4AAAAAAAAAAAAAAAAHx4AAf/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/////////gAAAAAAAAAAAAAAAAAAAP///////////gAAAAAAAAAAAAAAAAD4cAAf/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/////////gAAAAAAAAAAAAAAAAAAAf//////n////AAAAAAAAAAAAAAAAAB+MAE//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////wAAAAAAAAAAAAAAAAAAAf//////v///8AAAAAAAAAAAAAAAAAA/gAP//4AEGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/////////gAAAAAAAAAAAAAAAAAAAf//////////4AAAAAAAAAAAAAAAAAA/wAP//wf4GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/////////gAAAAAAAAAAAAAAAAAAAf///////P//wAAAAAAAAAAAAAAAAAAf4AP//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////////cAAAAAAAAAAAAAAAAAAAf/////+8H//gAAAAAAAAAAAAAAAAAAP4AP//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAf/////////+wAAAAAAAAAAAAAAAAAA///////4P//AAAAAAAAAAAAAAAAAAAH4AH//hAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//////////98AAAAAAAAAAAAAAAAAA///////8P//AAAAAAAAAAAAAAAAAABH+AD//BuAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////////7/gAAAAAAAAAAAAAAAAAf//////4f/+AAAAAAAAAAAAAAAAAAAD+QD/+B8AAA8BgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///////5///gAAAAAAAAAAAAAAAAAf//////4f/8AAAAAAAAAAAAAAAAAAAD/QD/+D4AAAEH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP///////////+AAAAAAAAAAAAAAAAAP/////////wAAAAAAAAAAAAAAAAAAAB/5B/+DsAAAOP/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////+AAAAAAAAAAAAAAAAH/////////wAAAAAAAAAAAAAAAAAAAB/wAJ8DuAz4ff/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////////////gAAAAAAAAAAAAAAAD/////9///wAAAAAAAAAAAAAAAAAAAAfwAAYBuAQAL///AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//////////3///wAAAAAAAAAAAAAAAB/////9///gAAAAAAAAAAAAAAAAAAAAfwAAABnAAAA///wABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//////////////4AAAAAAAAAAAAAAAA/////9///AAAAAAAAAAAAAAAAAAAAAHwAAABlAAAAH//4AGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///////////////gAAAAAAAAAAAAAAA/////8///AAAAAAAAAAAAAAAAAAAAADwAAABhAAAAA//8AMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///////////////wAAAAAAAAAAAAAAAf////8///AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/+H4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///////////////wAAAAAAAAAAAAAAAf////8///AAAAAAAAAAAAAAAAAAAAAAOAAAAAAAACAf//gACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//////////////wAAAAAAAAAAAAAAAf////+f//AAAAAAAAAAAAAAAAAAAAAAfhgAAAAAAAAf//AABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////////////wAAAAAAAAAAAAAAAP/////f//gAAAAAAAAAAAAAAAAAAAAAH/8AAAAAAAAf//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////////////wAAAAAAAAAAAAAAAP/////P//gAAAAAAAAAAAAAAAAAAAAAAH8AAAAAAAA//PgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//////////////wAAAAAAAAAAAAAAAH/////v//gAAAAAAAAAAAAAAAAAAAAAAAfoAAAAAAAz+DwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//////////////wAAAAAAAAAAAAAAAH////7///gAAAAAAAAAAAAAAAAAAAAAAAADk4DwAAAB+B4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//////////////gAAAAAAAAAAAAAAAP////7///gAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////////////f/AAAAAAAAAAAAAAAAH//////3/gAAAAAAAAAAAAAAAAAAAAAAAAABgcAAAAAAAfAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA///////////+/+AAAAAAAAAAAAAAAAH//////3/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/////////////8AAAAAAAAAAAAAAAAD//////3/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////////////4AAAAAAAAAAAAAAAAD////+/z/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////4AAAAAAAAAAAAAAAAD//////z/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAEYAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////wAAAAAAAAAAAAAAAAH//////z/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfwAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////////////wAAAAAAAAAAAAAAAAP//////z/4AAIAAAAAAAAAAAAAAAAAAAAAAAAAAH/4AOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////////////AAAAAAAAAAAAAAAAAP//////7/4AAMAAAAAAAAAAAAAAAAAAAAAAAAAAP/wAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////////////AAAAAAAAAAAAAAAAAf//////7/4AA8AAAAAAAAAAAAAAAAAAAAAAAAAAP/wAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD////////////AAAAAAAAAAAAAAAAAf////////4AA8AAAAAAAAAAAAAAAAAAAAAAAAAYf/gAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB////////////AAAAAAAAAAAAAAAAAf////////4AB8AAAAAAAAAAAAAAAAAAAAAAAAB8f/gAfwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////////////AAAAAAAAAAAAAAAAA/////////4AD+AAAAAAAAAAAAAAAAAAAAAAAAD///wAfwAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf8//////////AAAAAAAAAAAAAAAAA//////9//4AH4AAAAAAAAAAAAAAAAAAAAAAAAH///4Af4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH+//////////AAAAAAAAAAAAAAAAA/////////wA/4AAAAAAAAAAAAAAAAAAAAAAAAH+//+Af4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB///////////AAAAAAAAAAAAAAAAA/////3///gB/4AAAAAAAAAAAAAAAAAAAAAAAAf////g/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//////////AAAAAAAAAAAAAAAAA/////v//8AD/4AAAAAAAAAAAAAAAAAAAAAAAB/////w/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/////////+AAAAAAAAAAAAAAAAA////////wAD/4AAAAAAAAAAAAAAAAAAAAAAAB///////8AAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////////+AAAAAAAAAAAAAAAAA////////gAD/4AAAAAAAAAAAAAAAAAAAAAAAD///////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////////8AAAAAAAAAAAAAAAAAf///////AAD/wAAAAAAAAAAAAAAAAAAAAAAAH///////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////8AAAAAAAAAAAAAAAAAf//////+AAB/wAAAAAAAAAAAAAAAAAAAAAAAH////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////8AAAAAAAAAAAAAAAAAP//////8AAB/wAAAAAAAAAAAAAAAAAAAAAAAP////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////4AAAAAAAAAAAAAAAAAP//////4AAB/gAAAAAAAAAAAAAAAAAAAAAAD/////////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////4AAAAAAAAAAAAAAAAAH//////8AAD/gAAAAAAAAAAAAAAAAAAAAABf/////////8AAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////wAAAAAAAAAAAAAAAAAH//////8AAD/gAAAAAAAAAAAAAAAAAAAAAD//////////8AAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////wAAAAAAAAAAAAAAAAAD//////8AAH/AAAAAAAAAAAAAAAAAAAAAAP//////////+AAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////////gAAAAAAAAAAAAAAAAAB//////+AAH/AAAAAAAAAAAAAAAAAAAAAAf//////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////////AAAAAAAAAAAAAAAAAAB//////+AAH/AAAAAAAAAAAAAAAAAAAAAA////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////////gAAAAAAAAAAAAAAAAAAB//////+AAH+AAAAAAAAAAAAAAAAAAAAAA////////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///////+AAAAAAAAAAAAAAAAAAAB//////+AAH+AAAAAAAAAAAAAAAAAAAAAB////////////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///////wAAAAAAAAAAAAAAAAAAAB//////+AAD+AAAAAAAAAAAAAAAAAAAAAB////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///////gAAAAAAAAAAAAAAAAAAAA//////4AAD8AAAAAAAAAAAAAAAAAAAAAB////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///////AAAAAAAAAAAAAAAAAAAAA//////gAABwAAAAAAAAAAAAAAAAAAAAAA////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////+AAAAAAAAAAAAAAAAAAAAA/////+AAAAAAAAAAAAAAAAAAAAAAAAAAA/////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////+AAAAAAAAAAAAAAAAAAAAA/////+AAAAAAAAAAAAAAAAAAAAAAAAAAA/////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//////+AAAAAAAAAAAAAAAAAAAAA//////AAAAAAAAAAAAAAAAAAAAAAAAAAB/////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//////+AAAAAAAAAAAAAAAAAAAAAf////+AAAAAAAAAAAAAAAAAAAAAAAAAAA/////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//////+AAAAAAAAAAAAAAAAAAAAAf////+AAAAAAAAAAAAAAAAAAAAAAAAAAA/////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//////+AAAAAAAAAAAAAAAAAAAAAP////+AAAAAAAAAAAAAAAAAAAAAAAAAAAf////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//////8AAAAAAAAAAAAAAAAAAAAAH////8AAAAAAAAAAAAAAAAAAAAAAAAAAAf////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//////4AAAAAAAAAAAAAAAAAAAAAD////4AAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//////wAAAAAAAAAAAAAAAAAAAAAD////wAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//////gAAAAAAAAAAAAAAAAAAAAAB////wAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//f//+AAAAAAAAAAAAAAAAAAAAAAB////gAAAAAAAAAAAAAAAAAAAAAAAAAAAP////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////8AAAAAAAAAAAAAAAAAAAAAAA////AAAAAAAAAAAAAAAAAAAAAAAAAAAAH////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////8AAAAAAAAAAAAAAAAAAAAAAA///+AAAAAAAAAAAAAAAAAAAAAAAAAAAAH////A//////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////4AAAAAAAAAAAAAAAAAAAAAAAf//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAD///QAD/////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////wAAAAAAAAAAAAAAAAAAAAAAA///4AAAAAAAAAAAAAAAAAAAAAAAAAAAAH//8AAD/////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////wAAAAAAAAAAAAAAAAAAAAAAA///gAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//wAAB+////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/////gAAAAAAAAAAAAAAAAAAAAAAAf/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//gAAA8////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////7/AAAAAAAAAAAAAAAAAAAAAAAAPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP+AAAAAR////wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA////4eAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4AAAAARf///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf///gAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH///AAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///AAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///AAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///AAAAAAAAcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//+AAAAAAAAOIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfvgAAAAAAAAP4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAfwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD///gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH///gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//3gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfwAAAAAAANMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAAAAfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJ//yAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHwAAAAAAAeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL//yAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHwAAAAAAA+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAX//gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAX/4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/AAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHbgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADzgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHzwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL8AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf8AAAAAAAAAAAAAA7/wB/gAEAAO/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//AAAAAAAAAAIf/////n//AAP4f//8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//4AAAAAAAAf///////////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP//////AAAAAP////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf////////wAAH//////////////////////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAD/////////wAAf///////////////////////74AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeAP/////////AAB//////////////////////////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgef/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/wf////////+AAP///////////////////////////gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPP/wAAAAAAAAAAAAAAAAAAAAAAHgAIAAA/////////////8AP////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfn/wAAAAAAAAAAAAAAAAADBAB//////////////////////gf//////////////////////////////4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH/n/8AAAAAAAAAAAAAAAAHHBgP//////////////////////4////////////////////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAA8fj/8AAAAAAAAAAAAAAAAPv//////////////////////////////////////////////////////////+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/AAAAAAAAPD/8AAAAAAAAAAAAAAAAf///////////////////////////////////////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEIAAAAAAH/+AAAAAAAAAAAAAAAB////////////////////////////////////////////////////////////8AAAAAAAAAAAAAAAAAAAABwAAAAAADj8H1+IAMDgB//+AAAAAAAAAAAAAAH/////////////////////////////////////////////////////////////wAAAAAAAAAAAAAAAAAAAAAcfAAAAAAH/////w/x////8AAAAAAAAAAAAAD/////////////////////////////////////////////////////////////4AAAAAAAAAAAAAAAAAAAAAAAPABgAAAP////////////8AAAAAAAAAAAAAf/////////////////////////////////////////////////////////////AAAAAAAAAAAAAAAAAAAHgAOZ///59wgP////////////wAAAAAAAAAAAAP/////////////////////////////////////////////////////////////wAAAAAAAAAAAAAAAAAAP//////////5/P///////////+AAAAAAAAAAAAAf/////////////////////////////////////////////////////////////gAAAAAAAAAAAAAAAAA//////////////////////////wAAAAAAAAAAAAB//////////////////////////////////////////////////////////////gAAAAAAAAAAAAAAAFP/////////////////////////AAAAAAAAAAAAAD///////////////////////////////////////////////////////////////gAAAAAAAAAAAAAAAIP//////////////////////j//AAAAAAAAAAAAAf///////////////////////////////////////////////////////////////gAAAAAAAAAAAAA8AEP////////////////////7Hx//4AAAAAAAAAAAH////////////////////////////////////////////////////////////////wEAAAAAAAAAAAP//P/////////////////////4f4P/wAAAAACAAAAH/////////////////////////////////////////////////////////////////8AAAAAAAAAAAAD////////////////////////8AAAAAAAAAA/+AAA//////////////////////////////////////////////////////////////////8gAAAAAAAAAAAH////////////////////////+AAAA4AAAAP//AAB//////////////////////////////////////////////////////////////////4AAAAAAAAAAAAAP///////////////////////+AAAAAAAAA//8wAAAB///////////////////////////////////////////////////////////////4AAAAAAAAAAAAAAA////////////////////////+AAAAAAP////8AAAB///////////////////////////////////////////////////////////////wAAAAAAAAAAAAAAACD///////////////////////wAAAAB/Af//gAAHx///////////////////////////////////////////////////////////////wAAAAAAAAAAAAAAAAAH///////////////////////wH///gAAAAAAH/////////////////////////////////////////////////////////////////4AAAAAAAAAAAAAAB////////////////////////////gAAAAAAAAH//////////////////////////////////////////////////////////////////4AAAAAAAAAAAAAAP///////////////////////////AAAAAAAAA/////////////////////////////////////////////////////////////////////AAAAAAAAAAAAAAD///////////////////////////8AAAAB////////////////////////////////////////////////////////////////////////gAAAAAAAAAAAAAD///////////////////////////////g//////////////////////////////////////////////////////////////////////////gAAAAAAAAAAAAA///////////////////////////////////////////////////////////////////////////////////////////////////////////AAAAAAAAAAAAA////////////////////////////////////////////////////////////////////////////////////////////////////////////gAAAAAAAAAAAP/////////////////////////////////////////////////////////////////////////////////////////////////////////////w///8AAAAAAA//////////////////////////////////////////////////////////////////////////////////////////////////////////////////8AAAAD//B//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////'),MB=new Uint8Array(raw.length);for(var q=0;q<raw.length;q++)MB[q]=raw.charCodeAt(q);
+function land(lat,lon){var x=Math.min(719,Math.floor((lon+180)/360*720)),y=Math.min(359,Math.max(0,Math.floor((90-lat)/180*360))),i=y*720+x;return (MB[i>>3]>>(7-(i&7)))&1}
+var NP=230000,pos=[],rnd=[],GA=Math.PI*(3-Math.sqrt(5));
+for(var i=0;i<NP;i++){var y=1-2*(i+.5)/NP,r=Math.sqrt(1-y*y),th=i*GA,x=Math.cos(th)*r,z=Math.sin(th)*r;
+ var lat=Math.asin(y)/D2R,lon=Math.atan2(x,z)/D2R;if(land(lat,lon)){pos.push(x,y,z);rnd.push(Math.random())}}
+var lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));lg.setAttribute('aR',new THREE.Float32BufferAttribute(rnd,1));
+var landM=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
+ vertexShader:'attribute float aR;varying float vL;varying float vR;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vec3 n=normalize(mat3(modelViewMatrix)*position);vL=dot(n,normalize(vec3(-.55,.4,.73)));vR=aR;gl_Position=projectionMatrix*mv;gl_PointSize=min(7.5,8.5/(-mv.z)*(.75+.5*aR));}',
+ fragmentShader:'varying float vL;varying float vR;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;float a=smoothstep(.5,.12,d);float lit=smoothstep(-.35,.85,vL);vec3 c=mix(vec3(.12,.34,.62),vec3(.78,.95,1.),lit);gl_FragColor=vec4(c*(.3+.9*lit),a*(.24+.6*lit));}'});
+var landP=new THREE.Points(lg,landM);landP.renderOrder=2;scene.add(landP);
+var base=new THREE.Mesh(new THREE.SphereGeometry(.992,96,64),new THREE.ShaderMaterial({vertexShader:'varying vec3 vN;void main(){vN=normalize(mat3(modelViewMatrix)*position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:'varying vec3 vN;void main(){float rim=pow(1.-clamp(vN.z,0.,1.),3.);float lit=clamp(dot(vN,normalize(vec3(-.55,.4,.73))),0.,1.);gl_FragColor=vec4(vec3(.004,.016,.04)+vec3(.02,.08,.16)*lit*.5+vec3(.1,.45,.8)*rim*.5,1.);}'}));base.renderOrder=1;scene.add(base);
+var atm=new THREE.Mesh(new THREE.SphereGeometry(1.16,64,48),new THREE.ShaderMaterial({transparent:true,side:THREE.BackSide,depthWrite:false,blending:THREE.AdditiveBlending,
+ vertexShader:'varying vec3 vN;void main(){vN=normalize(mat3(modelViewMatrix)*position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:'varying vec3 vN;void main(){float i=pow(clamp(.66-dot(vN,vec3(0.,0.,1.)),0.,1.),3.5);gl_FragColor=vec4(.25,.62,1.,1.)*min(i*2.4,1.4);}'}));atm.renderOrder=0;scene.add(atm);
+/* graticule */
+var gp=[];for(var la=-60;la<=60;la+=30){for(var lo=0;lo<360;lo+=4){gp.push(ll(la,lo,1.001),ll(la,lo+4,1.001))}}
+for(var lo2=0;lo2<360;lo2+=30){for(var la2=-80;la2<80;la2+=4){gp.push(ll(la2,lo2,1.001),ll(la2+4,lo2,1.001))}}
+var gg=new THREE.BufferGeometry().setFromPoints(gp);scene.add(new THREE.LineSegments(gg,new THREE.LineBasicMaterial({color:0x3aa0d8,transparent:true,opacity:.09})));
+/* stars */
+var sp=[];for(var s=0;s<1800;s++){var v=new THREE.Vector3(Math.random()-.5,Math.random()-.5,Math.random()-.5).normalize().multiplyScalar(40+Math.random()*20);sp.push(v.x,v.y,v.z)}
+var sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(sp,3));scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:0x9fc8ff,size:.09,transparent:true,opacity:.55,sizeAttenuation:true})));
+/* cities */
+var CITIES=[['chapeco',-27.10,-52.62,'CHAPECÓ',1],['sp',-23.55,-46.63,'SÃO PAULO',.8],['plas',40.03,-6.09,'PLASENCIA',.8],['lis',38.72,-9.14,'LISBOA',.8],['eua',39.5,-98.0,'EUA',1],['tor',43.65,-79.38,'TORONTO',.9],['ng',6.52,3.38,'NIGÉRIA',.9],['ma',31.8,-7.1,'MARROCOS',.9],['hk',22.32,114.17,'HONG KONG',.9],['gr',37.98,23.73,'GRÉCIA',.9]];
+var UN=[[40.97,-5.66],[38.27,-0.70],[40.33,-3.87],[41.12,1.25],[41.17,-8.44],[38.66,-9.16],[40.84,-8.48],[40.54,-7.27],[38.01,-7.86],[39.82,-7.49],[38.76,-9.16],[41.55,-8.42]];
+var CT=[];CITIES.forEach(function(c){CT.push({id:c[0],lat:c[1],lon:c[2],txt:c[3],sz:c[4],uni:-1,lvl:0})});
+UN.forEach(function(u,k){CT.push({id:'u'+k,lat:u[0],lon:u[1],txt:'',sz:.62,uni:k,lvl:0})});
+var cg=new THREE.BufferGeometry(),cp=new Float32Array(CT.length*3),cs=new Float32Array(CT.length),cph=new Float32Array(CT.length),cc=new Float32Array(CT.length*3);
+CT.forEach(function(c,k){var v=ll(c.lat,c.lon,1.004);c.v=v;cp.set([v.x,v.y,v.z],k*3);cph[k]=(k*.37)%1;var col=c.uni>=0?[1,.8,.4]:[.4,.85,1];cc.set(col,k*3)});
+cg.setAttribute('position',new THREE.BufferAttribute(cp,3));cg.setAttribute('aS',new THREE.BufferAttribute(cs,1));cg.setAttribute('aP',new THREE.BufferAttribute(cph,1));cg.setAttribute('aC',new THREE.BufferAttribute(cc,3));
+var cityM=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{uT:{value:0}},
+ vertexShader:'attribute float aS;attribute float aP;attribute vec3 aC;uniform float uT;varying vec3 vC;varying float vP;void main(){vC=aC;vP=aP;vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;gl_PointSize=aS*150./(-mv.z);}',
+ fragmentShader:'uniform float uT;varying vec3 vC;varying float vP;void main(){float d=length(gl_PointCoord-.5)*2.;if(d>1.)discard;float core=smoothstep(.2,.08,d);float halo=pow(1.-d,3.)*.8;float ph=fract(uT*.45+vP);float ring=smoothstep(.07,0.,abs(d-ph))*(1.-ph);gl_FragColor=vec4(mix(vC,vec3(1.),core)*(core+halo+ring),1.);}'});
+var cityP=new THREE.Points(cg,cityM);cityP.renderOrder=4;scene.add(cityP);
+/* arcs */
+var CI={};CT.forEach(function(c){CI[c.id]=c});
+var ARC_DEF=[['br','chapeco','sp'],['bridge','sp','plas'],['lis','plas','lis'],['us','lis','tor'],['us','tor','eua'],['us','eua','lis'],
+ ['net','sp','tor'],['net','sp','eua'],['net','chapeco','lis'],['net','plas','tor'],['net','chapeco','eua'],['net','lis','eua'],['ponte','chapeco','u0'],['world','plas','ma'],['world','lis','ng'],['world','sp','ng'],['world','plas','gr'],['world','gr','hk']];
+for(var u=0;u<12;u++)ARC_DEF.push(['uniarcs','plas','u'+u]);
+var ARCS=[];
+ARC_DEF.forEach(function(d,k){var a=CI[d[1]].v.clone().normalize(),b=CI[d[2]].v.clone().normalize(),th=Math.acos(Math.min(1,a.dot(b))),n=Math.max(40,Math.round(th*180)),h=.02+.26*th/Math.PI,p=[],t=[];
+ for(var i=0;i<=n;i++){var f=i/n,s1=Math.sin((1-f)*th)/Math.sin(th),s2=Math.sin(f*th)/Math.sin(th),v=a.clone().multiplyScalar(s1).add(b.clone().multiplyScalar(s2)).normalize().multiplyScalar(1.004+h*Math.sin(Math.PI*f));p.push(v.x,v.y,v.z);t.push(f)}
+ var g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('aT',new THREE.Float32BufferAttribute(t,1));
+ var col=d[0]==='uniarcs'?new THREE.Color(1,.78,.4):(d[0]==='net'?new THREE.Color(.55,.7,1):new THREE.Color(.4,.9,1));
+ var m=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{uP:{value:0},uT:{value:0},uPh:{value:(k*.173)%1},uC:{value:col}},
+  vertexShader:'attribute float aT;uniform float uP;uniform float uT;uniform float uPh;varying float vA;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;float vis=step(aT,uP);float head=exp(-(uP-aT)*14.)*step(uP,.999);float pu=exp(-abs(aT-fract(uT*.22+uPh))*26.);float g=max(head,pu*step(.999,uP));vA=vis*(.38+.9*g);gl_PointSize=vis*(2.2+9.*g)*clamp(3.4/(-mv.z),.7,2.2);}',
+  fragmentShader:'uniform vec3 uC;varying float vA;void main(){float d=length(gl_PointCoord-.5)*2.;if(d>1.||vA<=0.)discard;gl_FragColor=vec4(uC*mix(1.,1.6,smoothstep(.5,0.,d)),vA*pow(1.-d,1.5));}'});
+ var pts=new THREE.Points(g,m);pts.renderOrder=3;scene.add(pts);ARCS.push({grp:d[0],m:m,prog:0})});
+/* labels */
+var labsEl=document.getElementById('labs');CT.forEach(function(c){if(!c.txt)return;var e=document.createElement('div');e.className='lab'+((c.id==='eua'||c.id==='hk')?' lf':'');e.textContent=c.txt;labsEl.appendChild(e);c.el=e});
+/* views [lat,lon,dist] */
+var VW={chapeco:[-27.1,-52.6,1.85],chapeco2:[-26,-54,1.7],bridge:[8,-28,3.1],sweep:[38,-48,3.15],sweep2:[30,-45,3.5],full:[18,-42,3.95],full2:[12,-38,4.2],iber:[39.6,-4.4,1.5],iber2:[40,-5,2.0],atl:[8,-32,2.9],world2:[24,-22,3.7],world:[22,-40,3.5]};
+var CUR={lat:-27.1,lon:-52.6,d:2.2,ox:0},FROM=null,TO=null,T0=0,SL=null,idx=-1,tAct=0,glEl=document.getElementById('gl');
+function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function setTarget(sl,snap){var v=VW[sl.dataset.v],ox=+(sl.dataset.ox||0);var to={lat:v[0],lon:v[1],d:v[2],ox:ox};
+ if(snap||!FROM){CUR=Object.assign({},to);FROM=Object.assign({},to);TO=to;T0=-1e9}else{FROM=Object.assign({},CUR);TO=to;T0=clk()}}
+function angDiff(a,b){var d=((b-a+540)%360)-180;return d}
+function stepCam(now){var k=Math.min(1,Math.max(0,(now-T0)/3000)),e=ease(k);
+ var bump=Math.min(1.6,.25+Math.abs(TO.d-FROM.d)*.4+Math.abs(angDiff(FROM.lon,TO.lon))/90+Math.abs(TO.lat-FROM.lat)/120);
+ CUR.lat=FROM.lat+(TO.lat-FROM.lat)*e;CUR.lon=FROM.lon+angDiff(FROM.lon,TO.lon)*e;CUR.d=FROM.d+(TO.d-FROM.d)*e+bump*Math.sin(Math.PI*k);CUR.ox=FROM.ox+(TO.ox-FROM.ox)*e;
+ if(!PRINT&&SL&&SL.dataset.spin&&k>=1)CUR.lon=TO.lon+(+SL.dataset.spin)*Math.max(0,now-Math.max(T0+3000,tAct))/1000;
+ var t=now/1000,la=CUR.lat+Math.sin(t*.21)*.9*(k>=1?1:0)*CUR.d*.15,lo=CUR.lon+Math.sin(t*.17)*1.4*(k>=1?1:0)*CUR.d*.2;
+ cam.position.copy(ll(la,lo,CUR.d));cam.up.set(0,1,0);cam.lookAt(0,0,0);
+ cam.rotateZ(.07*Math.sin(Math.PI*k)*(TO.lon>FROM.lon?-1:1));
+ cam.setViewOffset(W,H,-CUR.ox*W,0,W,H);cam.updateProjectionMatrix()}
+var last=0,PR=0;
+function stepState(now,dt,sl){var arcs=(sl.dataset.arcs||'').split(','),cit=(sl.dataset.cities||'').split(','),since=(now-tAct)/1000;
+ var FAST=SEEK?.25:1,SNAP=PRINT||(SEEK>=4000&&now>=SEEK);ARCS.forEach(function(a){var tg=arcs.indexOf(a.grp)>=0&&since>(PRINT?-1:.9)?1:0;if(SNAP)a.prog=tg;else{if(a.tg!==tg){a.tg=tg;a.t0=now;a.p0=a.prog}a.prog=a.p0+(tg-a.p0)*Math.min(1,(now-a.t0)/((tg?1500:700)*FAST))}a.m.uniforms.uP.value=a.prog;a.m.uniforms.uT.value=now/1000});
+ var lv=cg.attributes.aS;CT.forEach(function(c,k){var on=cit.indexOf(c.id)>=0||(c.uni>=0&&cit.indexOf('uni')>=0),delay=c.uni>=0?(PRINT?-1:.9+c.uni*.12):(PRINT?-1:.5);var tg=on&&since>delay?1:0;
+  if(SNAP)c.lvl=tg;else{if(c.tg!==tg){c.tg=tg;c.t0=now;c.p0=c.lvl}c.lvl=c.p0+(tg-c.p0)*Math.min(1,(now-c.t0)/(600*FAST))}var pulse=1+.12*Math.sin(now/400+k);lv.array[k]=c.sz*c.lvl*(c.lvl<1?(2-c.lvl)*.6+.4:1)*pulse});
+ lv.needsUpdate=true;cityM.uniforms.uT.value=now/1000}
+function lt(l){return (l.c.id==='eua'||l.c.id==='hk')?'translate('+(l.x-40)+'px,'+(l.y-16)+'px) translateX(-100%)':'translate('+(l.x+40)+'px,'+(l.y-16)+'px)'}
+function labelPos(sl){var labs=(sl.dataset.labs||'').split(','),out=[],cd=cam.position.clone().normalize();
+ CT.forEach(function(c){if(!c.el)return;var p=c.v.clone().project(cam),x=(p.x*.5+.5)*W,y=(-p.y*.5+.5)*H,fac=c.v.clone().normalize().dot(cd),o=(labs.indexOf(c.id)>=0&&fac>.12)?Math.min(1,c.lvl*1.5):0;out.push({c:c,x:x,y:y,o:o})});return out}
+function frame(){var now=clk(),dt=Math.min(.1,(now-last)/1000||.016);last=now;if(!SL)return;stepCam(now);stepState(now,dt,SL);renderer.render(scene,cam);
+ labelPos(SL).forEach(function(l){l.c.el.style.transform=lt(l);l.c.el.style.opacity=l.o});
+ document.querySelectorAll('.on [data-count]').forEach(function(el){var to=+el.dataset.count,suf=el.dataset.suffix||'',k=Math.min(1,Math.max(0,(now-tAct-500)/2200));el.textContent=Math.round(to*(1-Math.pow(1-k,3)))+suf})}
+/* player */
+function go(n,snap){n=Math.max(0,Math.min(S.length-1,n));if(n===idx)return;idx=n;SL=S[n];S.forEach(function(s,k){s.classList.toggle('on',k===n)});tAct=clk();setTarget(SL,snap);
+ var dim=+(SL.dataset.dim||0);glEl.style.opacity=1-dim;labsEl.style.opacity=1-dim;
+ document.getElementById('count').textContent=(n+1)+' / '+S.length;document.getElementById('bar').style.width=((n+1)/S.length*100)+'%';history.replaceState(null,'','#'+(n+1))}
+function fit(){if(PRINT)return;var k=Math.min(innerWidth/W,innerHeight/H);st.style.transform='translate(-50%,-50%) scale('+k+')'}
+addEventListener('resize',fit);
+addEventListener('keydown',function(e){if(['ArrowRight','PageDown',' ','ArrowDown'].indexOf(e.key)>=0){e.preventDefault();go(idx+1)}if(['ArrowLeft','PageUp','ArrowUp'].indexOf(e.key)>=0)go(idx-1);if(e.key==='Home')go(0);if(e.key==='End')go(S.length-1);if(e.key==='f')document.getElementById('fs').click()});
+addEventListener('hashchange',function(){go((parseInt(location.hash.slice(1))||1)-1)});
+document.getElementById('next').onclick=function(e){e.stopPropagation();go(idx+1)};document.getElementById('prev').onclick=function(e){e.stopPropagation();go(idx-1)};
+document.getElementById('fs').onclick=function(e){e.stopPropagation();document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()};
+document.addEventListener('click',function(e){if(PRINT||e.target.closest('#nav'))return;go(idx+(e.clientX<innerWidth*.18?-1:1))});
+var x0=null;addEventListener('touchstart',function(e){x0=e.touches[0].clientX});addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(idx+(d<0?1:-1));x0=null});
+fit();
+if(PRINT){
+ S.forEach(function(s,k){SL=s;idx=k;tAct=-1e6;var v=VW[s.dataset.v];CUR={lat:v[0],lon:v[1],d:v[2],ox:+(s.dataset.ox||0)};FROM=Object.assign({},CUR);TO=Object.assign({},CUR);T0=-1e9;
+  ARCS.forEach(function(a){a.prog=0});CT.forEach(function(c){c.lvl=0});
+  var now=6000;stepState(now,10,s);stepCam(now);cam.position.copy(ll(CUR.lat,CUR.lon,CUR.d));cam.lookAt(0,0,0);cam.setViewOffset(W,H,-CUR.ox*W,0,W,H);cam.updateProjectionMatrix();
+  stepState(now,10,s);renderer.render(scene,cam);
+  var gb=document.createElement('div');gb.className='gb';var im=new Image();im.src=renderer.domElement.toDataURL('image/jpeg',.88);im.style.opacity=1-(+s.dataset.dim||0);gb.appendChild(im);
+  var vg=document.createElement('div');vg.className='vg';gb.appendChild(vg);
+  labelPos(s).forEach(function(l){if(l.o<=0)return;var e=document.createElement('div');e.className='lab';e.textContent=l.c.txt;e.style.transform=lt(l);e.style.opacity=1;if(l.c.id==='eua'||l.c.id==='hk')e.className+=' lf';gb.appendChild(e)});
+  s.insertBefore(gb,s.firstChild);s.classList.add('on');
+  s.querySelectorAll('[data-count]').forEach(function(el){el.textContent=el.dataset.count+(el.dataset.suffix||'')})});
+}else{
+ go((parseInt(location.hash.slice(1))||1)-1,true);
+ (function loop(){frame();requestAnimationFrame(loop)})();
+ if(SEEK){setTimeout(function(){OFF=SEEK;document.getAnimations().forEach(function(a){try{a.currentTime=(a.currentTime||0)+SEEK}catch(e){}})},400)}
+}
+})();
+</script></body></html>

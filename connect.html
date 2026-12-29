@@ -436,7 +436,7 @@
   .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--gold); outline-offset:1px}
   .field textarea{resize:vertical; min-height:90px; font-family:var(--ui)}
   .phone-row{display:flex; gap:8px}
-  .phone-row select{flex:0 0 92px}
+  .phone-row select{flex:0 0 150px; min-width:0; text-overflow:ellipsis}
   .phone-row input{flex:1; min-width:0}
   .checks{display:flex; flex-wrap:wrap; gap:10px 18px}
   .check-item{display:flex; align-items:center; gap:8px; font-size:13px; color:rgba(var(--ink-rgb),.85)}
@@ -470,6 +470,7 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<script src="phone-codes.js" defer></script>
 </head>
 <body>
 
@@ -738,7 +739,7 @@
         <p class="section-sub" data-t="quote_sub">Tell us about your company. We'll get back to you with a diagnosis and a tailored proposal.</p>
       </div>
       <div class="form-panel glass">
-        <form id='quoteForm' method='POST' name='connect-quote' data-netlify="true" netlify-honeypot="bot-field"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <form id="quoteForm" data-netlify="true" netlify-honeypot="bot-field" name="connect-quote" method="POST"><p style="display:none" aria-hidden="true"><label>Não preencha este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <input type="hidden" name="form-name" value="connect-quote">
           <div class="form-grid">
             <div class="field">
@@ -756,16 +757,8 @@
             <div class="field">
               <label for="f-phone" data-t="f_phone">Phone</label>
               <div class="phone-row">
-                <select id="f-phone-code" name="phone_code" aria-label="Country code">
-                  <option value="+55" selected>+55</option>
-                  <option value="+351">+351</option>
-                  <option value="+34">+34</option>
-                  <option value="+44">+44</option>
-                  <option value="+1">+1</option>
-                  <option value="+33">+33</option>
-                  <option value="+39">+39</option>
-                </select>
-                <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+                <select id="f-phone-code" name="phone_code" aria-label="Country code" required><option value="+55" selected>+55</option></select>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required>
               </div>
             </div>
             <div class="field">
@@ -991,7 +984,20 @@ const LAND=[
  [[8.5,44.3],[12.3,44],[16,41.5],[18.5,40],[16,38],[15.6,38],[15.5,40],[12,42],[10,43.5]],
  [[5,58.5],[5,62],[14,67.5],[20,70],[28,71],[30,69],[28,66],[25,65],[22,63.5],[21,60.5],[18,59.5],[16,56.2],[12.5,56],[10.5,59],[8,58]],
  [[-5.5,50],[1.5,51],[1.8,52.8],[-2,56],[-2,57.6],[-5,58.6],[-6,56],[-3,54.5],[-4.5,53],[-5,51.5]],
- [[-17,21],[-13,28],[-6,35.8],[10,37],[11,33],[20,31],[32,31],[34,28],[43,12],[51,12],[41,-3],[40,-15],[35,-24],[32,-29],[20,-35],[17,-30],[12,-17],[13,-6],[9,3],[-8,4.5],[-17,14.5]]
+ [[-17,21],[-13,28],[-6,35.8],[10,37],[11,33],[20,31],[32,31],[34,28],[43,12],[51,12],[41,-3],[40,-15],[35,-24],[32,-29],[20,-35],[17,-30],[12,-17],[13,-6],[9,3],[-8,4.5],[-17,14.5]],
+ /* North America, Greenland, Cuba */
+ [[-168,66],[-162,70],[-141,70],[-128,70],[-115,68],[-95,72],[-82,73],[-80,63],[-94,59],[-90,57],[-82,55],[-79,52],[-77,60],[-70,59],[-64,60],[-56,53],[-60,47],[-66,44],[-70,42],[-74,40.5],[-76,37],[-75.5,35],[-81,31],[-80,27],[-80.5,25.2],[-82,26.5],[-83,29.5],[-86,30.3],[-89,30],[-94,29.5],[-97,27.5],[-97.5,22],[-94,18.5],[-91,18.5],[-87,21.5],[-88,16],[-83,15],[-83.5,11],[-79.5,9],[-77.5,8],[-80,7.5],[-83,8.5],[-86,12],[-92,14.5],[-96,15.8],[-105,20],[-106,23],[-112,29],[-114.5,31.5],[-117,32.5],[-120.5,34.5],[-124,40],[-124.5,48],[-130,54],[-135,58],[-140,60],[-150,61],[-155,58],[-162,55],[-165,60],[-166,64]],
+ [[-55,60],[-43,60],[-20,70],[-18,77],[-30,83],[-60,82],[-72,78],[-58,75],[-52,68]],
+ [[-85,22],[-80,23.2],[-74,20],[-77.5,19.9],[-82,21.5]],
+ /* Asia, Arabia, Anatolia, Japan, islands, Australia */
+ [[30,50],[40,47],[50,47],[52,42],[49,38],[54,37],[57,25.5],[62,25],[67,24.5],[72,21],[73,16],[77,8],[80,13],[80,15.5],[87,21.5],[92,22],[94,18],[97.5,16],[98,8],[100.5,3],[104,1.3],[103,5],[100,13],[105,8.6],[109,12],[106.5,20],[110,21.5],[117,23],[122,31],[119,35],[122,40],[126,37.5],[126.5,34.5],[129.5,35.5],[129,42.5],[135,43],[141,52],[136,54],[142,59],[156,61],[163,59],[170,60],[180,65],[180,68],[170,70],[160,70],[140,72],[130,71],[113,73.5],[105,77.5],[95,76],[80,73],[70,73],[66,69],[60,69],[44,68],[40,64.5],[34,66],[32,70],[28,71],[30,69],[28,66],[30,60],[28,56],[30,52]],
+ [[34,28],[35,32],[36,36],[44,37],[48,30],[50,26],[52,24],[56,26],[59.5,22.5],[56,17.5],[52,16],[45,12.8],[43,13],[39,21],[35,28]],
+ [[26,40],[26.5,38],[28,36.7],[36,36.5],[41,41],[36,42],[29,41.2]],
+ [[130,31],[131,34],[135,34],[140,35],[141,38],[142,41],[140,41.5],[139,38],[136,37],[133,35.5],[130,33.5]],
+ [[140,42],[141.5,45.5],[145.5,43.5],[143,42]],
+ [[109,1.5],[111,-3],[116,-4],[118.5,1],[119,5],[117,7],[115,5],[110,2]],
+ [[95,5.5],[98,4],[104,-2],[106,-6],[102,-4],[96,2]],
+ [[114,-22],[114,-34],[118,-35],[123,-34],[129,-31.5],[135,-35],[138,-35.5],[140,-38],[147,-38.5],[150,-37],[153,-31],[153,-25],[149,-20],[146,-19],[142.5,-10.7],[141,-17],[136,-15],[137,-12],[132,-11.5],[130,-15],[126,-14],[122,-17.5]]
 ];
 const inPoly=(lo,la,p)=>{let c=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const[xi,yi]=p[i],[xj,yj]=p[j];if((yi>la)!==(yj>la)&&lo<(xj-xi)*(la-yi)/(yj-yi)+xi)c=!c}return c};
 const ll2v=(la,lo)=>[Math.cos(la*D)*Math.sin(lo*D),Math.sin(la*D),Math.cos(la*D)*Math.cos(lo*D)];
@@ -1008,31 +1014,44 @@ const C=[
  {n:{en:'SÃO PAULO',pt:'SÃO PAULO',es:'SÃO PAULO'},la:-23.55,lo:-46.63,al:'right',dx:-12,dy:16},
  {n:{en:'LISBON',pt:'LISBOA',es:'LISBOA'},la:38.72,lo:-9.14,al:'right',dx:-12,dy:14},
  {n:{en:'PLASENCIA',pt:'PLASENCIA',es:'PLASENCIA'},la:40.03,lo:-6.09,al:'left',dx:12,dy:-10},
- {n:{en:'EUROPE',pt:'EUROPA',es:'EUROPA'},la:48,lo:8,al:'left',dx:10,dy:-8,m:1}
+ {n:{en:'UK',pt:'REINO UNIDO',es:'REINO UNIDO'},la:51.51,lo:-0.13,al:'right',dx:-12,dy:-8},
+ {n:{en:'NETHERLANDS',pt:'HOLANDA',es:'PAÍSES BAJOS'},la:52.37,lo:4.9,al:'left',dx:12,dy:-8},
+ {n:{en:'TORONTO',pt:'TORONTO',es:'TORONTO'},la:43.65,lo:-79.38,al:'left',dx:12,dy:-8},
+ {n:{en:'SEATTLE',pt:'SEATTLE',es:'SEATTLE'},la:47.61,lo:-122.33,al:'left',dx:12,dy:-8},
+ {n:{en:'TEXAS',pt:'TEXAS',es:'TEXAS'},la:30.27,lo:-97.74,al:'right',dx:-12,dy:14},
+ {n:{en:'ORLANDO',pt:'ORLANDO',es:'ORLANDO'},la:28.54,lo:-81.38,al:'left',dx:12,dy:14},
+ {n:{en:'ASIA',pt:'ÁSIA',es:'ASIA'},la:30,lo:105,al:'left',dx:10,dy:-8,m:1}
 ];
 C.forEach(c=>{c.v=ll2v(c.la,c.lo)});
 const slerp=(a,b,om,s)=>{const so=Math.sin(om),k1=Math.sin((1-s)*om)/so,k2=Math.sin(s*om)/so;return[a[0]*k1+b[0]*k2,a[1]*k1+b[1]*k2,a[2]*k1+b[2]*k2]};
-const ARCS=[[0,1],[0,2],[1,2],[1,3],[0,3],[2,3]].map(([a,b],k)=>{
+/* city indices: 0 SP · 1 LIS · 2 PLA · 3 UK · 4 NL · 5 TOR · 6 SEA · 7 TEX · 8 ORL · 9 ASIA
+   groups: core = Brazil–Iberia, eu = Europe, na = North America, as = Asia */
+const ARCS=[[0,1,'core'],[0,2,'core'],[1,2,'core'],
+ [1,3,'eu'],[3,4,'eu'],[2,4,'eu'],
+ [1,5,'na'],[1,8,'na'],[0,7,'na'],[0,8,'na'],[5,6,'na'],[7,6,'na'],[8,7,'na'],
+ [4,9,'as'],[1,9,'as']].map(([a,b,g],k)=>{
  const A=C[a].v,B=C[b].v,om=Math.acos(Math.min(1,A[0]*B[0]+A[1]*B[1]+A[2]*B[2]));
- return{A,B,om,h:.04+.2*om,off:k*.17,w:0};
+ return{A,B,om,g,h:Math.min(.28,.04+.2*om),off:k*.17,w:0};
 });
 const arcVec=(a,s)=>{const v=slerp(a.A,a.B,a.om,s),l=1+a.h*Math.sin(Math.PI*s);return[v[0]*l,v[1]*l,v[2]*l]};
 
-/* services: colour, which arcs light up, signal rings, packet speed/count, cities the HUD cycles */
+/* services: colour, arc weight per group, cities with signal rings, packet speed/count, cities the HUD cycles */
 const SV=[
- {rgb:[201,168,76],arcs:[1,.7,.45,.55,0,0],rings:[0,0,0,0],spd:1,pn:2,focus:[0,1]},
- {rgb:[111,227,214],arcs:[.7,.85,.85,.85,.95,.95],rings:[0,0,0,0],spd:1.5,pn:3,focus:[2,1,0]},
- {rgb:[180,140,240],arcs:[.55,.55,.4,.45,0,0],rings:[1,1,1,0],spd:.8,pn:2,focus:[1,0,2]},
- {rgb:[227,205,140],arcs:[.9,.9,.9,.7,.7,.7],rings:[1,1,0,0],spd:1.1,pn:2,focus:[0,1]}
-];
+ {rgb:[201,168,76],arcs:{core:1,eu:.6,na:.7,as:.5},rings:[],spd:1,pn:2,focus:[0,1,5,7,9]},
+ {rgb:[111,227,214],arcs:{core:.8,eu:.9,na:.9,as:.85},rings:[],spd:1.5,pn:3,focus:[7,3,9,2,5]},
+ {rgb:[180,140,240],arcs:{core:.55,eu:.45,na:.45,as:.35},rings:[0,1,2,3,4,5,6,7,8],spd:.8,pn:2,focus:[8,6,4,1,0]},
+ {rgb:[227,205,140],arcs:{core:.9,eu:.8,na:.75,as:.6},rings:[0,1,3,5],spd:1.1,pn:2,focus:[2,1,0,3,8]}
+].map(s=>({...s,ringW:C.map((_,i)=>s.rings.includes(i)?1:0)}));
 const rowEls=$$('.gl-svc'),stEl=rowEls.map(r=>r.querySelector('.gl-st b')),progEl=rowEls.map(r=>r.querySelector('.gl-prog i'));
 const list=$('#glList'),coordsEl=$('#glCoords'),tagEl=$('#glTag');
 let act=0,cycleT=0,pause=0,stIdx=[0,0,0,0],stAcc=[0,.6,1.2,1.8],fIdx=-1,hudKey='';
-let col=SV[0].rgb.slice(),ringW=[0,0,0,0];
+let col=SV[0].rgb.slice(),ringW=C.map(()=>0);
 
 const fmt=(v,p,n)=>Math.abs(v).toFixed(2)+'°'+(v<0?n:p);
 function hud(){
- const s=SV[act],f=s.focus[Math.floor(t/2.4)%s.focus.length],L=lang(),key=f+'|'+act+'|'+L;
+ /* cycle only through focus cities currently on the visible side of the globe */
+ const s=SV[act],vis=cl===undefined?s.focus:s.focus.filter(i=>tr(...C[i].v).z>.15),fl=vis.length?vis:s.focus;
+ const f=fl[Math.floor(t/2.4)%fl.length],L=lang(),key=f+'|'+act+'|'+L;
  if(key===hudKey)return;hudKey=key;fIdx=f;
  const c=C[f];
  coordsEl.innerHTML='▸ <b>'+c.n[L]+'</b><br>'+fmt(c.la,'N','S')+' · '+fmt(c.lo,'E','W');
@@ -1077,13 +1096,14 @@ const mix=(a,b,k)=>[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,a[2]+(b[2]-a[2])*k];
 function update(dt){
  const s=SV[act],e=1-Math.exp(-dt*3.2);
  for(let i=0;i<3;i++)col[i]+=(s.rgb[i]-col[i])*e;
- ARCS.forEach((a,k)=>a.w+=(s.arcs[k]-a.w)*e);
- ringW=ringW.map((w,k)=>w+(s.rings[k]-w)*e);
+ ARCS.forEach(a=>a.w+=(s.arcs[a.g]-a.w)*e);
+ ringW=ringW.map((w,k)=>w+(s.ringW[k]-w)*e);
  if(!drag){idle+=dt;if(idle>1.2){const d=Math.exp(-dt*1.3);offL*=d;offP*=d}}
 }
 function draw(){
  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
- const lam=-25+18*Math.sin(t*.11)+offL,phi=Math.max(-55,Math.min(65,14+offP)),L=lang();
+ /* slow swing from the Americas to Asia (centre -72° to +52°) */
+ const lam=-10+62*Math.sin(t*.09)+offL,phi=Math.max(-55,Math.min(65,14+offP)),L=lang();
  cl=Math.cos(lam*D);sl=Math.sin(lam*D);cp=Math.cos(phi*D);sp=Math.sin(phi*D);
  ctx.globalCompositeOperation='source-over';
  let g=ctx.createRadialGradient(cx,cy,R*.96,cx,cy,R*1.28);
@@ -1172,7 +1192,7 @@ function loop(now){
  raf=requestAnimationFrame(loop);
  const dt=Math.min(.1,(now-last)/1000);last=now;step(dt);
 }
-function renderOnce(){if(t===0)t=3;col=SV[act].rgb.slice();ARCS.forEach((a,k)=>a.w=SV[act].arcs[k]);ringW=SV[act].rings.slice();hud();draw()}
+function renderOnce(){if(t===0)t=39.5;col=SV[act].rgb.slice();ARCS.forEach(a=>a.w=SV[act].arcs[a.g]);ringW=SV[act].ringW.slice();draw();hud();draw()}
 function sync(){
  const want=onScreen&&!document.hidden&&!reduce;
  if(want&&!running){running=true;last=performance.now();raf=requestAnimationFrame(loop)}

@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>Alves Limited Group — Final</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#f6f2e8; --cream:#f0e9d6; --navy:#0d1b2e; --gold:#c9a84c; --gold-d:#a07830; --gold-t:#8a6422;
+  --vsf:#3db87a; --pro:#f56f00; --sa:#4a7fc9; --ac:#c9a84c;
+  --ink:rgba(13,27,46,.80);
+  --ease:cubic-bezier(.22,.7,.2,1);
+  --serif:'Cormorant Garamond','Cormorant',Georgia,serif;
+  --sans:'Manrope','DM Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#e9e2cf}
+body{font-family:var(--sans);color:var(--navy);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center;overflow:hidden;
+  background:linear-gradient(160deg,#f8f4ea 0%,#f3eddc 55%,#efe7d2 100%)}
+/* backdrop */
+.bg-grid{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(to right,rgba(160,120,48,.075) 1px,transparent 1px),linear-gradient(to bottom,rgba(160,120,48,.075) 1px,transparent 1px);
+  background-size:120px 120px;background-position:60px 0}
+.bg-ticks-t,.bg-ticks-l{position:absolute;pointer-events:none;opacity:.55}
+.bg-ticks-t{left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(to right,rgba(160,120,48,.5) 0 1px,transparent 1px 24px)}
+.bg-ticks-l{top:0;bottom:0;left:0;width:14px;background:repeating-linear-gradient(to bottom,rgba(160,120,48,.5) 0 1px,transparent 1px 24px)}
+.bg-glow{position:absolute;width:1500px;height:1500px;left:-300px;top:-500px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(201,168,76,.30) 0%,rgba(201,168,76,.10) 35%,transparent 62%);
+  animation:glow 38s ease-in-out infinite alternate;will-change:transform}
+@keyframes glow{0%{transform:translate(0,0)}50%{transform:translate(900px,380px)}100%{transform:translate(300px,700px)}}
+.bg-grain{position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .28  0 0 0 0 .12  0 0 0 .16 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* chrome */
+.chrome{position:absolute;z-index:50;pointer-events:none;font:600 17px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-t)}
+#c-tl{left:120px;top:42px}
+#c-br{right:120px;bottom:38px;display:flex;gap:18px;align-items:baseline}
+#c-br b{font:500 30px var(--serif);letter-spacing:.06em;color:var(--navy)}
+#c-bl{left:120px;bottom:44px}
+#bar{position:absolute;left:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--gold-d),var(--gold));z-index:60;transition:width .9s var(--ease);width:0}
+/* slides */
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateY(22px);
+  transition:opacity .9s var(--ease),transform .9s var(--ease),visibility 0s linear .9s}
+.slide.active{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.slide.leaving{transform:translateY(-22px);visibility:visible}
+/* reveal primitives */
+.rv,.fi,.wipe,.hl,.draw{--d:0s}
+.rv{opacity:0}.fi{opacity:0}
+.in .rv{animation:rv 1.1s var(--ease) var(--d) both}
+.in .fi{animation:fi 1.2s ease var(--d) both}
+.in .hl{animation:hl 1.4s var(--ease) var(--d) both}
+.hl{transform-origin:left center;transform:scaleX(0)}
+.wipe{clip-path:inset(0 0 100% 0)}
+.in .wipe{animation:wipe 1.5s var(--ease) var(--d) both}
+.in .wipe img{animation:zoom 2.2s var(--ease) var(--d) both}
+.draw{stroke-dasharray:1;stroke-dashoffset:1}
+.in .draw{animation:draw var(--dur,1.4s) var(--ease) var(--d) both}
+@keyframes rv{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+@keyframes hl{to{transform:scaleX(1)}}
+@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+.abs{position:absolute}
+.eyebrow{position:absolute;left:120px;top:104px;font:700 20px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold-t);display:flex;gap:22px;align-items:center}
+.eyebrow .rule{display:block;width:90px;height:1px;background:var(--gold-d)}
+.eyebrow .no{font:500 34px var(--serif);letter-spacing:.04em;color:var(--navy)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--navy);letter-spacing:-.01em}
+h2{font-size:92px;line-height:.98}
+h2 em,h1 em{font-style:italic;color:var(--gold-t);font-weight:400}
+p{font-size:28px;line-height:1.5;color:var(--ink)}
+svg.layer{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;overflow:visible}
+.gl{fill:none;stroke:var(--gold-d);stroke-width:1.6;stroke-linecap:round}
+.gl.fine{stroke-width:1;stroke:var(--gold);opacity:.8}
+/* ---------- 1 cover ---------- */
+#s1 .circ{transform-origin:960px 540px}
+#s1 .mark{left:885px;top:170px;width:150px}
+#s1 .co{left:0;width:1920px;top:360px;text-align:center;font:700 22px var(--sans);letter-spacing:.7em;text-indent:.7em;text-transform:uppercase;color:var(--gold-t)}
+#s1 h1{position:absolute;left:0;width:1920px;top:430px;text-align:center;font-size:122px;line-height:1.02;font-weight:500}
+#s1 .loc{left:0;width:1920px;top:850px;text-align:center;font:600 24px var(--sans);letter-spacing:.5em;text-indent:.5em;text-transform:uppercase;color:var(--navy)}
+#s1 .loc i{color:var(--gold-d);font-style:normal;padding:0 .4em}
+#s1 .coord{font:500 17px var(--sans);letter-spacing:.24em;color:var(--gold-t);text-transform:uppercase}
+/* ---------- 2 group ---------- */
+#s2 h2{position:absolute;left:120px;top:190px;width:1080px}
+#s2 .tag{position:absolute;left:1290px;top:206px;width:510px;font:italic 400 44px/1.22 var(--serif);color:var(--navy)}
+#s2 .bases{position:absolute;left:1290px;top:456px;font:700 20px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-t);line-height:1.9}
+#s2 .stats{position:absolute;left:120px;right:120px;top:640px;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+#s2 .st{position:relative;padding:34px 40px 0 0}
+#s2 .st+.st{padding-left:48px}
+#s2 .st .ln{position:absolute;left:0;top:0;right:0;height:1px;background:var(--gold-d)}
+#s2 .st+.st:before{content:"";position:absolute;left:0;top:34px;bottom:0;width:1px;background:rgba(160,120,48,.35)}
+#s2 .num{font:500 170px/1 var(--serif);color:var(--navy);display:flex;align-items:baseline;gap:10px;font-variant-numeric:lining-nums}
+#s2 .num small{font:500 52px var(--serif);color:var(--gold-t);font-style:italic}
+#s2 .lab{margin-top:14px;font:700 22px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--navy)}
+#s2 .sub{margin-top:8px;font:400 22px/1.4 var(--sans);color:var(--ink)}
+/* ---------- 3 tree (dark, ported from option C) ---------- */
+#s3 .s3bg{position:absolute;left:0;right:0;top:-80px;bottom:-80px;background:linear-gradient(180deg,#0b1424 0%,#070c19 52%,#03040a 100%)}
+#stars{position:absolute;left:0;top:80px;width:1920px;height:1080px;animation:twinkle 9s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.5}to{opacity:1}}
+#s3 .s3glow{position:absolute;left:360px;top:-40px;width:1200px;height:620px;background:radial-gradient(ellipse at 50% 38%,rgba(155,107,255,.30),rgba(94,231,255,.08) 45%,transparent 70%);animation:breathe 8s ease-in-out infinite alternate}
+#s3 .s3glow2{position:absolute;left:260px;top:700px;width:1400px;height:420px;background:radial-gradient(ellipse at 50% 50%,rgba(201,168,76,.12),transparent 68%);animation:breathe 11s ease-in-out infinite alternate-reverse}
+@keyframes breathe{from{opacity:.6;transform:scale(1)}to{opacity:1;transform:scale(1.08)}}
+#s3 .eyebrow{color:#e8c46a}#s3 .eyebrow .no{color:#fff}#s3 .eyebrow .rule{background:#e8c46a}
+#s3 svg.layer{z-index:1}
+.beam{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.in .beam{animation:draw 1.1s cubic-bezier(.5,0,.2,1) var(--d) forwards}
+.pl{fill:none;stroke:rgba(232,238,255,.62);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:7 11}
+.in .pl{animation:dashflow 1.8s linear infinite}
+@keyframes dashflow{to{stroke-dashoffset:-18}}
+.mdraw{fill:none;stroke:#fff;stroke-width:8;stroke-dasharray:1;stroke-dashoffset:1}
+.in .mdraw{animation:draw var(--dur,1s) cubic-bezier(.5,0,.2,1) var(--d) forwards}
+#pcv{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;z-index:3}
+#s3 .root{position:absolute;left:960px;top:150px;width:0;height:0;z-index:2}
+#s3 .core{position:absolute;left:-65px;top:-65px;width:130px;height:130px;border-radius:50%;opacity:0;
+ background:radial-gradient(circle,rgba(232,196,106,.30),rgba(155,107,255,.28) 60%,rgba(3,4,10,.9));
+ border:1.5px solid rgba(232,196,106,.8);box-shadow:0 0 70px 14px rgba(155,107,255,.45),0 0 30px rgba(232,196,106,.5);display:flex;align-items:center;justify-content:center}
+#s3 .core img{width:76px;height:74px;filter:drop-shadow(0 0 10px rgba(232,196,106,.8))}
+#s3.in .core{animation:coreIn 1s var(--ease) .1s both,pulse 4s ease-in-out 1.5s infinite}
+@keyframes coreIn{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{box-shadow:0 0 100px 24px rgba(155,107,255,.55),0 0 40px rgba(232,196,106,.7)}}
+#s3 .persp{position:absolute;left:0;top:0;perspective:900px}
+#s3 .rg{position:absolute;border-radius:50%;border:1.5px solid rgba(94,231,255,.45);left:50%;top:50%;opacity:0;transform:translate(-50%,-50%) rotateX(72deg)}
+#s3 .rg i{position:absolute;left:50%;top:-5px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#fff;box-shadow:0 0 14px 5px rgba(94,231,255,.9)}
+#s3 .rg1{width:380px;height:380px;--rt:14s;--rd:normal}
+#s3 .rg2{width:560px;height:560px;border-color:rgba(155,107,255,.45);--rt:22s;--rd:reverse}
+#s3 .rg3{width:760px;height:760px;border-color:rgba(232,196,106,.35);--rt:34s;--rd:normal}
+#s3.in .rg{animation:rgIn 1.2s ease var(--d) both,rgs var(--rt) linear 0s infinite var(--rd)}
+@keyframes rgIn{from{opacity:0}to{opacity:1}}
+@keyframes rgs{from{transform:translate(-50%,-50%) rotateX(72deg) rotateZ(0)}to{transform:translate(-50%,-50%) rotateX(72deg) rotateZ(360deg)}}
+#s3 .lbl{position:absolute;left:104px;top:-72px;width:640px;opacity:0}
+#s3.in .lbl{animation:rv 1.1s var(--ease) .6s both}
+#s3 .lbl b{display:block;font:600 46px/1.05 var(--serif);color:#fff;letter-spacing:.005em}
+#s3 .lbl small{display:block;margin-top:12px;font:500 20px/1.4 var(--sans);color:rgba(232,238,255,.68)}
+#s3 .col{position:absolute;top:330px;width:400px;z-index:2}
+#s3 .pod{position:relative;height:156px;border-radius:22px;padding:16px 22px;text-align:center;opacity:0;
+ background:linear-gradient(170deg,rgba(var(--cg),.20),rgba(10,12,26,.78) 70%);
+ box-shadow:0 0 60px rgba(var(--cg),.30),inset 0 0 40px rgba(var(--cg),.10);border:1.5px solid rgba(var(--cg),.7);
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+#s3 .pod .lg{height:54px;display:flex;align-items:center;justify-content:center}
+#s3 .pod .lg img{max-height:54px;max-width:140px;filter:drop-shadow(0 0 12px rgba(var(--cg),.7))}
+#s3 .pod .lg img.sq{width:54px;height:54px}
+#s3 .pod .nm{font:600 36px/1.05 var(--serif);color:#fff}
+#s3 .pod .ds{font:500 20px/1 var(--sans);color:rgb(var(--cgl));letter-spacing:.02em}
+#s3.in .pod{animation:podIn .9s var(--ease) var(--d) both,podGlow 5s ease-in-out calc(var(--d) + 2s) infinite}
+@keyframes podIn{from{opacity:0;transform:translateY(-30px) scale(.92)}to{opacity:1;transform:none}}
+@keyframes podGlow{50%{box-shadow:0 0 90px rgba(var(--cg),.5),inset 0 0 50px rgba(var(--cg),.16)}}
+#s3 .rows{margin-top:20px;display:flex;flex-direction:column;gap:7px;position:relative}
+#s3 .row{position:relative;overflow:hidden;height:48px;padding:0 12px 0 42px;display:flex;align-items:center;font:500 22px/1 var(--sans);color:#fff;border-radius:12px;
+ background:linear-gradient(90deg,rgba(var(--cg),.16),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.10);border-left:2px solid rgba(var(--cg),.9);
+ clip-path:inset(0 100% 0 0);opacity:0;white-space:nowrap}
+#s3 .row::before{content:"";position:absolute;left:19px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:rgb(var(--cg));box-shadow:0 0 10px rgb(var(--cg))}
+#s3 .row::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.16) 50%,transparent 65%);transform:translateX(-120%)}
+#s3.in .row{animation:rowIn .75s var(--ease) var(--d) forwards}
+#s3.in .row::after{animation:sheen 7s ease-in-out calc(var(--d) + 3s) infinite}
+@keyframes rowIn{to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes sheen{0%{transform:translateX(-120%)}22%,100%{transform:translateX(120%)}}
+#s3 .plab{position:absolute;left:810px;width:300px;top:766px;text-align:center;font:700 20px var(--sans);letter-spacing:.38em;text-indent:.38em;text-transform:uppercase;color:rgba(232,238,255,.78);opacity:0;z-index:2}
+#s3.in .plab{animation:fi 1s ease 5.8s both}
+#s3 .ptn{position:absolute;top:866px;width:720px;height:138px;border-radius:22px;border:1.5px dashed rgba(232,238,255,.40);opacity:0;z-index:2;
+ background:linear-gradient(170deg,rgba(255,255,255,.07),rgba(10,12,26,.62));display:flex;align-items:center;gap:26px;padding:0 30px}
+#s3.in .ptn{animation:podIn .9s var(--ease) var(--d) both,ptnGlow 6s ease-in-out calc(var(--d) + 1.5s) infinite}
+@keyframes ptnGlow{50%{border-color:rgba(232,238,255,.7);box-shadow:0 0 40px rgba(232,238,255,.12)}}
+#s3 .ptn .tile{flex:none;height:92px;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#s3 .ptn .tile.ch{width:92px;background:#111b32;border:1px solid rgba(244,88,31,.5);box-shadow:0 0 24px rgba(244,88,31,.22)}
+#s3 .ptn .tile.ch img{width:62px;height:62px}
+#s3 .ptn .tile.ee{width:152px;border:1px solid rgba(255,255,255,.22)}
+#s3 .ptn .tile.ee img{width:100%;height:100%;object-fit:cover;display:block}
+#s3 .ptn .tx b{display:block;font:600 40px/1.05 var(--serif);color:#fff}
+#s3 .ptn .tx span{display:block;margin-top:8px;font:500 21px/1.3 var(--sans);color:rgba(232,238,255,.72)}
+.ring{fill:none;stroke-width:1.5;opacity:0;transform-box:fill-box;transform-origin:center}
+.in .ring{animation:ring 4.6s ease-out var(--d) infinite}
+@keyframes ring{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.5)}}
+/* ---------- 4 AI ---------- */
+#s4 h2{position:absolute;left:120px;top:190px;width:960px;font-size:88px}
+#s4 .pts{position:absolute;left:120px;top:500px;width:900px;list-style:none}
+#s4 .pts li{display:flex;gap:26px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(160,120,48,.4);font-size:30px;line-height:1.3;color:var(--navy);font-weight:500}
+#s4 .pts li b{font:500 34px var(--serif);color:var(--gold-t);width:44px;flex:none}
+#s4 .note{position:absolute;left:120px;top:930px;width:960px;font:500 20px/1.5 var(--sans);color:var(--ink)}
+#s4 .phone{position:absolute;left:1190px;top:96px;width:560px;height:880px;border-radius:56px;background:#fffdf7;border:1.5px solid var(--gold-d);box-shadow:0 40px 90px rgba(13,27,46,.14),0 0 0 14px rgba(255,253,247,.5);overflow:hidden}
+#s4 .ph-h{height:104px;padding:0 30px;display:flex;align-items:center;gap:18px;border-bottom:1px solid rgba(160,120,48,.35);background:#faf6ea}
+#s4 .av{width:56px;height:56px;border-radius:50%;border:1.5px solid var(--gold-d);display:flex;align-items:center;justify-content:center;background:#fff}
+#s4 .av img{width:46px}
+#s4 .ph-h b{display:block;font:700 22px var(--sans);color:var(--navy)}
+#s4 .ph-h span{font:500 20px var(--sans);color:var(--vsf);display:flex;gap:8px;align-items:center}
+#s4 .ph-h span:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--vsf)}
+#s4 .chat{padding:22px 26px;display:flex;flex-direction:column;gap:14px}
+.msg{max-width:410px;padding:16px 22px;border-radius:24px;font:500 22px/1.4 var(--sans);opacity:0;transform:translateY(14px);max-height:0;padding-top:0;padding-bottom:0;overflow:hidden;transition:opacity .6s var(--ease),transform .6s var(--ease),max-height .6s var(--ease),padding .6s var(--ease)}
+.msg.on{opacity:1;transform:none;max-height:260px;padding-top:16px;padding-bottom:16px}
+.msg.cl{align-self:flex-end;background:#efe5c6;color:var(--navy);border-bottom-right-radius:6px}
+.msg.ai{align-self:flex-start;background:#fff;border:1px solid rgba(160,120,48,.4);color:var(--navy);border-bottom-left-radius:6px}
+.msg.typing{display:flex;gap:7px;align-items:center}
+.msg.typing.on{padding-top:22px;padding-bottom:22px}
+.msg.typing i{width:9px;height:9px;border-radius:50%;background:var(--gold-d);animation:dot 1s ease-in-out infinite}
+.msg.typing i:nth-child(2){animation-delay:.15s}.msg.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,100%{opacity:.25;transform:none}50%{opacity:1;transform:translateY(-4px)}}
+.tagchip{align-self:center;margin-top:6px;border:1.5px solid var(--vsf);color:#1f7a4c;border-radius:40px;padding:0 26px;font:700 21px var(--sans);letter-spacing:.04em;max-height:0;opacity:0;overflow:hidden;transition:all .7s var(--ease);text-align:center;line-height:1.35}
+.tagchip.on{opacity:1;max-height:120px;padding:12px 26px;background:rgba(61,184,122,.1)}
+#s4 .illus{position:absolute;left:1190px;top:996px;width:560px;text-align:center;font:700 18px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-t)}
+/* ---------- 5 premium ---------- */
+#s5 h2{position:absolute;left:120px;top:190px;width:1500px;font-size:108px}
+#s5 .pil{position:absolute;top:470px;width:520px}
+#s5 .pil .ln{position:absolute;left:0;top:0;width:520px;height:1px;background:var(--gold-d)}
+#s5 .pil .n{position:absolute;top:30px;font:italic 400 84px/1 var(--serif);color:var(--gold-t)}
+#s5 .pil h3{position:absolute;top:140px;font-size:56px;line-height:1.05}
+#s5 .pil p{position:absolute;top:224px;width:480px;font-size:28px}
+#s5 .eq{position:absolute;left:120px;right:120px;top:920px;font:italic 400 38px var(--serif);color:var(--ink);text-align:center}
+#s5 .eq b{font-weight:500;color:var(--gold-t)}
+/* ---------- 6 people ---------- */
+#s6 .pc{position:absolute;top:196px;width:500px}
+#s6 .ph{position:relative;width:500px;height:390px}
+#s6 .ph .fr{position:absolute;left:18px;top:18px;width:500px;height:390px}
+#s6 .ph .im{position:absolute;inset:0;overflow:hidden;background:var(--cream)}
+#s6 .ph img{width:100%;height:100%;object-fit:cover;display:block}
+#s6 h3{margin-top:40px;font-size:60px;line-height:1}
+#s6 .role{margin-top:12px;font:700 20px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-t)}
+#s6 .cred{margin-top:16px;font:500 24px/1.35 var(--sans);color:var(--navy)}
+#s6 .q{margin-top:22px;padding-top:20px;border-top:1px solid rgba(160,120,48,.45);font:italic 400 31px/1.25 var(--serif);color:var(--ink)}
+/* ---------- brand slides ---------- */
+.bl{position:absolute;left:120px}
+.svc{position:absolute;list-style:none}
+.svc li{position:relative;border-top:1px solid rgba(160,120,48,.4);padding:15px 0 15px 30px;font:600 26px/1.25 var(--sans);color:var(--navy)}
+.svc li:before{content:"";position:absolute;left:0;top:27px;width:10px;height:10px;border-radius:50%;background:var(--bc)}
+.svc li small{display:block;margin-top:4px;font:400 22px/1.35 var(--sans);color:var(--ink)}
+.step{position:absolute;text-align:center;width:220px}
+.step .d{width:18px;height:18px;border-radius:50%;background:var(--ivory);border:2px solid var(--bc);margin:0 auto}
+.step .t{margin-top:16px;font:700 20px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.step .k{font:italic 400 30px var(--serif);color:var(--gold-t)}
+#s7 h2,#s8 h2,#s9 h2,#s10 h2{position:absolute;left:120px;top:176px;font-size:86px}
+.bname{position:absolute;left:120px;top:150px;font:700 22px var(--sans);letter-spacing:.3em;text-transform:uppercase}
+.imgwrap{position:absolute;overflow:hidden;background:var(--cream)}
+.imgwrap img{width:100%;height:100%;object-fit:cover;display:block}
+.pframe{position:absolute;fill:none;stroke:var(--gold-d);stroke-width:1.5}
+/* 9 */
+.dest{position:absolute;left:120px;top:440px;display:flex;gap:0;font:700 20px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--navy)}
+.dest span{padding:0 26px;position:relative}
+.dest span:first-child{padding-left:0}
+.dest span+span:before{content:"";position:absolute;left:-3px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--sa)}
+.pk{position:absolute;top:520px;width:405px;height:230px;padding:30px 32px;border:1px solid rgba(160,120,48,.5);background:rgba(255,253,247,.55)}
+.pk h3{font-size:46px;line-height:1}
+.pk p{margin-top:14px;font-size:24px;line-height:1.4}
+.pk .rc{position:absolute;right:20px;top:-15px;background:var(--sa);color:#fff;font:700 17px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:7px 16px}
+.pk.rec{border-color:var(--sa);background:rgba(74,127,201,.07)}
+/* 10 */
+#s10 h2{width:830px}
+.pr{position:absolute;left:120px;width:800px;height:128px}
+.pr .ln{position:absolute;left:0;top:0;width:800px;height:1px;background:var(--gold-d)}
+.pr .n{position:absolute;top:18px;left:0;font:italic 400 34px var(--serif);color:var(--gold-t)}
+.pr h3{position:absolute;left:62px;top:12px;font-size:42px;line-height:1.05;width:738px}
+.pr p{position:absolute;left:62px;top:62px;width:738px;font-size:24px;line-height:1.3}
+#glob10{position:absolute;left:1030px;top:90px;width:770px;height:770px}
+#glob10 canvas{width:100%;height:100%;display:block}
+.gcap{position:absolute;left:1030px;width:770px;top:870px;text-align:center}
+.gcap b{display:block;font:italic 400 50px var(--serif);color:var(--gold-t)}
+.gcap span{display:block;margin-top:6px;font:600 19px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--navy)}
+/* 11 */
+#s11 h2{position:absolute;left:120px;top:176px}
+#s11 .sub{position:absolute;left:120px;top:296px;font:500 28px var(--sans);color:var(--ink)}
+.jn{position:absolute;width:360px;text-align:center}
+.jn .b{font:700 20px var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.jn .t{margin-top:8px;font:500 28px/1.25 var(--serif);color:var(--navy)}
+.jn .t{font-size:32px}
+/* 12 */
+#s12 .mark{left:885px;top:150px;width:150px}
+#s12 h2{position:absolute;left:0;width:1920px;text-align:center;top:350px;font-size:132px}
+#s12 .ct{position:absolute;left:0;width:1920px;top:590px;display:flex;justify-content:center;gap:0}
+#s12 .ct div{padding:0 64px;text-align:center;position:relative}
+#s12 .ct div+div:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:1px;background:rgba(160,120,48,.5)}
+#s12 .ct small{display:block;font:700 20px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-t);margin-bottom:14px}
+#s12 .ct b{font:500 40px var(--serif);color:var(--navy);letter-spacing:.01em}
+#s12 .loc{left:0;width:1920px;top:860px;text-align:center;font:600 22px var(--sans);letter-spacing:.5em;text-indent:.5em;text-transform:uppercase;color:var(--navy)}
+/* 8 summer camps */
+#s8 .cst{position:absolute;left:120px;top:470px;width:860px;display:flex;gap:14px}
+#s8 .cst div{flex:1 1 auto;border-left:4px solid var(--pro);background:rgba(255,253,247,.6);padding:14px 18px}
+#s8 .cst b{display:block;font:500 46px/1 var(--serif);color:var(--navy);white-space:nowrap}
+#s8 .cst span{display:block;margin-top:6px;font:700 15px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-t)}
+#s8 .clubs{position:absolute;left:120px;top:610px;width:860px}
+#s8 .club{position:relative;padding:16px 0 16px 34px;border-top:1px solid rgba(160,120,48,.4)}
+#s8 .club i{position:absolute;left:0;top:24px;width:14px;height:14px;border-radius:50%;background:var(--cc);box-shadow:0 0 0 5px rgba(255,255,255,.6)}
+#s8 .club h3{font-size:38px;line-height:1.05;color:var(--navy)}
+#s8 .club p{margin-top:6px;font-size:21px;line-height:1.35;color:var(--ink)}
+#s8 .cnote{left:120px;top:968px;width:880px;font:500 19px/1.4 var(--sans);color:var(--ink)}
+#s8 .cnote b{color:var(--pro);font-weight:700}
+#s8 .cbanner{left:1000px;top:600px;width:300px;border:8px solid var(--ivory);box-shadow:0 18px 40px rgba(13,27,46,.25)!important}
+#s8 .cbanner img{display:block;width:100%}
+#s8 .cagent{left:1086px;top:160px;background:var(--navy);color:#f2ead8;padding:14px 20px;font:600 19px/1.35 var(--sans)}
+#s8 .cagent small{display:block;font:700 14px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:#e8c46a;margin-bottom:4px}
+/* partner */
+#sP h2{position:absolute;left:120px;top:176px;font-size:86px;width:900px}
+#sP .pr .n{font:700 18px var(--sans);letter-spacing:.2em;top:20px;color:var(--bc)}
+#sP .pr h3{left:0;top:52px;font-size:38px}
+#sP .pr p{left:0;top:98px;font-size:22px;width:800px}
+#sP .pr{height:150px}
+#sP .pr .tag{position:absolute;left:0;top:18px;font:700 18px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--bc)}
+#sP .pr .tag i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--bc);margin-right:14px;vertical-align:1px;box-shadow:0 0 12px var(--bc)}
+#sP .hw{position:absolute;left:1040px;top:176px;width:760px;padding:44px 52px 40px;border:1px solid rgba(160,120,48,.55);background:rgba(255,253,247,.6)}
+#sP .hw .lb{font:700 20px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-t);margin-bottom:22px}
+#sP .st{display:flex;gap:30px;padding:22px 0;border-top:1px solid rgba(160,120,48,.35)}
+#sP .st .k{font:italic 400 52px/1 var(--serif);color:var(--gold-t);width:70px;flex:none}
+#sP .st h3{font-size:38px;line-height:1.05}
+#sP .st p{margin-top:8px;font-size:23px;line-height:1.35}
+#sP .me{position:absolute;left:1040px;top:770px;width:760px;padding:30px 52px;background:var(--navy);color:#f2ead8}
+#sP .me small{display:block;font:700 18px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#e8c46a}
+#sP .me b{display:block;margin-top:10px;font:500 40px var(--serif);color:#fff}
+#sP .me span{display:block;margin-top:6px;font:500 22px var(--sans);color:rgba(242,234,216,.85)}
+/* ---------- ambient + motion layer ---------- */
+#dust{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+.bg-glow2{position:absolute;width:1300px;height:1300px;right:-300px;bottom:-500px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(201,168,76,.20) 0%,rgba(201,168,76,.06) 38%,transparent 64%);animation:glow2 52s ease-in-out infinite alternate;will-change:transform}
+@keyframes glow2{0%{transform:translate(0,0)}100%{transform:translate(-1000px,-420px)}}
+.bg-sweep{position:absolute;left:-700px;top:-200px;width:700px;height:1500px;pointer-events:none;
+  background:linear-gradient(100deg,transparent 0%,rgba(255,236,170,.20) 50%,transparent 100%);transform:translateX(0) skewX(-14deg);animation:sweepx 30s ease-in-out infinite;will-change:transform}
+@keyframes sweepx{0%{transform:translateX(0) skewX(-14deg)}60%,100%{transform:translateX(3500px) skewX(-14deg)}}
+.bg-grid{animation:gridpan 70s linear infinite}
+@keyframes gridpan{from{background-position:60px 0}to{background-position:180px 120px}}
+.chrome{transition:color .9s var(--ease)}
+#c-br b{transition:color .9s var(--ease)}
+#stage.dark .chrome{color:#e8c46a}
+#stage.dark #c-br b{color:#fff}
+.in .wipe img{animation:zoom 2.2s var(--ease) var(--d) both,kb 24s ease-in-out calc(var(--d) + 2.2s) infinite alternate}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.09) translate(-1.4%,-1%)}}
+.in .draw{animation:draw var(--dur,1.4s) var(--ease) var(--d) both,glint 5.5s ease-in-out calc(var(--d) + var(--dur,1.4s) + .5s) infinite}
+@keyframes glint{0%,100%{stroke-opacity:1}50%{stroke-opacity:.4}}
+.hl{position:relative;overflow:hidden}
+.hl::after{content:"";position:absolute;top:-1px;bottom:-1px;left:0;width:22%;opacity:0;background:linear-gradient(90deg,transparent,rgba(255,238,170,.98),transparent);transform:translateX(-120%)}
+.in .hl::after{animation:sheenx 5.5s ease-in-out calc(var(--d) + 1.8s) infinite}
+@keyframes sheenx{0%{transform:translateX(-120%);opacity:1}45%,100%{transform:translateX(560%);opacity:1}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -4px}}
+.in .fl{animation:float var(--fd,7s) ease-in-out var(--fdl,0s) infinite}
+.in .rv.fl{animation:rv 1.1s var(--ease) var(--d) both,float var(--fd,7s) ease-in-out calc(var(--d) + 1.3s) infinite}
+.w{display:inline-block;opacity:0;padding:0 .05em .12em;margin:0 -.05em -.12em}
+.in .w{animation:rv 1.1s var(--ease) var(--d) both}
+.in h1 em .w,.in h2 em .w{background:linear-gradient(100deg,#8a6422 0%,#8a6422 38%,#e3be5c 50%,#8a6422 62%,#8a6422 100%) 100% 0/260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:rv 1.1s var(--ease) var(--d) both,wsheen 7s ease-in-out calc(var(--d) + 1.8s) infinite}
+@keyframes wsheen{0%{background-position:100% 0}55%,100%{background-position:0 0}}
+@keyframes numglow{0%,100%{text-shadow:0 0 0 rgba(201,168,76,0)}50%{text-shadow:0 0 34px rgba(201,168,76,.7),0 0 8px rgba(201,168,76,.35)}}
+#s2.in .num .count,#s2.in .num small{animation:numglow 4.8s ease-in-out 3.6s infinite}
+#s2.in .st:nth-child(2) .num .count{animation-delay:4.2s}
+#s2.in .st:nth-child(3) .num .count{animation-delay:4.8s}
+#s2.in .st:nth-child(4) .num .count,#s2.in .st:nth-child(4) .num small{animation-delay:5.4s}
+@keyframes eqglow{0%,100%{text-shadow:0 0 0 rgba(201,168,76,0)}50%{text-shadow:0 0 22px rgba(201,168,76,.6)}}
+#s5.in .eq b{animation:eqglow 5s ease-in-out 4s infinite}
+#s5.in .eq b:nth-of-type(2){animation-delay:5.2s}#s5.in .eq b:nth-of-type(3){animation-delay:6.4s}
+@keyframes dotp{0%{box-shadow:0 0 0 0 rgba(160,120,48,.5)}70%,100%{box-shadow:0 0 0 14px rgba(160,120,48,0)}}
+.in .step .d{animation:dotp 3.6s ease-out calc(var(--d) + 1s) infinite}
+.in .svc li:before{animation:dotp 4.2s ease-out calc(var(--d) + 1.4s) infinite}
+.in .pk.rec{animation:rv 1.1s var(--ease) var(--d) both,float var(--fd,7s) ease-in-out calc(var(--d) + 1.3s) infinite,recglow 4.5s ease-in-out 3s infinite}
+@keyframes recglow{50%{box-shadow:0 0 40px rgba(74,127,201,.28)}}
+@keyframes dotg{0%{box-shadow:0 0 0 0 rgba(61,184,122,.55)}70%,100%{box-shadow:0 0 0 12px rgba(61,184,122,0)}}
+#s4 .ph-h span:before{animation:dotg 2.4s ease-out infinite}
+@keyframes chipg{50%{box-shadow:0 0 26px rgba(61,184,122,.38)}}
+.tagchip.on{animation:chipg 3s ease-in-out infinite}
+html.settled .msg,html.settled .tagchip{transition:none!important}
+@media (prefers-reduced-motion:reduce){
+  .bg-glow,.bg-glow2,.bg-sweep,.bg-grid{animation:none}
+  .in *,.in{animation-duration:.001s!important;animation-delay:0s!important;animation-iteration-count:1!important}
+  #s3.in .row::after,.in .hl::after{display:none}
+  .slide,.msg,.tagchip{transition-duration:.001s!important}
+  .ring{display:none}
+  .pl{stroke-dasharray:7 11}
+}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="bg-glow"></div><div class="bg-glow2"></div>
+  <div class="bg-grid"></div><div class="bg-ticks-t"></div><div class="bg-ticks-l"></div>
+  <div class="bg-grain"></div>
+  <div class="bg-sweep"></div>
+  <canvas id="dust" width="1920" height="1080"></canvas>
+
+  <!-- 1 COVER -->
+  <section class="slide" id="s1">
+    <svg class="layer" viewBox="0 0 1920 1080">
+      <rect class="gl fine draw" pathLength="1" x="56" y="56" width="1808" height="968" style="--dur:3s;--d:.2s"/>
+      <g class="gl draw-g">
+        <path class="draw" pathLength="1" d="M40 56H72M56 40V72" style="--d:.2s;--dur:1s"/>
+        <path class="draw" pathLength="1" d="M1848 56H1880M1864 40V72" style="--d:.3s;--dur:1s"/>
+        <path class="draw" pathLength="1" d="M40 1024H72M56 1008V1040" style="--d:.4s;--dur:1s"/>
+        <path class="draw" pathLength="1" d="M1848 1024H1880M1864 1008V1040" style="--d:.5s;--dur:1s"/>
+      </g>
+      <g class="circ" style="animation:spin 240s linear infinite">
+        <circle class="gl fine draw" pathLength="1" cx="960" cy="540" r="470" style="--dur:3.4s;--d:.5s"/>
+        <circle class="gl fine draw" pathLength="1" cx="960" cy="540" r="372" style="--dur:3.4s;--d:.8s;stroke-dasharray:1"/>
+      </g>
+      <circle class="ring" cx="960" cy="245" r="92" style="stroke:#c9a84c;--d:2s"/><circle class="ring" cx="960" cy="245" r="92" style="stroke:#c9a84c;--d:4.3s"/>
+      <line class="gl fine draw" pathLength="1" x1="960" y1="40" x2="960" y2="150" style="--d:1s;--dur:1.2s"/>
+      <line class="gl fine draw" pathLength="1" x1="960" y1="940" x2="960" y2="1040" style="--d:1.4s;--dur:1.2s"/>
+      <line class="gl fine draw" pathLength="1" x1="760" y1="838" x2="1160" y2="838" style="--d:2.4s;--dur:1.6s"/>
+    </svg>
+    <img class="abs mark rv" src="img/alves-mark-gold.svg" alt="" style="--d:.9s">
+    <div class="abs co rv" style="--d:1.3s">Alves Limited Group</div>
+    <h1 class="rv" style="--d:1.7s">Moving people and businesses<br><em>across borders.</em></h1>
+    <div class="abs loc rv" style="--d:2.7s">Plasencia<i>·</i>São Paulo</div>
+    <div class="abs coord fi" style="left:120px;bottom:90px;--d:3.2s">40.03° N &nbsp;6.09° W</div>
+    <div class="abs coord fi" style="right:120px;bottom:90px;--d:3.4s">23.55° S &nbsp;46.63° W</div>
+  </section>
+
+  <!-- 2 GROUP -->
+  <section class="slide" id="s2">
+    <div class="eyebrow rv" style="--d:.2s"><span class="no">01</span><i class="rule hl" style="--d:.3s"></i>The Group</div>
+    <h2 class="rv" style="--d:.4s">One group.<br>Four paths.<br><em>Real results.</em></h2>
+    <div class="tag rv" style="--d:.9s">“Everything you want is on the other side of the border — we get you there.”</div>
+    <div class="bases rv" style="--d:1.2s">Plasencia, Spain<br>São Paulo, Brasil</div>
+    <div class="stats">
+      <div class="st"><i class="ln hl" style="--d:1.3s"></i>
+        <div class="num rv" style="--d:1.5s"><span class="count" data-to="4" data-t="1500">0</span></div>
+        <div class="lab rv" style="--d:1.6s">Active brands</div></div>
+      <div class="st"><i class="ln hl" style="--d:1.45s"></i>
+        <div class="num rv" style="--d:1.65s"><span class="count" data-to="10" data-suf="+" data-t="1650">0+</span></div>
+        <div class="lab rv" style="--d:1.75s">Countries served</div></div>
+      <div class="st"><i class="ln hl" style="--d:1.6s"></i>
+        <div class="num rv" style="--d:1.8s"><span class="count" data-to="200" data-suf="+" data-t="1800">0+</span></div>
+        <div class="lab rv" style="--d:1.9s">People helped</div>
+        <div class="sub rv" style="--d:2s">Football, university, camps &amp; immigration</div></div>
+      <div class="st"><i class="ln hl" style="--d:1.75s"></i>
+        <div class="num rv" style="--d:1.95s"><span class="count" data-to="8" data-t="1950">0</span><small>yr</small></div>
+        <div class="lab rv" style="--d:2.05s">Combined expertise</div></div>
+    </div>
+  </section>
+
+  <!-- 3 TREE (dark slide, option C structure) -->
+  <section class="slide" id="s3">
+    <div class="s3bg"><canvas id="stars" width="1920" height="1080"></canvas><div class="s3glow"></div><div class="s3glow2"></div></div>
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">02</span><i class="rule hl" style="--d:.2s"></i>The Structure</div>
+    <svg class="layer" id="tree-svg" viewBox="0 0 1920 1080"></svg>
+    <div class="root">
+      <div class="persp"><div class="rg rg3" style="--d:.2s"><i></i></div><div class="rg rg2" style="--d:.3s"><i></i></div><div class="rg rg1" style="--d:.4s"><i></i></div></div>
+      <div class="core"><img src="img/alves-mark-gold.svg" alt=""></div>
+      <div class="lbl"><b>Alves Limited Group</b><small>Four independent brands, united by excellence, integrity and genuine impact.</small></div>
+    </div>
+    <div id="tree-cols"></div>
+    <div class="plab">Partners</div>
+    <div id="tree-ptn"></div>
+    <canvas id="pcv" width="1920" height="1080"></canvas>
+  </section>
+
+  <!-- 4 AI -->
+  <section class="slide" id="s4">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">03</span><i class="rule hl" style="--d:.2s"></i>AI-first</div>
+    <h2 class="rv" style="--d:.3s">AI handles the speed.<br><em>People handle the judgement.</em></h2>
+    <ul class="pts">
+      <li class="rv" style="--d:.9s"><b>i</b>First reply in seconds, any hour, on WhatsApp</li>
+      <li class="rv" style="--d:1.1s"><b>ii</b>Every lead qualified, so the team gets it already classified</li>
+      <li class="rv" style="--d:1.3s"><b>iii</b>Sale closed on WhatsApp, or the right meeting booked</li>
+    </ul>
+    <div class="note rv" style="--d:1.6s">Live at Vivir Sin Fronteras and ProPath Summer Camps. Built with Chama Inteligente, our technology partner.</div>
+    <div class="phone rv" style="--d:.5s">
+      <div class="ph-h"><div class="av"><img src="img/vsf-mark.png" alt=""></div><div><b>Vivir Sin Fronteras · AI assistant</b><span>online</span></div></div>
+      <div class="chat">
+        <div class="msg cl" data-t="1900" data-lock>Hi! I’m Brazilian. My grandfather was Spanish. Can I get Spanish citizenship?</div>
+        <div class="msg ai typing" data-t="2900" data-off="4500"><i></i><i></i><i></i></div>
+        <div class="msg ai" data-t="4500">Hello! Possibly, yes. Spain’s Grandchildren’s Law covers descent. Do you have his birth certificate?</div>
+        <div class="msg cl" data-t="6200">Yes, I do.</div>
+        <div class="msg ai typing" data-t="6900" data-off="8200"><i></i><i></i><i></i></div>
+        <div class="msg ai" data-t="8200">Perfect. I’ll book your consultation with Thaís, our licensed consultant.</div>
+        <div class="tagchip" data-t="9600">● Qualified lead · Citizenship by descent</div>
+      </div>
+    </div>
+    <div class="illus fi" style="--d:.9s">Illustrative conversation</div>
+  </section>
+
+  <!-- 5 PREMIUM -->
+  <section class="slide" id="s5">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">04</span><i class="rule hl" style="--d:.2s"></i>Why premium</div>
+    <h2 class="rv" style="--d:.3s">We don’t sell a service<br><em>we’ve never used.</em></h2>
+    <div class="pil" style="left:120px"><i class="ln hl" style="--d:1.1s"></i>
+      <div class="n rv" style="--d:1.3s">i</div><h3 class="rv" style="--d:1.4s">Lived it</h3>
+      <p class="rv" style="--d:1.55s">Every team member personally lived immigration, pro football or studying abroad.</p></div>
+    <div class="pil" style="left:700px"><i class="ln hl" style="--d:1.3s"></i>
+      <div class="n rv" style="--d:1.5s">ii</div><h3 class="rv" style="--d:1.6s">Legal security</h3>
+      <p class="rv" style="--d:1.75s">Every contract reviewed by Joyce, international lawyer.</p></div>
+    <div class="pil" style="left:1280px"><i class="ln hl" style="--d:1.5s"></i>
+      <div class="n rv" style="--d:1.7s">iii</div><h3 class="rv" style="--d:1.8s">AI speed</h3>
+      <p class="rv" style="--d:1.95s">Instant replies, 24/7.</p></div>
+    <div class="eq rv" style="--d:2.6s"><b>Humans who lived it</b> &nbsp;+&nbsp; <b>AI that never sleeps</b> &nbsp;+&nbsp; <b>legal review on everything</b></div>
+  </section>
+
+  <!-- 6 PEOPLE -->
+  <section class="slide" id="s6">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">05</span><i class="rule hl" style="--d:.2s"></i>The people</div>
+    <div class="pc" style="left:120px;top:176px">
+      <div class="ph"><svg class="abs" style="left:0;top:0;width:540px;height:430px;overflow:visible"><rect class="pframe draw" pathLength="1" x="18" y="18" width="500" height="390" style="--d:.9s;--dur:2s"/></svg>
+        <div class="im wipe" style="--d:.3s"><img src="img/thais.jpg" alt="Thaís Alves" style="object-position:50% 22%"></div></div>
+      <h3 class="rv" style="--d:1.1s;margin-top:60px">Thaís Alves</h3>
+      <div class="role rv" style="--d:1.2s">Co-Founder · Operations</div>
+      <div class="cred rv" style="--d:1.3s">Licensed in Spain for visa &amp; citizenship consultancy. Lived every immigration step herself.</div>
+      <div class="q rv" style="--d:1.5s">“I was once you. That’s why I know exactly where you need help.”</div></div>
+    <div class="pc" style="left:710px;top:176px">
+      <div class="ph"><svg class="abs" style="left:0;top:0;width:540px;height:430px;overflow:visible"><rect class="pframe draw" pathLength="1" x="18" y="18" width="500" height="390" style="--d:1.1s;--dur:2s"/></svg>
+        <div class="im wipe" style="--d:.5s"><img src="img/joyce.jpg" alt="Joyce Alves" style="object-position:50% 25%"></div></div>
+      <h3 class="rv" style="--d:1.3s;margin-top:60px">Joyce Alves</h3>
+      <div class="role rv" style="--d:1.4s">Co-Founder · Legal &amp; Exports</div>
+      <div class="cred rv" style="--d:1.5s">International lawyer based in Brazil. Leads exports, foreign trade and cross-border paperwork.</div>
+      <div class="q rv" style="--d:1.7s">“You focus on the dream. I make sure everything is legally protected.”</div></div>
+    <div class="pc" style="left:1300px;top:176px">
+      <div class="ph"><svg class="abs" style="left:0;top:0;width:540px;height:430px;overflow:visible"><rect class="pframe draw" pathLength="1" x="18" y="18" width="500" height="390" style="--d:1.3s;--dur:2s"/></svg>
+        <div class="im wipe" style="--d:.7s"><img src="img/lucas.jpg" alt="Lucas Alves" style="object-position:50% 30%"></div></div>
+      <h3 class="rv" style="--d:1.5s;margin-top:60px">Lucas Alves</h3>
+      <div class="role rv" style="--d:1.6s">Co-Founder · International Business</div>
+      <div class="cred rv" style="--d:1.7s">Entrepreneur since college. Pro football in five countries. Leads the group’s international business.</div>
+      <div class="q rv" style="--d:1.9s">“I’ve been through all of it. I know what works and what doesn’t.”</div></div>
+  </section>
+
+  <!-- 7 VSF -->
+  <section class="slide" id="s7" style="--bc:var(--vsf)">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">06</span><i class="rule hl" style="--d:.2s"></i>Immigration &amp; citizenship</div>
+    <div class="bname rv" style="--d:.3s;top:168px;color:#1f7a4c">Vivir Sin Fronteras</div>
+    <h2 class="rv" style="--d:.4s;top:220px;width:1000px">We help you live in Spain.<br><em>Step by step.</em></h2>
+    <ul class="svc" style="left:120px;top:470px;width:470px;--bc:var(--vsf)">
+      <li class="rv" style="--d:.9s">Spanish citizenship</li>
+      <li class="rv" style="--d:1s">Residence visas</li>
+      <li class="rv" style="--d:1.1s">Regularisation 2026</li>
+      <li class="rv" style="--d:1.2s">Certificates in Spain</li></ul>
+    <ul class="svc" style="left:640px;top:470px;width:470px;--bc:var(--vsf)">
+      <li class="rv" style="--d:1.0s">Degree recognition</li>
+      <li class="rv" style="--d:1.1s">Planning &amp; relocation</li>
+      <li class="rv" style="--d:1.2s">CAP course in Spain</li>
+      <li class="rv" style="--d:1.3s">Portugal visas</li></ul>
+    <svg class="layer" viewBox="0 0 1920 1080"><line class="gl draw" pathLength="1" x1="200" y1="878" x2="1000" y2="878" style="--d:1.6s;--dur:1.8s"/></svg>
+    <div class="step rv" style="left:90px;top:826px;--d:1.7s;--bc:var(--vsf)"><div class="k" style="margin-bottom:6px">01</div><div class="d"></div><div class="t">Diagnostic</div></div>
+    <div class="step rv" style="left:357px;top:826px;--d:1.9s;--bc:var(--vsf)"><div class="k" style="margin-bottom:6px">02</div><div class="d"></div><div class="t">Strategy</div></div>
+    <div class="step rv" style="left:623px;top:826px;--d:2.1s;--bc:var(--vsf)"><div class="k" style="margin-bottom:6px">03</div><div class="d"></div><div class="t">Execution</div></div>
+    <div class="step rv" style="left:890px;top:826px;--d:2.3s;--bc:var(--vsf)"><div class="k" style="margin-bottom:6px">04</div><div class="d"></div><div class="t">Approval &amp; arrival</div></div>
+    <div class="abs" style="left:1230px;top:130px;width:560px;height:700px">
+      <svg class="abs" style="left:0;top:0;width:600px;height:740px;overflow:visible"><rect class="pframe draw" pathLength="1" x="24" y="24" width="560" height="700" style="--d:.8s;--dur:2.2s"/></svg>
+      <div class="imgwrap wipe" style="left:0;top:0;width:560px;height:700px;--d:.3s"><img src="img/hero-espanha.jpg" alt="" style="object-position:50% 30%"></div>
+    </div>
+    <div class="abs rv" style="left:1160px;top:800px;width:250px;height:170px;background:var(--ivory);border:1px solid var(--gold-d);display:flex;align-items:center;justify-content:center;--d:1.8s"><img src="img/vsf-logo.png" alt="Vivir Sin Fronteras" style="width:190px"></div>
+  </section>
+
+  <!-- 8 PROPATH -->
+  <section class="slide" id="s8" style="--bc:var(--pro)">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">07</span><i class="rule hl" style="--d:.2s"></i>Summer camps 2027</div>
+    <div class="abs rv" style="left:120px;top:168px;display:flex;align-items:center;gap:20px;--d:.3s"><img src="img/propath-symbol-solid.svg" alt="" style="width:76px"><span style="font:800 32px var(--sans);letter-spacing:.34em;color:var(--pro)">PRO PATH</span></div>
+    <h2 class="rv" style="--d:.4s;top:250px;width:900px;font-size:82px">Summer camps<br><em>in England, 2027.</em></h2>
+    <div class="cst">
+      <div class="rv" style="--d:.8s"><b>18</b><span>Camps</span></div>
+      <div class="rv" style="--d:.9s"><b>9–17</b><span>Ages</span></div>
+      <div class="rv" style="--d:1.0s"><b>1–2</b><span>Weeks</span></div>
+      <div class="rv" style="--d:1.1s"><b>5 Jul – 22 Aug</b><span>Summer 2027</span></div></div>
+    <div class="clubs">
+      <div class="club rv" style="--d:1.2s;--cc:#034694"><i></i><h3>Chelsea FC Foundation</h3><p>Training day at Cobham · Stamford Bridge tour · Development to Performance, Goalkeeper, Girls</p></div>
+      <div class="club rv" style="--d:1.35s;--cc:#C8102E"><i></i><h3>Liverpool FC</h3><p>Anfield and St George’s Park · residential, Day Camp and Spring Camp</p></div>
+      <div class="club rv" style="--d:1.5s;--cc:#f56f00"><i></i><h3>Nike Sports Camps</h3><p>Football plus basketball, tennis, golf, hockey, dance and volleyball</p></div></div>
+    <div class="abs rv cnote" style="--d:1.8s">Residential · accommodation, meals, 24/7 welfare staff · <b>full 2027 price list attached</b></div>
+    <div class="imgwrap wipe" style="left:1050px;top:130px;width:740px;height:480px;--d:.4s"><img src="img/cfc-celebration.jpg" alt=""></div>
+    <svg class="abs" style="left:1050px;top:130px;width:780px;height:520px;overflow:visible"><rect class="pframe draw" pathLength="1" x="24" y="24" width="740" height="480" style="--d:.9s;--dur:2.2s"/></svg>
+    <div class="imgwrap wipe" style="left:1230px;top:570px;width:560px;height:396px;border:12px solid var(--ivory);box-sizing:content-box;margin:-12px;--d:.9s"><img src="img/lfc-training.jpg" alt=""></div>
+    <div class="abs rv cbanner" style="--d:1.6s"><img src="/media/propath/chelsea-nike-banner.jpg" alt="Nike Football Camps · Chelsea FC Foundation"></div>
+    <div class="abs rv cagent" style="--d:1.9s"><small>Official agent</small>Nike Sports Camps UK<br>Liverpool FC Camps</div>
+  </section>
+
+  <!-- 9 STUDY ABROAD -->
+  <section class="slide" id="s9" style="--bc:var(--sa)">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">08</span><i class="rule hl" style="--d:.2s"></i>University admissions</div>
+    <div class="bname rv" style="--d:.3s;top:168px;color:var(--sa)">Study A Broad</div>
+    <h2 class="rv" style="--d:.4s;top:218px;width:1100px;font-size:82px">Study abroad,<br><em>with a clear flight plan.</em></h2>
+    <svg class="layer" viewBox="0 0 1920 1080">
+      <g transform="translate(1560 305)">
+        <g style="animation:spin 120s linear infinite;transform-origin:0 0">
+        <circle class="gl draw" pathLength="1" r="150" style="--dur:2.6s;--d:.5s;stroke:var(--sa)"/>
+        <ellipse class="gl draw" pathLength="1" rx="150" ry="52" style="--dur:2.6s;--d:.8s;stroke:var(--sa);opacity:.7"/>
+        <ellipse class="gl draw" pathLength="1" rx="52" ry="150" style="--dur:2.6s;--d:1s;stroke:var(--sa);opacity:.7"/>
+        <ellipse class="gl draw" pathLength="1" rx="104" ry="150" style="--dur:2.6s;--d:1.2s;stroke:var(--sa);opacity:.45"/>
+        <line class="gl draw" pathLength="1" x1="-150" y1="0" x2="150" y2="0" style="--dur:2s;--d:1.4s;stroke:var(--sa)"/></g>
+        <circle class="gl fine draw" pathLength="1" r="196" style="--dur:3s;--d:1s"/>
+      </g>
+    </svg>
+    <div class="dest rv" style="--d:1s"><span>Portugal</span><span>Spain</span><span>UK</span><span>Netherlands</span><span>USA</span><span>Canada</span><span>France</span><span>Italy</span></div>
+    <div class="pk rv" style="left:120px;--d:1.3s"><h3>Essential</h3><p>1 application</p></div>
+    <div class="pk rv" style="left:545px;--d:1.45s"><h3>Extended</h3><p>3 applications in 1 destination</p></div>
+    <div class="pk rec rv" style="left:970px;--d:1.6s"><span class="rc">Recommended</span><h3>Premium</h3><p>6 applications, 2 destinations, student visa support</p></div>
+    <div class="pk rv" style="left:1395px;--d:1.75s"><h3>Custom</h3><p>Sports scholarships, master’s &amp; PhD, transfers, families</p></div>
+    <svg class="layer" viewBox="0 0 1920 1080"><line class="gl draw" pathLength="1" x1="230" y1="888" x2="1690" y2="888" style="--d:2.1s;--dur:2s"/></svg>
+    <div class="step rv" style="left:120px;top:836px;--d:2.2s;--bc:var(--sa)"><div class="k">01</div><div class="d" style="margin-top:6px"></div><div class="t">Discovery call</div></div>
+    <div class="step rv" style="left:485px;top:836px;--d:2.4s;--bc:var(--sa)"><div class="k">02</div><div class="d" style="margin-top:6px"></div><div class="t">Package</div></div>
+    <div class="step rv" style="left:850px;top:836px;--d:2.6s;--bc:var(--sa)"><div class="k">03</div><div class="d" style="margin-top:6px"></div><div class="t">Shortlisting</div></div>
+    <div class="step rv" style="left:1215px;top:836px;--d:2.8s;--bc:var(--sa)"><div class="k">04</div><div class="d" style="margin-top:6px"></div><div class="t">Applications</div></div>
+    <div class="step rv" style="left:1580px;top:836px;--d:3s;--bc:var(--sa)"><div class="k">05</div><div class="d" style="margin-top:6px"></div><div class="t">Offer &amp; visa</div></div>
+    <div class="abs rv" style="left:120px;top:990px;font:500 21px var(--sans);color:var(--ink);--d:3.2s">Free 30-minute discovery call · service fee from €1,000, separate from tuition</div>
+  </section>
+
+  <!-- 10 A·CONNECT -->
+  <section class="slide" id="s10" style="--bc:var(--ac)">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">09</span><i class="rule hl" style="--d:.2s"></i>Business &amp; AI</div>
+    <div class="bname rv" style="--d:.3s;top:168px;color:var(--gold-t)">A·Connect</div>
+    <h2 class="rv" style="--d:.4s;top:218px;font-size:80px">We connect your<br><em>business to the world.</em></h2>
+    <div class="pr fl" style="top:448px"><i class="ln hl" style="--d:.9s"></i><span class="n rv" style="--d:1s">i</span><h3 class="rv" style="--d:1.05s">Internationalisation</h3><p class="rv" style="--d:1.2s">Market entry plans, partner introductions, company set-up.</p></div>
+    <div class="pr fl" style="top:582px"><i class="ln hl" style="--d:1.1s"></i><span class="n rv" style="--d:1.2s">ii</span><h3 class="rv" style="--d:1.25s">Partnerships &amp; sponsorship</h3><p class="rv" style="--d:1.4s">Commercial partners, investors, sponsorship with ProPath.</p></div>
+    <div class="pr fl" style="top:716px"><i class="ln hl" style="--d:1.3s"></i><span class="n rv" style="--d:1.4s">iii</span><h3 class="rv" style="--d:1.45s">Digital &amp; AI</h3><p class="rv" style="--d:1.6s">Multilingual sites with SEO, AEO &amp; GEO, AI chat, ads. From €590.</p></div>
+    <div class="pr fl" style="top:850px"><i class="ln hl" style="--d:1.5s"></i><span class="n rv" style="--d:1.6s">iv</span><h3 class="rv" style="--d:1.65s">The Network</h3><p class="rv" style="--d:1.8s">Private dinners and roundtables in São Paulo and Lisbon.</p></div>
+    <div id="glob10" class="fi" style="--d:.4s"><canvas id="gl10" width="1760" height="1760"></canvas></div>
+    <div class="gcap rv" style="--d:2.4s"><b>Worldwide</b><span>From our bases in Plasencia and São Paulo</span></div>
+  </section>
+
+  <!-- 11 JOURNEY -->
+  <section class="slide" id="s11">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">10</span><i class="rule hl" style="--d:.2s"></i>One client, many brands</div>
+    <h2 class="rv" style="--d:.3s">One client.<br><em>Many brands.</em></h2>
+    <svg class="layer" viewBox="0 0 1920 1080">
+      <path id="jpath" class="gl draw" pathLength="1" d="M190 720 C340 720 340 560 490 560 C640 560 640 720 790 720 C940 720 940 560 1090 560 C1240 560 1240 720 1390 720 C1540 720 1540 560 1690 560" style="--d:.8s;--dur:5.6s;stroke-width:2;animation-timing-function:linear"/>
+      <circle class="fi" r="9" fill="#e6c25a" style="--d:6.6s;filter:drop-shadow(0 0 6px rgba(230,194,90,.9))"><animateMotion dur="9s" begin="6.6s" repeatCount="indefinite"><mpath href="#jpath"/></animateMotion></circle>
+    </svg>
+    <!-- nodes: 6 -->
+    <div id="jn"></div>
+  </section>
+
+  <!-- 12 PARTNER -->
+  <section class="slide" id="sP">
+    <div class="eyebrow rv" style="--d:.1s"><span class="no">11</span><i class="rule hl" style="--d:.2s"></i>Partner with us</div>
+    <h2 class="rv" style="--d:.3s">One partner.<br><em>Four brands.</em></h2>
+    <div class="pr" style="top:410px;--bc:var(--pro)"><i class="ln hl" style="--d:0.9s"></i><span class="tag rv" style="--d:1.00s"><i></i>ProPath · Summer camps 2027</span><h3 class="rv" style="--d:1.05s">Camps in England</h3><p class="rv" style="--d:1.20s">Official agent: Nike Sports Camps UK and Liverpool FC. Price list attached.</p></div>
+    <div class="pr" style="top:560px;--bc:var(--sa)"><i class="ln hl" style="--d:1.1s"></i><span class="tag rv" style="--d:1.20s"><i></i>Study A Broad · University</span><h3 class="rv" style="--d:1.25s">Students going abroad</h3><p class="rv" style="--d:1.40s">Applications to 8 destinations, offers and student visa support.</p></div>
+    <div class="pr" style="top:710px;--bc:var(--vsf)"><i class="ln hl" style="--d:1.3s"></i><span class="tag rv" style="--d:1.40s"><i></i>Vivir Sin Fronteras · Spain</span><h3 class="rv" style="--d:1.45s">Families moving to Spain</h3><p class="rv" style="--d:1.60s">Visas, residence and Spanish citizenship, step by step.</p></div>
+    <div class="pr" style="top:860px;--bc:var(--ac)"><i class="ln hl" style="--d:1.5s"></i><span class="tag rv" style="--d:1.60s"><i></i>A·Connect · Business</span><h3 class="rv" style="--d:1.65s">Companies going international</h3><p class="rv" style="--d:1.80s">Market entry, company set-up and multilingual sites with AI.</p></div>
+    <div class="hw rv" style="--d:1.2s">
+      <div class="lb">How it works</div>
+      <div class="st"><span class="k">01</span><div><h3>You introduce</h3><p>A family, a student, an athlete or a company.</p></div></div>
+      <div class="st"><span class="k">02</span><div><h3>We take it from there</h3><p>One team for every step, in English, Portuguese or Spanish.</p></div></div>
+      <div class="st"><span class="k">03</span><div><h3>Everything reviewed</h3><p>Contracts and paperwork checked by our international lawyer.</p></div></div>
+    </div>
+    <div class="me rv" style="--d:1.8s"><small>Your contact</small><b>Lucas Alves</b><span>Co-Founder · International Business</span><span>lucas@alveslimitedgroup.com · +34 662 000 361</span></div>
+  </section>
+
+  <!-- 12 CONTACT -->
+  <section class="slide" id="s12">
+    <svg class="layer" viewBox="0 0 1920 1080">
+      <g style="transform-origin:960px 540px;animation:spinr 300s linear infinite">
+        <circle class="gl fine draw" pathLength="1" cx="960" cy="540" r="500" style="--d:.3s;--dur:3.4s"/>
+        <circle class="gl fine draw" pathLength="1" cx="960" cy="540" r="400" style="--d:.6s;--dur:3.4s"/></g>
+      <rect class="gl fine draw" pathLength="1" x="56" y="56" width="1808" height="968" style="--d:.2s;--dur:3s"/>
+      <circle class="ring" cx="960" cy="225" r="92" style="stroke:#c9a84c;--d:1.6s"/><circle class="ring" cx="960" cy="225" r="92" style="stroke:#c9a84c;--d:3.9s"/>
+      <line class="gl fine draw" pathLength="1" x1="760" y1="548" x2="1160" y2="548" style="--d:1.8s;--dur:1.6s"/>
+    </svg>
+    <img class="abs mark rv" src="img/alves-mark-gold.svg" alt="" style="--d:.5s">
+    <h2 class="rv" style="--d:.9s">Let’s <em>talk.</em></h2>
+    <div class="ct rv" style="--d:1.9s">
+      <div><small>Email</small><b>contact@alveslimitedgroup.com</b></div>
+      <div><small>WhatsApp</small><b>+34 662 000 361</b></div>
+      <div><small>Web</small><b>alveslimitedgroup.com</b></div></div>
+    <div class="abs loc rv" style="--d:2.6s">Plasencia<i style="font-style:normal;color:var(--gold-d);padding:0 .4em">·</i>São Paulo</div>
+  </section>
+
+  <div class="chrome" id="c-tl">Alves Limited Group</div>
+  <div class="chrome" id="c-br"><b id="cur">01</b><span>/ 13</span></div>
+  <div id="bar"></div>
+</div>
+
+<script>
+(function(){
+  var stage=document.getElementById('stage');
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var N=slides.length, cur=-1, timers=[], leaveT=null;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function fit(){var s=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform='translate(-50%,-50%) scale('+s+')';}
+  addEventListener('resize',fit);fit();
+
+  /* ---- helpers ---- */
+  var NS='http://www.w3.org/2000/svg';
+  function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  var SETTLE=/settle/.test(location.hash),SEEK=(/seek(\d+)/.exec(location.hash)||[])[1];
+  var tickers={}, t0=performance.now(), settleAdd=SETTLE?30:(SEEK?SEEK/1000:0);
+  function sample(p,n){var L=p.getTotalLength(),a=[];for(var i=0;i<=n;i++){var q=p.getPointAtLength(L*i/n);a.push([q.x,q.y]);}return a;}
+  function at(a,t){var f=t*(a.length-1),i=Math.floor(f),k=f-i;if(i>=a.length-1)return a[a.length-1];return [a[i][0]+(a[i+1][0]-a[i][0])*k,a[i][1]+(a[i+1][1]-a[i][1])*k];}
+
+  /* ---- word-by-word headlines ---- */
+  [].forEach.call(document.querySelectorAll('h1,h2'),function(h){
+    var base=parseFloat(h.style.getPropertyValue('--d'))||0,idx=0;
+    h.classList.remove('rv');
+    (function walk(node){
+      [].slice.call(node.childNodes).forEach(function(n){
+        if(n.nodeType===3){
+          var frag=document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(tok){
+            if(!tok)return;
+            if(/^\s+$/.test(tok)){frag.appendChild(document.createTextNode(' '));}
+            else{var sp=document.createElement('span');sp.className='w';sp.style.setProperty('--d',(base+idx*.09).toFixed(2)+'s');idx++;sp.textContent=tok;frag.appendChild(sp);}
+          });
+          node.replaceChild(frag,n);
+        }else if(n.nodeType===1&&n.tagName!=='BR'){walk(n);}
+      });
+    })(h);
+  });
+  /* gentle float on cards */
+  [].forEach.call(document.querySelectorAll('.pil,.pc,.pk,.phone,#s1 .mark,#s12 .mark,.jn'),function(e,i){
+    e.classList.add('fl');e.style.setProperty('--fd',(6.2+((i*37)%21)/10).toFixed(1)+'s');e.style.setProperty('--fdl',(-(i*1.7)%6).toFixed(1)+'s');
+  });
+  var vl=document.querySelector('#s7 img[alt="Vivir Sin Fronteras"]');if(vl){vl.parentNode.classList.add('fl');vl.parentNode.style.setProperty('--fd','7.4s');}
+  /* dust canvas */
+  var dust=(function(){
+    var cv=document.getElementById('dust'),c=cv.getContext('2d'),P=[],seed=11;
+    function r(){seed=(seed*16807)%2147483647;return seed/2147483647;}
+    var sp=document.createElement('canvas');sp.width=sp.height=32;var sc=sp.getContext('2d'),g=sc.createRadialGradient(16,16,0,16,16,16);
+    g.addColorStop(0,'rgba(226,190,90,1)');g.addColorStop(.3,'rgba(201,168,76,.55)');g.addColorStop(1,'rgba(201,168,76,0)');sc.fillStyle=g;sc.fillRect(0,0,32,32);
+    for(var i=0;i<75;i++)P.push({x:r()*1920,y:r()*1080,z:.25+r()*.75,ph:r()*6.28,s:6+r()*16});
+    function draw(ts){
+      c.clearRect(0,0,1920,1080);
+      P.forEach(function(p){
+        var y=(p.y-(ts/1000)*p.s*p.z)%1180;if(y<0)y+=1180;y-=50;
+        var x=p.x+Math.sin(ts/5200*p.z+p.ph)*30;
+        var a=(.18+.5*p.z)*(.65+.35*Math.sin(ts/1400+p.ph)),sz=(5+p.z*20);
+        c.globalAlpha=a;c.drawImage(sp,x-sz/2,y-sz/2,sz,sz);
+      });c.globalAlpha=1;
+    }
+    return draw;
+  })();
+
+  /* ---- slide 3 : tree ---- */
+  (function(){
+    var BR=[
+      {c:'61,184,122',l:'120,230,170',hex:'#3db87a',logo:'img/vsf-mark.png',nm:'Vivir Sin Fronteras',ds:'Immigration & citizenship',sv:['Spanish Citizenship','Residence Visas','Regularisation 2026','Degree Recognition','Planning & Relocation']},
+      {c:'245,111,0',l:'255,170,90',hex:'#f56f00',logo:'img/propath-symbol-solid.svg',nm:'ProPath',ds:'Athletes & sport',sv:['Summer Camps England 2027','Player Management','Agent Access Platform','Pre-Season Europe','Rierasport Academy']},
+      {c:'74,127,201',l:'140,185,245',hex:'#4a7fc9',logo:'img/study-abroad.svg',sq:1,nm:'Study A Broad',ds:'University admissions',sv:['8 study destinations','Application packages','Student visa support','UCAS · Studielink · CAO']},
+      {c:'201,168,76',l:'232,196,106',hex:'#e8c46a',logo:'img/aconnect.svg',sq:1,nm:'A·Connect',ds:'Business & AI',sv:['Internationalisation','Partnerships & Sponsorship','Digital & AI, from €590','A·Connect Network']}
+    ];
+    var CX=[285,735,1185,1635],RX=960,RY=212,PY=330;
+    var svg=document.getElementById('tree-svg'),cols=document.getElementById('tree-cols'),parts=[];
+    var defs=el('defs',{});svg.appendChild(defs);
+    function esc(s){return s.replace(/&/g,'&amp;');}
+    // stars
+    (function(){var c=document.getElementById('stars').getContext('2d'),seed=7;function r(){seed=(seed*16807)%2147483647;return seed/2147483647;}
+      for(var i=0;i<170;i++){var x=r()*1920,y=r()*1080,z=r();c.globalAlpha=.2+z*.55;c.fillStyle=z>.85?'#9b6bff':(z>.7?'#5ee7ff':'#fff');c.beginPath();c.arc(x,y,.5+z*1.2,0,7);c.fill();}})();
+    BR.forEach(function(b,i){
+      var d=1.0+i*.4;
+      var pd='M'+RX+' '+RY+' C'+RX+' '+(RY+70)+' '+CX[i]+' '+(PY-70)+' '+CX[i]+' '+PY;
+      var p=el('path',{d:pd,pathLength:1,'class':'beam',stroke:b.hex});p.style.setProperty('--d',d+'s');p.style.filter='drop-shadow(0 0 7px '+b.hex+')';svg.appendChild(p);
+      var pts=sample(p,160);
+      for(var k=0;k<5;k++)parts.push({pts:pts,col:b.hex,st:d+1.4,o:k/5,v:.19+((k*7+i*3)%5)*.012,sz:5,gap:.012});
+      var col=document.createElement('div');col.className='col';col.style.left=(CX[i]-200)+'px';col.style.setProperty('--cg',b.c);col.style.setProperty('--cgl',b.l);
+      var rows='';b.sv.forEach(function(s,k){rows+='<div class="row" style="--d:'+(3.2+i*.35+k*.13).toFixed(2)+'s">'+esc(s)+'</div>';});
+      col.innerHTML='<div class="pod" style="--d:'+(d+.9).toFixed(2)+'s"><div class="lg"><img'+(b.sq?' class="sq"':'')+' src="'+b.logo+'" alt=""></div><div class="nm">'+esc(b.nm)+'</div><div class="ds">'+esc(b.ds)+'</div></div><div class="rows">'+rows+'</div>';
+      cols.appendChild(col);
+    });
+    /* partners: dashed, thinner, last */
+    var T0=4.8;
+    var trunk='M960 214 V756', bL='M960 806 C960 838 540 828 540 866', bR='M960 806 C960 838 1380 828 1380 866';
+    [[trunk,T0,1.0],[bL,6.0,1.0],[bR,6.0,1.0]].forEach(function(r,i){
+      var m=el('mask',{id:'pm'+i,maskUnits:'userSpaceOnUse',x:0,y:0,width:1920,height:1080});
+      var w=el('path',{d:r[0],pathLength:1,'class':'mdraw'});w.style.setProperty('--d',r[1]+'s');w.style.setProperty('--dur',r[2]+'s');m.appendChild(w);defs.appendChild(m);
+      var pl=el('path',{d:r[0],'class':'pl',mask:'url(#pm'+i+')'});svg.appendChild(pl);
+      var pts=sample(pl,120);
+      for(var k=0;k<(i?2:3);k++)parts.push({pts:pts,col:'rgba(232,238,255,.9)',st:r[1]+r[2]+.2,o:k/(i?2:3),v:.17,sz:3.4,gap:.014});
+    });
+    [[540,6.9],[1380,7.2]].forEach(function(e){var c=el('circle',{cx:e[0],cy:866,r:5,fill:'#e8eeff','class':'fi'});c.style.setProperty('--d',e[1]+'s');svg.appendChild(c);});
+    var ptn=document.getElementById('tree-ptn');
+    ptn.innerHTML=
+     '<div class="ptn" style="left:180px;--d:6.8s"><div class="tile ch"><img src="img/chama-inteligente.svg" alt=""></div><div class="tx"><b>Chama Inteligente</b><span>Partner · Software &amp; AI</span></div></div>'+
+     '<div class="ptn" style="left:1020px;--d:7.1s"><div class="tile ee"><img src="img/esportistas-extraordinarios.png" alt=""></div><div class="tx"><b>Esportistas Extraordinários</b><span>Partner · Camps for Brazilian private schools</span></div></div>';
+    var pc=document.getElementById('pcv').getContext('2d');
+    tickers[2]=function(t){
+      pc.clearRect(0,0,1920,1080);if(reduce)return;
+      parts.forEach(function(p){
+        var e=t-p.st;if(e<0)return;
+        var fade=Math.min(1,e/1.2),u=(p.o+e*p.v)%1;
+        for(var k=5;k>=1;k--){var tt=u-k*p.gap;if(tt<0)continue;var q=at(p.pts,tt);pc.globalAlpha=(1-k/6)*.7*fade;pc.fillStyle=p.col;pc.beginPath();pc.arc(q[0],q[1],p.sz*(1-k*.1),0,7);pc.fill();}
+        var q=at(p.pts,u);pc.globalAlpha=.35*fade;pc.fillStyle=p.col;pc.beginPath();pc.arc(q[0],q[1],p.sz*1.9,0,7);pc.fill();
+        pc.globalAlpha=fade;pc.fillStyle='#fff';pc.beginPath();pc.arc(q[0],q[1],p.sz*.75,0,7);pc.fill();
+      });pc.globalAlpha=1;
+    };
+  })();
+
+  /* ---- slide 10 : rotating globe (worldwide) ---- */
+  (function(){
+    var cv=document.getElementById('gl10'),x=cv.getContext('2d'),W=1760,R=700,CX=880,CY=880,D=Math.PI/180;
+    var L="000000003ff3ffff8000e000000300000000000000400787ffff800340000000200000000000001cbf807fff00000001801ffc00d800000003fce7401fff000000060e7ffff0e00001fe0c3f33f81ffe000078001fffffffff003ffffffffffffffffffff0500000000000005ffffffffffffffffffff28000000000000003fffffff1440e00001f7ffffffffffffffe01e8ffffe03a0000001f0ffffffffffffc6000501fffe03f0000030e7fffffffffff01c001000fffff7f800007007ffffffffffe0180000007ffff7fc00005bfffffffffffffc100000005fffffc4000007fffffffffffffc000000000fffff6200001ffffffffffffff4000000001ffffff000000fbf3e7fffffffe4000000001fffff0000007c4f073fffffff8c000000001ffffe000000780dff3ffffff708000000001ffffc0000007025ff3ffffff108000000000ffffc0000003f825ffffffff1700000000003fff00000007fc43ffffffff8000000000003ffb00000007fffff7ffffff8000000000001fc10000001ffffdf3ffffff80000000000007800000001ffffdfa1fffff00000000000003808000003ffffeff0ffffc00000000000003cc6000003ffffe7f03e3e800000000000000f80000003fffff7e03c3e0000000000000001e0000003fffffb80380f000000000000000020000003fffffc00380f020000000000000023f00001ffffff801002000000000000000007f80001ffffff000808060000000000000003ff000051ffff000014300000000000000007ff000000fffe00000c70000000000000000fff000000fffc00000ce80000000000000007ffe00000fff800000668180000000000000ffffc00007ff00000020c1e00000000000007fffe00003ff0000001c00e00000000000007fffc00003ff0000000080080000000000003fff800003ff8000000006400000000000003fff800007ff980000003e600000000000000fff800007ff300000007f600000000000000fff000003fc30000000fff00000000000000fff000003fe30000003fff80000000000000ff8000003fc20000003fffc0000000000000ff8000001fc00000003fffc0000000000000ff0000001f800000001fffc0000000000000ff0000000f000000001e3f80000000000000f80000000000000000101f80000000000001fc0000000000000000000700200000000001f00000000000000000000000200000000001e00000000000000000000100400000000001c00000000000000000000001800000000001c00000000000000000000000000000000003800000000000000000000000000000000001800000000000000000000000000000000000c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",NR=57,NC=144,S=2.5,B=[];
+    for(var h=0;h<L.length;h++){var v=parseInt(L[h],16);for(var k=3;k>=0;k--)B.push(v>>k&1);}
+    function u(la,lo){la*=D;lo*=D;return[Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)];}
+    var P=[];for(var i=0;i<NR;i++)for(var j=0;j<NC;j++)if(B[i*NC+j])P.push(u(80-S*i,-180+S*j));
+    var G=[];for(var la=-60;la<=60;la+=30)for(var lo=-180;lo<180;lo+=3)G.push(u(la,lo));for(var lo2=-180;lo2<180;lo2+=30)for(var la2=-80;la2<=80;la2+=3)G.push(u(la2,lo2));
+    var BASES={pl:[40.03,-6.09,'PLASENCIA'],sp:[-23.55,-46.63,'SÃO PAULO']};
+    var CT=[['pl',51.51,-0.13],['pl',38.72,-9.14],['pl',48.86,2.35],['pl',37.98,23.73],['pl',33.57,-7.59],['pl',6.52,3.38],['pl',25.20,55.27],['pl',25.29,51.53],['pl',1.35,103.82],['pl',35.68,139.69],
+            ['sp',40.71,-74.0],['sp',25.76,-80.19],['sp',43.65,-79.38],['sp',19.43,-99.13],['sp',-34.60,-58.38],['sp',-33.92,18.42],['sp',-33.87,151.21],['sp',40.03,-6.09]];
+    var A=CT.map(function(c,i){return{a:u(BASES[c[0]][0],BASES[c[0]][1]),b:u(c[1],c[2]),hot:i===CT.length-1,i:i};});
+    var rot=0,tl=16*D;
+    function pj(p){var cr=Math.cos(rot),sr=Math.sin(rot),X=p[0]*cr-p[2]*sr,Z=p[0]*sr+p[2]*cr,ct=Math.cos(tl),st=Math.sin(tl),Y=p[1]*ct-Z*st;Z=p[1]*st+Z*ct;return[CX+X*R,CY-Y*R,Z];}
+    function sl(a,b,t){var d=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(d),k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s,h=1+0.3*Math.sin(Math.PI*t)*d/Math.PI;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h];}
+    function draw(t){
+      var tr=SETTLE?3:t;rot=(5-tr*9)*D; x.clearRect(0,0,W,W);
+      var g=x.createRadialGradient(CX-180,CY-200,60,CX,CY,R);g.addColorStop(0,'rgba(255,253,246,.95)');g.addColorStop(1,'rgba(232,218,180,.55)');
+      x.fillStyle=g;x.beginPath();x.arc(CX,CY,R,0,7);x.fill();
+      x.strokeStyle='rgba(160,120,48,.55)';x.lineWidth=2.5;x.beginPath();x.arc(CX,CY,R,0,7);x.stroke();
+      x.strokeStyle='rgba(160,120,48,.18)';x.lineWidth=1.5;x.beginPath();x.arc(CX,CY,R+38,0,7);x.stroke();
+      x.fillStyle='rgba(160,120,48,.16)';G.forEach(function(p){var q=pj(p);if(q[2]>0)x.fillRect(q[0]-1.5,q[1]-1.5,3,3);});
+      P.forEach(function(p){var q=pj(p);if(q[2]>0.02){x.fillStyle='rgba(13,27,46,'+(0.12+0.5*q[2]).toFixed(2)+')';x.beginPath();x.arc(q[0],q[1],2.6+3*q[2],0,7);x.fill();}});
+      A.forEach(function(a){
+        var pr=Math.min(1,Math.max(0,(t-0.8-a.i*0.14)/1.6));if(pr<=0)return;
+        var n=70,m=Math.floor(n*pr),on=false;x.lineWidth=a.hot?6:3.4;x.strokeStyle=a.hot?'rgba(201,168,76,1)':'rgba(176,132,52,.7)';x.beginPath();
+        for(var s=0;s<=m;s++){var q=pj(sl(a.a,a.b,s/n));if(q[2]>-0.1){on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true;}else on=false;}
+        x.stroke();
+        if(pr>=1&&!reduce){var ph=(t*0.32+a.i*0.137)%1,q2=pj(sl(a.a,a.b,ph));if(q2[2]>-0.1){var gg=x.createRadialGradient(q2[0],q2[1],0,q2[0],q2[1],26);gg.addColorStop(0,'rgba(255,240,190,1)');gg.addColorStop(1,'rgba(230,194,90,0)');x.fillStyle=gg;x.beginPath();x.arc(q2[0],q2[1],26,0,7);x.fill();}}
+        var qe=pj(a.b);if(pr>=1&&qe[2]>0){x.fillStyle='rgba(201,168,76,.28)';x.beginPath();x.arc(qe[0],qe[1],13+4*Math.sin(t*2.6+a.i),0,7);x.fill();x.fillStyle='#a07830';x.beginPath();x.arc(qe[0],qe[1],7,0,7);x.fill();}
+      });
+      x.font='700 44px Inter, Arial, sans-serif';
+      Object.keys(BASES).forEach(function(k){var b=BASES[k],q=pj(u(b[0],b[1]));if(q[2]<=0)return;var al=Math.min(1,q[2]*3);
+        x.globalAlpha=al;x.fillStyle='rgba(201,168,76,.3)';x.beginPath();x.arc(q[0],q[1],30+8*Math.sin(t*2.2),0,7);x.fill();
+        x.fillStyle='#e6c25a';x.strokeStyle='#0d1b2e';x.lineWidth=5;x.beginPath();x.arc(q[0],q[1],15,0,7);x.fill();x.stroke();
+        x.lineWidth=12;x.strokeStyle='rgba(246,242,232,.95)';x.lineJoin='round';x.strokeText(b[2],q[0]+30,q[1]+15);x.fillStyle='#0d1b2e';x.fillText(b[2],q[0]+30,q[1]+15);x.globalAlpha=1;});
+    }
+    draw(30);
+    tickers[9]=draw;
+  })();
+
+  /* ---- build slide 11 journey nodes ---- */
+  (function(){
+    var host=document.getElementById('jn'),s11=document.getElementById('s11');
+    var pts=[[190,720],[490,560],[790,720],[1090,560],[1390,720],[1690,560]];
+    var data=[
+      ['Study A Broad','#4a7fc9','Applies to university','Premium package'],
+      ['Vivir Sin Fronteras','#3db87a','Gets the student visa','Spanish student visas'],
+      ['ProPath','#f56f00','Plays pre-season in Europe','Spain & Portugal'],
+      ['Joyce · Legal','#a07830','Invitation letters & paperwork','Reviewed by Joyce'],
+      ['A·Connect','#c9a84c','Lands a sponsorship','Athletes & events'],
+      ['Vivir Sin Fronteras','#3db87a','Relocates, then citizenship','Work permit to nationality']
+    ];
+    var svg=document.createElementNS(NS,'svg');svg.setAttribute('class','layer');svg.setAttribute('viewBox','0 0 1920 1080');
+    data.forEach(function(d,i){
+      var x=pts[i][0],y=pts[i][1],del=(.8+i*1.1).toFixed(2);
+      var ring=el('circle',{cx:x,cy:y,r:34,fill:'#f6f2e8',stroke:d[1],'stroke-width':2.5,'class':'fi'});ring.style.setProperty('--d',del+'s');
+      var dot=el('circle',{cx:x,cy:y,r:11,fill:d[1],'class':'fi'});dot.style.setProperty('--d',del+'s');
+      svg.appendChild(ring);svg.appendChild(dot);var rg=el('circle',{cx:x,cy:y,r:34,'class':'ring'});rg.style.stroke=d[1];rg.style.setProperty('--d',(+del+1.4)+'s');svg.appendChild(rg);
+      var up=(y<600);
+      var n=document.createElement('div');n.className='jn rv';n.style.left=(x-180)+'px';
+      n.style.top=(up?y-48-150:y+54)+'px';n.style.setProperty('--d',(+del+.2)+'s');
+      n.style.height='150px';n.style.display='flex';n.style.flexDirection='column';n.style.justifyContent=up?'flex-end':'flex-start';
+      n.innerHTML='<div class="b" style="color:'+(d[1]=='#c9a84c'||d[1]=='#a07830'?'#8a6422':d[1]=='#3db87a'?'#1f7a4c':d[1])+'">'+String(i+1).padStart(2,'0')+' · '+d[0].replace('&','&amp;')+'</div><div class="t">'+d[2]+'</div>';
+      host.appendChild(n);
+    });
+    s11.insertBefore(svg,host);
+  })();
+
+  /* ---- navigation ---- */
+  function clearTimers(){timers.forEach(clearTimeout);timers=[];}
+  function schedItems(items){
+    [].forEach.call(items,function(e){
+      var t=+e.getAttribute('data-t'),o=e.getAttribute('data-off');
+      if(reduce){if(e.hasAttribute('data-t')&&!o)e.classList.add('on');return;}
+      if(e.hasAttribute('data-t')&&!e.classList.contains('count'))timers.push(setTimeout(function(){e.classList.add('on');},t));
+      if(o)timers.push(setTimeout(function(){e.classList.remove('on');},+o));
+    });
+  }
+  function runSlide(s){
+    clearTimers();
+    var items=s.querySelectorAll('[data-t],[data-off]');
+    [].forEach.call(items,function(e){e.classList.remove('on');});
+    schedItems(items);
+    if(s.id==='s4'&&!reduce&&!SETTLE){(function loop(){timers.push(setTimeout(function(){[].forEach.call(items,function(e){e.classList.remove('on');});timers.push(setTimeout(function(){schedItems(items);},900));loop();},15500));})();}
+    [].forEach.call(s.querySelectorAll('.count'),function(e){
+      var to=+e.getAttribute('data-to'),suf=e.getAttribute('data-suf')||'',t=+e.getAttribute('data-t')||0;
+      e.textContent=(reduce?to:0)+suf;
+      if(reduce)return;
+      timers.push(setTimeout(function(){
+        var t0=performance.now(),D=2000;
+        e._run=t0;requestAnimationFrame(function step(now){var p=Math.max(0,Math.min(1,(now-t0)/D)),v=1-Math.pow(1-p,3);e.textContent=Math.round(to*v)+suf;if(p<1&&e._run===t0)requestAnimationFrame(step);});
+      },t));
+    });
+  }
+  function go(i,instant){
+    i=Math.max(0,Math.min(N-1,i));
+    if(i===cur)return;
+    var old=cur>=0?slides[cur]:null;
+    clearTimeout(leaveT);
+    slides.forEach(function(s,k){if(k!==i&&k!==cur){s.classList.remove('active','leaving','in');}});
+    if(old){old.classList.remove('active');old.classList.add('leaving');
+      var o=old;leaveT=setTimeout(function(){o.classList.remove('leaving','in');},1000);}
+    var s=slides[i];
+    s.classList.remove('in','leaving');s.classList.add('active');void s.offsetWidth;
+    requestAnimationFrame(function(){s.classList.add('in');});
+    cur=i;t0=performance.now();stage.classList.toggle('dark',i===2);runSlide(s);
+    document.getElementById('cur').textContent=String(i+1).padStart(2,'0');
+    document.getElementById('bar').style.width=((i+1)/N*100)+'%';
+    try{history.replaceState(null,'','#'+(i+1));}catch(e){}
+  }
+  function next(){go(cur+1)}function prev(){go(cur-1)}
+  addEventListener('keydown',function(e){
+    var k=e.key;
+    if(k==='ArrowRight'||k===' '||k==='PageDown'||k==='Enter'){e.preventDefault();next();}
+    else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){e.preventDefault();prev();}
+    else if(k==='Home'){go(0);}else if(k==='End'){go(N-1);}
+    else if(k==='f'||k==='F'){if(!document.fullscreenElement)document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();else document.exitFullscreen();}
+  });
+  document.addEventListener('click',function(e){if(e.target.closest('a'))return;next();});
+  function fromHash(){var n=parseInt(location.hash.replace('#',''),10);return (n>=1&&n<=N)?n-1:0;}
+  addEventListener('hashchange',function(){go(fromHash());});
+  go(fromHash());
+  (function loop(ts){requestAnimationFrame(loop);if(!reduce)dust(ts);if(tickers[cur])tickers[cur]((ts-t0)/1000+settleAdd);})(performance.now());
+  if(reduce)dust(0);
+  if(SEEK)setTimeout(function(){document.getAnimations().forEach(function(a){try{a.pause();a.currentTime=+SEEK;}catch(e){}});},400);
+  if(SETTLE)document.documentElement.classList.add('settled');
+  if(SETTLE)setTimeout(function(){
+    clearTimers();
+    document.getAnimations().forEach(function(a){try{if(a.effect.getComputedTiming().iterations!==Infinity)a.finish();}catch(e){}});
+    var s=slides[cur];
+    [].forEach.call(s.querySelectorAll('[data-t]'),function(e){if(!e.hasAttribute('data-off'))e.classList.add('on');});
+    [].forEach.call(s.querySelectorAll('[data-off]'),function(e){e.classList.remove('on');});
+    [].forEach.call(s.querySelectorAll('.count'),function(e){e._run=0;e.textContent=e.getAttribute('data-to')+(e.getAttribute('data-suf')||'');});
+  },400);
+})();
+</script>
+</body>
+</html>

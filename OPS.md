@@ -48,7 +48,7 @@ This is a static site. There is no build step. Publish the repository root. `net
 
 The live site is hosted on Netlify as the site `alveslimited` (`https://alveslimited.netlify.app/`). Response headers show `server: Netlify`.
 
-**Source of truth.** This GitHub repository is the single source of truth for the site. Production must only be published from `main`. Design work comes from Claude through PRs; see [CLAUDE.md](CLAUDE.md).
+**Source of truth.** This GitHub repository is the single source of truth for the site. Production must only be published from `main`. Design work comes from Claude through PRs; see [CLAUDE.md](CLAUDE.md). The repo is public, so secrets, API keys, or customer data must never be committed.
 
 **Mac-folder deploys.** Deploys from `/Users/lucasalves/Desktop/02 Alves Limited/Website builds/` and the old `alves-site-deploy-*` folders must stop. If a change exists only in those folders, push it to this repo first.
 

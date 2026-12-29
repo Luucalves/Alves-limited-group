@@ -2,6 +2,8 @@
 
 This repo is the single source of truth for alveslimitedgroup.com. Never deploy with `netlify deploy`, drag-and-drop, or the CLI to production. Never edit the old Mac folders (`alves-site-deploy-*`).
 
+The repo is public, so secrets, API keys, or customer data must never be committed.
+
 ## Workflow
 
 1. `git pull` on `main`.

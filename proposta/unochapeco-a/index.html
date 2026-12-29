@@ -48,6 +48,11 @@ h3{font-size:28px;line-height:1.2;font-weight:600}
 .person img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
 .person p{font-size:20px;color:var(--body);line-height:1.35}
 .person strong{display:block;color:var(--cream);font-size:23px}
+.person a.li{display:flex;gap:18px;align-items:center;color:inherit;text-decoration:none}
+.person a.li:hover img,.person a.li:focus-visible img{border-color:var(--gold);filter:brightness(1.08)}
+.person a.li:hover strong,.person a.li:focus-visible strong{color:var(--gold)}
+.person a.li:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+
 /* engine diagram */
 .engine{position:relative;width:1664px;height:560px;margin-top:8px}
 .engine svg{position:absolute;inset:0}
@@ -505,9 +510,9 @@ body.print .wmap .rsweep{display:none}
   <h2 class="rise" style="--i:1;font-size:62px">Alves Limited Group. <em>Brasileiros dos dois lados do oceano.</em></h2>
   <p class="lead rise" style="--i:2;font-size:26px">Vivemos a imigração, o estudo e o esporte no exterior. Hoje atendemos famílias, escolas, universidades e empresas entre o Brasil, a Europa e a América do Norte.</p>
   <div class="row rise" style="--i:3;gap:34px;margin-top:6px">
-    <div class="person"><img src="../../apresentacao/img/lucas.jpg" alt=""><p><strong>Lucas Alves</strong>Cofundador · seu contato</p></div>
-    <div class="person"><img src="../../apresentacao/img/thais.jpg" alt=""><p><strong>Thaís Alves</strong>Operações · imigração</p></div>
-    <div class="person"><img src="../../apresentacao/img/joyce.jpg" alt=""><p><strong>Joyce Alves</strong>Jurídico · advogada intl.</p></div>
+    <div class="person"><a class="li" href="https://www.linkedin.com/in/lucas-alves-147a8091/" target="_blank" rel="noopener noreferrer" aria-label="Lucas Alves no LinkedIn"><img src="../../apresentacao/img/lucas.jpg" alt=""><p><strong>Lucas Alves</strong>Cofundador · seu contato</p></a></div>
+    <div class="person"><a class="li" href="https://www.linkedin.com/in/thais-alves-572011370/" target="_blank" rel="noopener noreferrer" aria-label="Thaís Alves no LinkedIn"><img src="../../apresentacao/img/thais.jpg" alt=""><p><strong>Thaís Alves</strong>Operações · imigração</p></a></div>
+    <div class="person"><a class="li" href="https://www.linkedin.com/in/joycealvesinternational/" target="_blank" rel="noopener noreferrer" aria-label="Joyce Alves no LinkedIn"><img src="../../apresentacao/img/joyce.jpg" alt=""><p><strong>Joyce Alves</strong>Jurídico · advogada intl.</p></a></div>
   </div>
 </div>
 <div class="row" style="position:absolute;left:128px;right:128px;top:790px;gap:24px">

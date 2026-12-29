@@ -28,7 +28,6 @@
     <changefreq>weekly</changefreq><priority>1.0</priority>
   </url>
   <url><loc>https://alveslimitedgroup.com/vsf</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alveslimitedgroup.com/propath</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alveslimitedgroup.com/connect</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://alveslimitedgroup.com/visto-de-estudante-espanha</loc>
@@ -69,53 +68,5 @@
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://alveslimitedgroup.com/candidatura-ucas"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/solicitud-ucas"/>
     <changefreq>monthly</changefreq><priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alveslimitedgroup.com/pre-season-europe</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/pre-season-europe"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/pre-temporada-europa"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/pretemporada-europa"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/pre-season-europe"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://alveslimitedgroup.com/pre-temporada-europa</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/pre-season-europe"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/pre-temporada-europa"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/pretemporada-europa"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/pre-season-europe"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://alveslimitedgroup.com/pretemporada-europa</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/pre-season-europe"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/pre-temporada-europa"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/pretemporada-europa"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/pre-season-europe"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://alveslimitedgroup.com/summer-camps-england</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/summer-camps-england"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/acampamento-futebol-inglaterra"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/campamento-futbol-inglaterra"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/summer-camps-england"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://alveslimitedgroup.com/acampamento-futebol-inglaterra</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/summer-camps-england"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/acampamento-futebol-inglaterra"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/campamento-futbol-inglaterra"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/summer-camps-england"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://alveslimitedgroup.com/campamento-futbol-inglaterra</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alveslimitedgroup.com/summer-camps-england"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://alveslimitedgroup.com/acampamento-futebol-inglaterra"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://alveslimitedgroup.com/campamento-futbol-inglaterra"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alveslimitedgroup.com/summer-camps-england"/>
-    <changefreq>monthly</changefreq><priority>0.9</priority>
   </url>
 </urlset>

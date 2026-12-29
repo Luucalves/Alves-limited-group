@@ -30,40 +30,45 @@ if(mid){
  mid.appendChild(holdBtn);
  mid.classList.add('ready');
 }
-const nodePt=(li,side,up,box)=>{const r=li.getBoundingClientRect();if(up){const U=li.parentNode.getBoundingClientRect();return[r.left+r.width/2-box.left,(side?U.top-10:U.bottom+10)-box.top]}return[(side?r.left+3:r.right-3)-box.left,r.top+r.height/2-box.top]};
-const portPt=(i,side,up,f,box)=>{const t=(i+.5)/4;if(up)return[f.left-box.left+f.width*(.28+t*.44),f.top-box.top+f.height*(side?.86:.14)];return[f.left-box.left+f.width*(side?.86:.14),f.top-box.top+f.height*(.22+t*.56)]};
+const bez=(p,t)=>{const u=1-t;return{x:u*u*u*p[0].x+3*u*u*t*p[1].x+3*u*t*t*p[2].x+t*t*t*p[3].x,y:u*u*u*p[0].y+3*u*u*t*p[1].y+3*u*t*t*p[2].y+t*t*t*p[3].y}};
+const sampleCubic=(p,n=48)=>{const pts=[];for(let i=0;i<=n;i++)pts.push(bez(p,i/n));return pts};
+const pack=pts=>{const lengths=[0];for(let i=1;i<pts.length;i++)lengths.push(lengths[i-1]+Math.hypot(pts[i].x-pts[i-1].x,pts[i].y-pts[i-1].y));return{pts,lengths,total:lengths[lengths.length-1]||1}};
+const pathPoint=(path,u)=>{const d=Math.max(0,Math.min(1,u))*path.total;let i=1;while(i<path.lengths.length-1&&path.lengths[i]<d)i++;const a=path.pts[i-1],b=path.pts[i],seg=path.lengths[i]-path.lengths[i-1],f=seg?(d-path.lengths[i-1])/seg:0;return{x:a.x+(b.x-a.x)*f,y:a.y+(b.y-a.y)*f}};
+const strokePath=(path,from,to,width,color,blur=0)=>{cx.beginPath();for(let i=0;i<=56;i++){const q=pathPoint(path,from+(to-from)*i/56);if(i===0)cx.moveTo(q.x,q.y);else cx.lineTo(q.x,q.y)}cx.strokeStyle=color;cx.lineWidth=width;cx.lineCap='round';cx.lineJoin='round';if(blur){cx.shadowColor='#efd58e';cx.shadowBlur=blur}cx.stroke();cx.shadowBlur=0};
+const desktopPath=(li,side,idx,box,f)=>{const r=li.getBoundingClientRect();const a=side?{x:r.left-box.left-2,y:r.top+r.height/2-box.top}:{x:r.right-box.left+2,y:r.top+r.height/2-box.top};const b=side?{x:f.left-box.left+f.width*.92,y:f.top-box.top+f.height/2+(idx-1.5)*f.height*.16}:{x:f.left-box.left+f.width*.08,y:f.top-box.top+f.height/2+(idx-1.5)*f.height*.16};const c1={x:a.x+(b.x-a.x)*.42,y:a.y+(idx-1.5)*18},c2={x:a.x+(b.x-a.x)*.78,y:b.y+(idx-1.5)*8};return pack(sampleCubic([a,c1,c2,b]))};
+const phonePath=(li,i,side,box,f)=>{const r=li.getBoundingClientRect();const bottom=side===1,outer=bottom?i>=2:i<2,left=(r.left+r.width/2)<(box.left+box.width/2);const cx0=f.left-box.left+f.width/2,cy0=f.top-box.top+f.height/2;const target={x:cx0+(left?-1:1)*(outer?f.width*.28:f.width*.12),y:bottom?f.bottom-box.top-4:f.top-box.top+4};const pts=[];const add=(x,y)=>{if(!pts.length||Math.hypot(pts[pts.length-1].x-x,pts[pts.length-1].y-y)>.4)pts.push({x,y})};const line=(a,b,n=10)=>{for(let k=pts.length?1:0;k<=n;k++){const u=k/n;add(a.x+(b.x-a.x)*u,a.y+(b.y-a.y)*u)}};let entry;if(!outer){entry={x:r.left+r.width/2-box.left,y:(bottom?r.top:r.bottom)-box.top};const dy=(target.y-entry.y)*.55;sampleCubic([entry,{x:entry.x,y:entry.y+dy},{x:target.x,y:target.y-dy},target]).forEach(q=>add(q.x,q.y))}else{entry={x:(left?r.left:r.right)-box.left,y:r.top+r.height/2-box.top};const rail=left?12:box.width-12,dir=bottom?-1:1,sign=left?-1:1,rad=7;line(entry,{x:rail-sign*rad,y:entry.y});for(let k=1;k<=8;k++){const a=k/8*Math.PI/2;add(rail-sign*rad+sign*rad*Math.sin(a),entry.y+dir*rad-dir*rad*Math.cos(a))}const turn={x:rail,y:bottom?f.bottom-box.top+36:f.top-box.top-36};line(pts[pts.length-1],turn);const dy=(target.y-turn.y)*.6;sampleCubic([turn,{x:turn.x,y:turn.y+dy},{x:target.x,y:target.y-dy},target]).forEach(q=>add(q.x,q.y))}if(bottom)pts.reverse();const path=pack(pts);path.entry=bottom?pts[pts.length-1]:pts[0];path.bottom=bottom;path.i=i;return path};
 const lay=()=>{if(!map||!cv2||!cx)return;const box=map.getBoundingClientRect(),f=fig.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,innerWidth<700?1.25:1.5),up=getComputedStyle(map).getPropertyValue('--up').trim()=='1';
  cv2.width=Math.max(1,Math.round(box.width*d));cv2.height=Math.max(1,Math.round(box.height*d));cx.setTransform(d,0,0,d,0,0);links=[];
- sides.forEach((side,s)=>side.forEach((li,i)=>{const a=nodePt(li,s,up,box),b=portPt(i,s,up,f,box),p=new Path2D();p.moveTo(a[0],a[1]);
-  if(up){const h=b[1]-a[1];p.bezierCurveTo(a[0],a[1]+h*.62,b[0],a[1]+h*.62,b[0],b[1])}
-  else{const w=b[0]-a[0];p.bezierCurveTo(a[0]+w*.42,a[1],b[0]-w*.38,b[1],b[0],b[1])}
-  links.push({p,i,s,len:Math.hypot(b[0]-a[0],b[1]-a[1])*1.18,a,b})}));
- const n=innerWidth<700?7:14;sparks=[];for(let i=0;i<n;i++)sparks.push({x:rnd(i+3)*box.width,y:rnd(i+19)*box.height,r:1.1+rnd(i+7)*1.6,p:rnd(i+11)*6.28,s:.18+rnd(i+5)*.22});
+ sides.forEach((side,s)=>side.forEach((li,i)=>{links.push(up?phonePath(li,i,s,box,f):desktopPath(li,s,i,box,f));links[links.length-1].i=i;links[links.length-1].s=s}));
  laid=true;paint(performance.now())};
+let scene=0,ignited=false;
 const paint=t=>{if(!cx||!map)return;const w=map.clientWidth,h=map.clientHeight;cx.clearRect(0,0,w,h);cx.lineCap='round';
- const live=calmNow||paused?1:ease(intro),pulseT=calmNow||paused?0:t;
- sparks.forEach((sp,i)=>{const drift=calmNow||paused?0:Math.sin(pulseT/1400+sp.p)*8;cx.beginPath();cx.fillStyle=`rgba(224,189,98,${(.18+rnd(i)*.22)*live})`;cx.arc(sp.x+drift,sp.y+drift*.4,sp.r,0,6.283);cx.fill()});
- links.forEach((x,k)=>{const on=plays[act].includes(x.i),hgt=calmNow?1:heat[x.i],draw=live;if(draw<.02)return;
-  cx.setLineDash([]);cx.lineWidth=on?1.7:1.05;cx.strokeStyle=on?`rgba(224,189,98,${.28+.5*hgt})`:`rgba(201,168,76,${.16+.12*hgt})`;
-  if(draw<1){cx.setLineDash([x.len*draw,x.len*2]);cx.lineDashOffset=0}cx.stroke(x.p);
-  if(!calmNow&&!paused&&draw>.85){const g=((pulseT/(on?2100:3400)+k*.13+act*.17)%1);const at=g*x.len,tail=x.len*(on?.22:.12);cx.setLineDash([tail,x.len*3]);cx.lineDashOffset=tail-at;cx.lineWidth=on?2.6:1.5;cx.strokeStyle=on?'rgba(255,230,174,.95)':'rgba(224,189,98,.45)';cx.stroke(x.p)}
-  })};
+ const up=getComputedStyle(map).getPropertyValue('--up').trim()=='1';
+ const done=calmNow||paused;const clock=done?12:scene;
+ links.forEach((path,n)=>{const i=path.i,bottom=!!path.bottom;const start=up?(bottom?5.35+i*.12:2.35+i*.16):2.55+n*.16;const travel=done?1:ease(Math.max(0,Math.min(1,(clock-start)/1.5)));const base=done?1:Math.max(0,Math.min(1,(clock-start)/.3));if(base<=0&&!done)return;
+  strokePath(path,0,Math.max(travel,.02),1.35,`rgba(224,189,98,${.42*base})`);
+  if(travel>0&&travel<1){strokePath(path,Math.max(0,travel-.2),travel,2.6,'rgba(255,236,180,.96)',14);const q=pathPoint(path,travel);const g=cx.createRadialGradient(q.x,q.y,0,q.x,q.y,14);g.addColorStop(0,'rgba(255,244,210,.98)');g.addColorStop(.35,'rgba(224,189,98,.55)');g.addColorStop(1,'rgba(224,189,98,0)');cx.fillStyle=g;cx.beginPath();cx.arc(q.x,q.y,14,0,6.283);cx.fill()}
+  else if(travel>=1){const on=plays[act].includes(i);strokePath(path,0,1,on?2.4:1.8,on?'rgba(255,236,180,.98)':'rgba(224,189,98,.78)',on?10:5);if(!done){const head=(clock*.35+n*.13+(bottom?.5:0))%1;strokePath(path,Math.max(0,head-.16),head,2.2,'rgba(255,236,180,.78)',8)}}
+  if(path.entry){cx.beginPath();cx.fillStyle=travel>=1?'#ffe6ae':'#c9a84c';cx.arc(path.entry.x,path.entry.y,3.1,0,6.283);cx.fill()}
+  const li=sides[path.s][i];if(li){const lit=done|| (bottom?travel>=.98:clock>=start);li.classList.toggle('lit',lit)}
+ })};
 const drawEmblem=t=>{if(emblem)emblem(t)};
 const frame=t=>{if(!running)return;if(!t0)t0=t;const dt=Math.min(.05,(t-(frame.last||t))/1000);frame.last=t;
- intro=Math.min(1,intro+dt/1.15);enter=Math.min(1,enter+dt/.85);
+ intro=Math.min(1,intro+dt/1.15);enter=Math.min(1,enter+dt/.85);if(!frame.prev)frame.prev=t;scene+=Math.min(.25,Math.max(0,(t-frame.prev)/1000));frame.prev=t;
+ if(scene>5.4&&!ignited){ignited=true;mid&&mid.classList.add('ignite')}
  for(let i=0;i<4;i++)heat[i]+=((plays[act].includes(i)?1:0)-heat[i])*.08;
- if(!held&&!paused&&t-since>4600)pick((act+1)%3);
+ if(!held&&!paused&&scene>8.2&&t-since>4600)pick((act+1)%3);
  if(fineMQ.matches&&!small.matches){sx+=(mx-sx)*Math.min(1,dt*3);sy+=(my-sy)*Math.min(1,dt*3);if(Math.abs(mx-sx)<.002)sx=mx;if(Math.abs(my-sy)<.002)sy=my}else{sx=0;sy=0}
  if(mid){const r=mid.getBoundingClientRect();scrollY=Math.max(-1,Math.min(1,(innerHeight/2-r.top-r.height/2)/innerHeight));mid.style.setProperty('--px',(sx*8)+'px');mid.style.setProperty('--py',(sy*6+scrollY*6)+'px');mid.style.setProperty('--sy',(scrollY*10)+'px')}
  paint(t);drawEmblem(t);requestAnimationFrame(frame)};
-const kick=()=>{if(running||!inView||paused||calmNow||document.hidden)return;running=true;frame.last=0;requestAnimationFrame(frame)};
+const kick=()=>{if(running||!inView||paused||calmNow||document.hidden)return;running=true;frame.last=0;frame.prev=0;requestAnimationFrame(frame)};
 const halt=()=>{running=false};
-const settle=()=>{intro=1;enter=1;for(let i=0;i<4;i++)heat[i]=plays[act].includes(i)?1:.35;paint(performance.now());drawEmblem(calmNow?0:performance.now());if(mid){mid.style.setProperty('--px','0px');mid.style.setProperty('--py','0px');mid.style.setProperty('--sy','0px')}};
+const settle=()=>{intro=1;enter=1;scene=12;ignited=true;mid&&mid.classList.add('ignite');for(let i=0;i<4;i++)heat[i]=plays[act].includes(i)?1:.35;paint(performance.now());drawEmblem(calmNow?0:performance.now());if(mid){mid.style.setProperty('--px','0px');mid.style.setProperty('--py','0px');mid.style.setProperty('--sy','0px')}};
 pick(0);
 if(map){new ResizeObserver(()=>{lay()}).observe(map);document.fonts?.ready.then(lay)}
 if(mid){
  addEventListener('pointermove',e=>{if(!fineMQ.matches||small.matches)return;const r=mid.getBoundingClientRect();mx=((e.clientX-r.left)/r.width-.5);my=((e.clientY-r.top)/r.height-.5)},{passive:true});
- seen(mid,v=>{inView=v;mid.classList.toggle('live',v);if(v){mid.classList.add('inv');sides.forEach((s,si)=>s.forEach((li,i)=>li.style.setProperty('--d',(0.55+si*.08+i*.07)+'s')));if(calmNow||paused){settle()}else kick()}else halt()},{threshold:.18});
+ seen(mid,v=>{inView=v;mid.classList.toggle('live',v);if(v){scene=0;ignited=false;mid.classList.remove('ignite');mid.classList.add('inv');sides.forEach((s,si)=>s.forEach((li,i)=>li.style.setProperty('--d',(0.55+si*.08+i*.07)+'s')));if(calmNow||paused){settle()}else kick()}else halt()},{threshold:.18});
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)halt();else if(inView)kick()});
 const onMotion=()=>{calmNow=motionMQ.matches;if(mid)mid.classList.toggle('still',calmNow);if(calmNow){halt();mid&&mid.classList.add('inv');settle();if(holdBtn)holdBtn.hidden=true}else{if(holdBtn)holdBtn.hidden=false;if(inView)kick()}};
